@@ -1,0 +1,97 @@
+{
+ "name": "stage2a_v2p1_rules",
+ "version": 1,
+ "purpose": "Stage 2A v2.1: amendment of configs/stage2a_rules.json (frozen 2026-12-16 20:57:05, sha256 0cf69a3b94a655cd...) after the user's review of the v2 report (decisions D1-D5, 2026-12-17). Written and frozen before any v2.1 fit or diagnostic is run. Everything not listed here is unchanged from configs/stage2a_rules.json. The frozen v2 interface (outputs/stage2/calibration_interface_v2.*), its report and all v2 outputs stay untouched; v2.1 writes new files only.",
+ "base_rules": {
+  "file": "configs/stage2a_rules.json",
+  "sha256_prefix": "0cf69a3b94a655cd"
+ },
+ "disclosure": {
+  "post_v2": "This amendment is written after all v2 results were seen: real-data fits, the MC-MC null / injection / swap closures, the post-hoc fit-yield k diagnostic and the downstream decomposition (outputs/stage2/stage2a_report.md). The parent-k fix, the saturated parallel variant, the full-rank closure criterion, the symmetric null + swap closure and the beta = 0 map comparison are therefore not blind to those numbers. They are frozen here before any v2.1 number exists.",
+  "review_basis": "The v2 rules already disclosed that the Stage 1 final review saw reference numbers from all three LO DY thirds; that disclosure carries over.",
+  "mc_thirds": "unchanged: sf_denom (0) + train (1) only; the eval third (event % 3 == 2) is never read (parquet filter + assertion)."
+ },
+ "user_decisions_2026_12_17": {
+  "D1": "fix and rerun as v2.1 without overwriting v2: parent peak-width scale k fitted per (gap, |eta| band, probe-pT bin); new rules frozen first; export outputs/stage2/calibration_interface_v2p1.{json,npz} (sha256 recorded, read-only)",
+  "D2": "nominal slope l = ln(pT / 2) stays the central choice; the 4 GeV saturated slope l = ln(min(pT, 4) / 2) is exported as a complete parallel variant for side-by-side reporting in Stage 2B; the centre is not replaced after the fact because its error is smaller",
+  "D3": "primary s-closure criterion: full-rank covariance = Laplace correlation x max(var_boot, var_Laplace); null closure replicas raised from 50 to >= 80",
+  "D4": "symmetric null + swap closure pre-registered: symmetric mean = closure-bias systematic (checked against the beta = 0 residual), antisymmetric half difference checked against the cov_total-predicted fluctuation; bootstrap pulls, Hotelling T2, beta = 0 and saturated downstream decomposition also pre-registered",
+  "D5": "the null shrunk-vs-raw map comparison is accepted as uninformative (tau = 0); v2.1 adds the shrunk-vs-raw downstream comparison at fixed beta = 0"
+ },
+ "parent_k": {
+  "problem": "v2 (Stage 1A rule): a cell fit floats the peak-width scale k when its sideband yield is >= 400, otherwise fixes k at the parent value of (gap, probe-pT bin), fitted over all |eta|. |eta| band 2 has a wider true peak, so cells that cross the 400 threshold when the sample is halved (odd / even) lose 20-35% of their fit yield (outputs/stage2/diag_fit_yield_k.json).",
+  "unchanged": "the k rule itself (float k if sideband yield >= 400, else fix it at the parent value), the double-Gaussian tail shape per gap from the MC (tails_from), the +-25 MeV window / 35-60 MeV sidebands, the cell-use rule",
+  "tables": {
+   "P": "probe table: k fitted (fit_mass_scaled, gap tail shape) on the candidates of (gap g, probe |eta| band e, probe-pT bin p); also (g, e, all pT) and (g, all |eta|, all pT)",
+   "K": "K_S0 table: k fitted on the candidates of (gap g, K_S0 |eta| band eK), eK from the normalisation edges [0, 0.9, 1.6, 2.4]",
+   "R": "reference table: k fitted on the reference-region candidates (gap 1, probe |d0| < 1.25 cm) of K_S0 |eta| band eK; also all reference candidates"
+  },
+  "minimum": "a subset is fitted only with > 200 candidates (as the v2 per-pT parents); otherwise, or if the fit fails or gives a non-finite k, the next coarser entry is used: P(g, e, p) -> P(g, e, all) -> P(g, all, all); K(g, eK) -> P(g, all, all); R(eK) -> R(all) -> P(1, all, all)",
+  "same_subsample": "parents are fitted on the same subsample as the cells they serve (all events, odd events, even events, MC templates; bootstrap-weighted in every replica), as in v2",
+  "use": {
+   "main cells (gap, probe |d0| bin, probe |eta| band, probe-pT bin) incl. odd-event and pT-task calibration cells": "P(g, e, p)",
+   "holdout test regions (inner |d0|, pT, leave-one-gap-out; each fixed gap and probe |eta| band)": "P(g, e, all)",
+   "normalisation bins (K_S0 pT x |eta|) and their inclusive fallback": "R(eK) and R(all)",
+   "isotropy cells (normalisation bin x z)": "R(eK of the normalisation bin)",
+   "spatial-map cells (gap, signed K_S0 eta, vertex phi[, run block])": "K(g, |eta| band of the signed-eta bin)",
+   "cells mixing |eta| bands (close-pair dR, local-density bins, reference run blocks, reference density bins)": "P(g, all, all) = the v2 value"
+  },
+  "check": {
+   "halving_test": "per main cell: (fit yield on odd events + fit yield on even events) / fit yield on all events, nominal sample, data and null pseudo-data, summarised as the median per (probe |eta| band, all-event fit yield bin [50, 300), [300, 1000), >= 1000) as outputs/stage2/diag_fit_yield_k.json; the same for the holdout test regions and the normalisation bins",
+   "criterion": "the fix is accepted if every (band, yield bin) median with >= 5 cells lies in [0.97, 1.03] for data and null pseudo-data. If it fails, v2.1 is still completed and reported with the failure; no further retuning inside v2.1"
+  }
+ },
+ "saturated_variant": {
+  "status": "complete parallel variant (D2); central choice stays nominal",
+  "definition": "l = ln(min(pT, 4 GeV) / 2 GeV) everywhere: isotropy beta_1 (fit and sideband), binned fit (binned_sat), its own sideband refit (binned_sat_sb: sideband normalisation, sideband isotropy beta_1 saturated) giving its own method shift (v2 borrowed the nominal shift), its own spatial map fitted jointly with binned_sat (raw, shrunk, posterior samples), its own close-pair and local-density tables (Q from binned_sat; yields shared), and 'model_sat' predictions in all three holdout task classes (calibration refitted with saturated slopes and the saturated odd-event beta_1; the pT-task calibration uses legs < 4 GeV only and is therefore identical, only its prediction above 4 GeV changes)",
+  "covariance": "as nominal: cov_stat = bootstrap correlation x max(var_boot, var_Laplace), cov_total = cov_stat + shift shift^T with the variant's own shift"
+ },
+ "bootstrap": {
+  "replicas": 200,
+  "closure_null_replicas": 80,
+  "closure_swap_replicas": 80,
+  "closure_injection_replicas": 20,
+  "weights": "unchanged (Poisson(1) per event, Stage 1A hash: salt 1 data / pseudo-data, salt 2 templates)"
+ },
+ "mc_mc_closure": {
+  "kinds": "null (pseudo-data third 1, templates third 0), swap (pseudo-data third 0, templates third 1; pre-registered from v2.1 on), injection (as v2: third 1 x S_inj)",
+  "s_closure": {
+   "primary": "chi2 of (s - truth) over the free, non-pinned s with C = Laplace correlation x max(var_boot, var_Laplace) per parameter (full rank); criterion p > 0.01",
+   "secondary": "literal v2 statistic with the bootstrap cov_stat (pseudo-inverse), reported with its rank; a valid chi2 only when the rank equals the number of s",
+   "stage2b_rule": "any closure chi2 that uses a bootstrap covariance needs n_replicas >= n_parameters + 10; otherwise the full-rank Laplace-correlation construction is the primary statistic"
+  },
+  "other_criteria": "unchanged from v2: binned chi2 p > 0.01 (fit and sideband yields), beta_1, beta_2, beta_3 within 2 sigma of the truth; injection: s[3, |d0| >= 2] recovery",
+  "tasks": {
+   "literal": "pre-registered Stage 1A pulls (Laplace sigma_P, beta_1 fixed) as v2",
+   "bootstrap_pulls": "pre-registered from v2.1 on: z_t = num_t / sd_boot(num_t) (all statistical sources incl. beta_1 and normalisation) and Hotelling T2 = num' C_boot^-1 num over the tasks finite in every replica, p from F(k, n - k); per class and predictor (model, model_sat, const, none), with the |eta| band 2 tasks also shown apart",
+   "band2_recovered": "for every class, null and swap closures, predictor 'model': (i) Hotelling p > 0.01; (ii) bootstrap-pull RMS of the band-2 tasks <= sqrt(chi2_0.975(k) / k), k = number of finite band-2 tasks. Data: band-2 and band-0/1 bootstrap-pull RMS reported side by side (measurement, no criterion)",
+   "band2_rms_limits": {
+    "1": 2.241,
+    "2": 1.921,
+    "3": 1.765,
+    "4": 1.669,
+    "5": 1.602,
+    "6": 1.552
+   }
+  },
+  "downstream": {
+   "machinery": "unchanged from v2 (Stage 1B frozen LightGBM and ParT, read-only; mS = 40 eval jets; rho = 0; 0.85 pre-drop with coupled reference; stored eps_B = 1e-3 and eps_S = 50% thresholds; 5 seeds; relative Delta eps)",
+   "scenarios": "for null, swap and injection, nominal and saturated interfaces: full (shrunk map + density), no_slopes (all beta = 0, s table, map, density kept), slopes_only (s = 1, betas kept, no map, no density), raw_map (Stage 1A sqrt(m^2 - var) map), no_slopes_raw_map (D5: beta = 0 with the raw map, to compare with no_slopes); injection also truth",
+   "symmetric": "per scenario and quantity: b = (Delta_null + Delta_swap) / 2 is the closure-bias systematic, recorded as |b| for Stage 2B without correction, quoted with sd_b = sqrt(var_null + var_swap) / 2 from the replica spreads (conservative: the replicas are not coupled) and next to the no_slopes value of b",
+   "antisymmetric": "a = (Delta_null - Delta_swap) / 2 is the third-to-third fluctuation; predicted sd sigma_pred = sqrt((s_null^2 + s_swap^2) / 2), where s_kind is the sd of Delta over 100 draws of the interface parameters (beta_1 and the binned vector jointly) from N(nominal, cov_total) of that closure (joint cov_total built from the closure's bootstrap replicas as for the interface, beta_1 method shift included; map and density at nominal); criterion |a| / sigma_pred < 2",
+   "replica_spread": "Delta of the full interface of every null and swap closure replica (80 + 80), nominal and saturated",
+   "map_comparison": "D5: |Delta(no_slopes, shrunk)| vs |Delta(no_slopes_raw_map)| for null, swap and their symmetric mean; the aim of v2 (shrunk smaller than raw) is evaluated here; if the null map has tau = 0 the comparison is reported as uninformative"
+  }
+ },
+ "outputs": {
+  "replicas": "outputs/stage2/replicas_v2p1/<kind>_<b>.pkl",
+  "diagnostic": "outputs/stage2/diag_fit_yield_k_v2p1.json",
+  "summary": "outputs/stage2/summary_v2p1.json, summary_v2p1_arrays.npz, closure_v2p1.json, closure_inject_v2p1.json",
+  "interface": "outputs/stage2/calibration_interface_v2p1.json + calibration_interface_v2p1.npz (sha256 recorded, frozen, read-only)",
+  "fig1": "outputs/stage2/figs/fig1_v2p1_calibration_extrapolation.png ((c4) x-label margin fixed)",
+  "fig2": "outputs/stage2/figs/fig2_v2_3d_coverage.png reused (it uses no calibration number)",
+  "report": "outputs/stage2/stage2a_v2p1_report.md",
+  "code": "new files only: src/deviant/kpar21.py, scripts/stage2/*_v2p1.py; v2 code and outputs unchanged"
+ },
+ "pause": "after the v2.1 report: pause for the user's review; Stage 2B starts only after approval"
+}

@@ -1,0 +1,141 @@
+{
+ "name": "stage2a_rules",
+ "version": 1,
+ "purpose": "Stage 2A: K_S0 calibration interface v2 (7 required upgrades of the Stage 1 final review), MC-MC closure, high-density K_S0, refined Fig 1 / Fig 2. Written and frozen before any Stage 2A fit; Stage 1A/1B rules, reports and the v1 interface stay unchanged.",
+ "disclosure": {
+  "review_basis": "This revision follows the Stage 1 final review (Fable, 2026-12-16). That review had already looked at reference numbers computed with all three LO DY 35670 thirds (sf_denom, train, eval): the 7-bin K_S0 pT normalisation chi2 (84/77 fit, 87/76 sideband), the isotropy beta_1 (+0.03 +- 0.065 all MC, +0.16 +- 0.09 sf_denom only), the MC-MC closure residual (-1.2% on eps_S), the extrapolation-axis split of the central shift and the joint mS 15+40 training. The choices below are therefore not blind to those numbers; they are written down and frozen before the Stage 2A fits are run.",
+  "beta_1": "The isotropy measurement of beta_1 (item 2) was added after the final review. It was not pre-registered in Stage 1A, and the review had already seen its value on data.",
+  "mc_thirds": "Stage 1A used the sf_denom third only. Stage 2A uses sf_denom + train (event % 3 in {0, 1}); this is a rule change made after the review saw three-third numbers. The eval third (event % 3 == 2) is never read in Stage 2A: parquet filter third in [0, 1] at read time plus an assertion.",
+  "r_lt_4p4_source": "arXiv:1811.10021 = CMS, W + charm at 13 TeV, Eur. Phys. J. C 79 (2019) 269, section 5.1: tracking-efficiency uncertainty 2.3% for the 2016 data, from the D0 four-body / two-body branching-fraction method. The paper quotes it as one relative uncertainty, without saying 'per track'; Stage 2A uses it as a per-track absolute efficiency nuisance at r < 4.4 cm by the user's decision."
+ },
+ "user_decisions_2026_12_16": {
+  "1": "Stage 2 conditional Go from the final review; Stage 2A = interface v2 (7 upgrades) + high-density K_S0 + refined Fig 1 & 2, then pause; Stage 2B (joint mS 15+40 training, 0.85 pre-drop shift, explicit 5-track vertex comparison, muon sub-cone extra-track injection, 200 out-of-model toys, refined Fig 3, closing figure) only after the user's review",
+  "2": "K_S0 calibration may use LO DY 35670 sf_denom + train thirds (statistical errors about x 0.79); eval third forbidden",
+  "3": "old records are not overwritten: all v2 outputs under outputs/stage2/ (figures under outputs/stage2/figs/, versioned names)"
+ },
+ "documentation_fixes": {
+  "r_lt_4p4_share": "r < 4.4 cm holds 64% of all truth-matched signal-jet tracks and 83% of the gap-1 (r < 7.3 cm) matched tracks (stage1b_report.md said '64% of gap 1': wrong)",
+  "no_1e-4": "eps_B = 0.8e-4 (about 10 background jets) is not reported anywhere in Stage 2; working points are eps_B = 1e-3, eps_S = 50% and the data check at 1e-2",
+  "holdout_rms": "the 18-task pull RMS 0.96 rejects 'no calibration' (RMS 1.63) but does not show the ramp beats a constant SF (RMS 1.00)"
+ },
+ "inputs": {
+  "data": "data/stage1/ks_data.parquet (read-only, Stage 1A): 30 DoubleMuon 2016 G/H files, golden JSON, all events, legs pT > 1 GeV (sel10)",
+  "mc": "LO DY 35670, 60 files, event % 3 in {0, 1}: scripts/stage2/prepare_ks_v2.py -> data/stage2/ks_mc01.parquet with the frozen Stage 1A preparation (frozen K_S0 cuts, closure select(), opening angle, local density); weight = generator weight x Stage 1 PU weight (configs/pu_table_stage1_lo.json)",
+  "unchanged": "K_S0 cuts (configs/ks_cuts_0b.json), gaps, |d0| edges, |eta| bands, probe definition (larger |d0| leg), reference region (gap 1, probe |d0| < 1.25 cm), yield methods (fixed-tail fit with the k rule; +-25 MeV window / 35-60 MeV sidebands), cell-use rule, vertex term G priors, close-pair dR: all as configs/stage1a_rules.json"
+ },
+ "normalisation": {
+  "ks_pt_edges": [0, 2.5, 3.0, 3.5, 4.25, 5.0, 6.25, 7.5, 10.0, 1e9],
+  "ks_abs_eta_edges": [0, 0.9, 1.6, 2.4],
+  "n_bins": 27,
+  "chosen_from": "reference-region sideband-subtracted data K_S0 counts per bin only (no Data/MC ratio): >= 612 per bin; the first edge 2.5 merges the < 2 GeV bin (about 60 candidates)",
+  "fit_yields": "N_fit[kb] = Y_fit,data(ref, kb) / Y_fit,MC(ref, kb)",
+  "sideband_yields": "N_sb[kb] = Y_sb,data(ref, kb) / Y_sb,MC(ref, kb); sideband ratios are normalised only with N_sb (Stage 1A reused N_fit for them)",
+  "beta_1_coupling": "per-pair weight N[kb] / F_ref[kb](beta_1), F_ref[kb] = MC composition-weighted mean of (1 + beta_1 l_a)(1 + beta_1 l_b) over the reference pairs of bin kb, l = ln(pT / 2 GeV): the reference stays predicted at N[kb] on average while every gap-1 leg carries the beta_1 slope",
+  "fallback": "as Stage 1A (bin without a usable reference -> inclusive ratio, 10% error, flagged); counted and reported"
+ },
+ "chi2_criterion": {
+  "quantity": "binned-model chi2 / ndf, nominal, fit yields and sideband yields separately",
+  "restored_if": "p > 0.01 for both yield types",
+  "no_scaling": "v2 covariances are never scaled by sqrt(chi2/ndf), whatever the outcome; if p < 0.01 the report says so and quotes the v1-style scale as a diagnostic only"
+ },
+ "beta_1_isotropy": {
+  "idea": "at fixed K_S0 pT the leg pT sharing follows from isotropic two-body decay, so Data/MC versus the leg-pT asymmetry measures the reference-region pT slope with the per-bin normalisation floating free",
+  "sample": "reference-region pairs (gap 1, probe |d0| < 1.25 cm), sel10",
+  "cells": "27 normalisation bins kb x z = max(pT_1, pT_2) / (pT_1 + pT_2) with edges [0.5, 0.6, 0.7, 0.8, 0.9, 1.0]",
+  "model": "Y_data(c) / Y_MC(c) = n_kb x F_c(beta_1), F_c = MC composition-weighted mean of (1 + beta_1 l_a)(1 + beta_1 l_b) in cell c; 27 free n_kb, one beta_1; least squares with the Stage 1A cell-use rule",
+  "yields": "primary fit yields; sideband yields refit as the method shift",
+  "error": "bootstrap (same replicas as the main fit); the main binned fit uses the beta_1 of its own replica (fixed), so its error propagates into s and beta_2, beta_3",
+  "saturation_variant": "l = ln(min(pT, 4 GeV) / 2 GeV) everywhere (isotropy fit, binned fit, interface); refitted in every replica"
+ },
+ "sf_models": {
+  "binned": "S(leg) = s[gap, d0 bin, |eta| band] x (1 + beta_gap l); s = 1 in the reference bins; beta_1 fixed at the isotropy value of the replica; beta_2, beta_3 free and absolute (relative to MC, not to the reference)",
+  "pinned_rule": "a free s whose bin holds the probe of no usable cell is pinned at 1 (prior row sd 1e-3), as in Stage 1A (now pre-registered); a pinned value is not a measurement",
+  "ptbinned": "diagnostic only (red-line diagnostic), as Stage 1A",
+  "ramp": "as Stage 1A (holdout tasks)",
+  "covariance": "cov_stat = bootstrap correlations x per-parameter variance max(var_bootstrap, var_Laplace) (no chi2 scale); method shift = sideband refit (own normalisation) minus fit-yield fit; cov_total = cov_stat + shift shift^T"
+ },
+ "r_lt_4p4": {
+  "nuisance": "absolute per-track efficiency factor (1 + eps_abs), eps_abs ~ N(0, 0.023), one nuisance fully correlated over all tracks it applies to",
+  "applies_to": "region 1: tracks with truth production radius r < 4.4 cm, and tracks without a truth match (assumed prompt / pile-up)",
+  "per_track": "matched r < 4.4 cm: s[1, d0 bin, |eta|] (= 1 below 1.25 cm) x (1 + beta_1 l) x m*_1(cell) x f_1(n) x (1 + eps_abs); unmatched: (1 + beta_1 l) x (1 + eps_abs)"
+ },
+ "red_line_diagnostic": {
+  "rename": "the Stage 1A '5% ln pT red line' is renamed 'low-power ln pT diagnostic'; it no longer shrinks any conclusion",
+  "computed": "the Stage 1A rule exactly (restricted small-|d0| pT-binned fit, |t[>4]/t[1-2] - 1| > 0.05 in gap 2 or 3) on data with the v2 recipe, and in every MC-MC null-closure replica (truth: no pT dependence) -> false-RED rate of the rule"
+ },
+ "regions": {
+  "purpose": "one exact 5-region split for Stage 2B's three columns (share of tracks / of the central shift / of tagger sensitivity)",
+  "grid": "Step 0A / Fig 2 grid: r edges [1,2,3,4.4,5.8,7.3,8.75,10.2,13,16,19,22,25.5], |d0| edges [0,.01,.02,.035,.05,.075,.1,.15,.2,.3,.45,.65,.9,1.25,1.75,2.5,3.5] cm, pT edges [0.7,1,1.5,2,3,4,6,8,12,20,50,1e4] GeV; occupancy H2_sel10 / H3_sel10 of outputs/stage1/coverage_grids.npz (data unchanged in Stage 2A); occupied = >= 10 sideband-subtracted data K_S0 legs",
+  "R1": "r < 4.4 cm (plus tracks without truth match, reported as sub-row R1u)",
+  "R2": "4.4 <= r < 25.5 cm, (r, |d0|) cell occupied, (r, |d0|, pT) cell not occupied: |d0| covered, pT not",
+  "R3": "4.4 <= r < 25.5 cm, (r, |d0|) cell not occupied or |d0| >= 3.5 cm (outside the grid = not occupied): |d0| beyond coverage",
+  "R4": "r >= 25.5 cm",
+  "R5": "4.4 <= r < 25.5 cm, (r, |d0|, pT) cell occupied: inside 3D coverage",
+  "variables": "truth r, truth |d0| (dxy_true), truth pT of the matched particle",
+  "unified_coverage": "3D coverage = R5 / all truth-matched tracks of usable signal jets (Stage 1B frozen jet definition; mS = 40 eval split, mS = 15 all jets). This single definition replaces both the Fig 2 v1 16.6% (Step 0A population: pT > 2 GeV, |d0| < 3.5 cm, 1 < r < 25.5 cm, hadrons + muons, all matched-table tracks) and the Stage 1B 11.9%; the Step 0A-population number is quoted once for continuity"
+ },
+ "spatial_map": {
+  "raw": "as Stage 1A (m = sqrt(R2 share ratio), cell-use rule, sum_c w_c m_c = 1 per (gap, |eta| band), run shares from the data reference region); statistical variance v_c = (m_c x 0.5 x rel. error)^2 as Stage 1A",
+  "shrinkage": "empirical Bayes per gap: m_c = mu_b + delta_c, delta_c ~ N(0, tau_g^2) (tau per gap, mu per (gap, |eta| band)), observed m_c ~ N(m_c, v_c); tau_g^2 by maximum marginal likelihood in [0, 1] with mu_b profiled (precision-weighted); posterior mean m*_c = mu_b + B_c (m_c - mu_b), B_c = tau^2 / (tau^2 + v_c); posterior variance p_c = tau^2 v_c / (tau^2 + v_c); then sum_c w_c m*_c = 1 per band (same cells and weights as the raw constraint); cells without a raw m: m* = 1, p = tau^2",
+  "replaces": "the Stage 1A pair factor max(m^2 - var, 0) (sqrt(m^2 - var) per track) is dropped",
+  "pair_factor_in_fit": "E[m^2] = m*^2 + p, averaged over run blocks with the run shares; joint S-m fit alternated twice as Stage 1A",
+  "posterior_samples": "m_samples_shrunk[t], t = 1..200: tau_t^2 = the shrinkage tau^2 of bootstrap replica t, m*(tau_t^2) from the nominal raw map, plus sqrt(p_c(tau_t^2)) z_tc (z from numpy default_rng(20261216 + t)), renormalised per band",
+  "per_track": "m*_gap(cell) nominal; m_samples_shrunk for the map uncertainty"
+ },
+ "double_loss": {
+  "removed": "the ln S -> ln S x 2 / (2 - rho) prescription and the rho* criterion are removed from the interface",
+  "primary": "the exported S is the independent-loss single-track SF; Stage 2B's primary is the fixed per-track loss (rule-literal)",
+  "exact_formula": "P(both legs survive) / P_MC = rho min(S_a, S_b) + (1 - rho) S_a S_b; used for any inversion of pair yields to S at rho != 0 (formal for S > 1)",
+  "rho_grid_refits": "binned model refitted at rho in {0, 0.2, 0.35, 0.5, 0.7, 1.0} with the exact pair factor (nominal replica, Laplace covariance), exported as a sensitivity table",
+  "rho_value": "re-measured with the Stage 1A York method on the v2 raw map and the Stage 1A R1 table (first-order slope 2 - rho; the exact formula changes the slope by O((ln R)^2) < 1e-3); prior truncated to [0, 1] (user decision of Stage 1A)"
+ },
+ "pre_drop": {
+  "baseline": 0.85,
+  "injection": "keep iff U < 0.85 s (rho = 0 primary), reference keep iff U < 0.85 with the same U (coupled); clipping only for s > 1 / 0.85 = 1.176, fraction reported"
+ },
+ "holdout_tasks": {
+  "inner_d0": {
+   "definition": "the 18 Stage 1A tasks unchanged (gap x |d0| boundary x |eta| band; ramp model with leave-one-gap-out priors; odd calibrate, even test), rerun with the v2 recipe (27-bin odd normalisation, beta_1 fixed at the odd-event isotropy value)",
+   "scope_note": "these tasks test |d0| extrapolation only, about 11% of tagger sensitivity"
+  },
+  "pt": {
+   "definition": "calibrate: odd events, non-reference cells, candidates with both legs pT < 4 GeV; normalisation from all odd reference pairs; beta_1 from the odd isotropy fit restricted to pairs with both legs pT < 4 GeV; binned model. Test: even events, non-reference candidates with probe pT >= 4 GeV",
+   "tasks": "gap 2 x |eta| band (3) + gap 3 x |eta| band x probe |d0| < 1.0 / >= 1.0 cm (6) = 9",
+   "counts_seen": "sideband-subtracted data counts only: gap 2 about 300-950 per band (|d0| >= 0.5 cm only 10-22, hence not split), gap 3 830-3400 (|d0| < 1) and 130-420 (|d0| >= 1); gap 1 has no probe pT >= 4 GeV outside the reference"
+  },
+  "leave_one_gap_out": {
+   "definition": "held-out gap k predicted from the neighbouring gap's own odd-event all-|d0| ramp fit (weak priors delta ~ N(0, 3), ln s ~ N(0, 1); gap 1 with A = 1 and beta_1 = isotropy value), applied with gap k's Step 0A ramp shape: k = 1 <- gap 2, k = 3 <- gap 2, k = 2 <- mean of ln S from gap 1 and gap 3; test: even events of gap k, all |d0| and pT, reference cells excluded",
+   "tasks": "held-out gap x |eta| band = 9"
+  },
+  "baselines": "for every class: 'constant' (inner: A[gap, eta] x (1 + beta l) with delta = ln s = 0; pT: the same fit with no pT slope, beta = 0 in every gap; leave-one-gap-out: the neighbour's A only) and 'none' (S = 1)",
+  "pull": "(Y_even - P_even) / sqrt(sigma_Y^2 + sigma_P^2), sigma_P from the calibration fit (Laplace, via gradient) + MC statistics + normalisation, as Stage 1A",
+  "summary": "per class and baseline: mean, RMS, 68% coverage, N_eff = N^2 / sum C_ij and (sum lambda)^2 / sum lambda^2 from the bootstrap correlation of the numerators"
+ },
+ "mc_mc_closure": {
+  "pseudo_data": "LO third 1, PU x generator weight, treated exactly as data (weighted yields); run blocks per event by hash with the Stage 1A data run shares; odd / even by event number",
+  "templates": "LO third 0",
+  "null": "truth S = 1; full v2 pipeline (27-bin normalisation, beta_1 isotropy, binned fit, shrunk map, density, all three task classes, red-line diagnostic); 50 bootstrap replicas",
+  "injection": "pseudo-data candidate weights x S_inj(a) S_inj(b), S_inj = (1 + 0.05 ln(pT / 2)) x (0.95 if gap 3 and |d0| >= 2.0 cm else 1), all legs (beta_true = 0.05 in every gap including the reference); 20 replicas; recovery of beta_1, beta_2, beta_3 and s[3, |d0| >= 2] in pulls",
+  "criteria": "(1) binned chi2 p > 0.01 (fit and sideband yields); (2) chi2 of (s - 1) with cov_stat over the free s, p > 0.01; beta_1, beta_2, beta_3 within 2 sigma of 0 (null) or of 0.05 (injection); (3) map: shrunk tau_g vs raw spread; (4) downstream residual",
+  "downstream_residual": "relative Delta eps_S of the closure interface injected into the Stage 1B frozen models (read-only; mS = 40 eval jets; rho = 0; 0.85 pre-drop, coupled reference; thresholds = the stored Stage 1B eps_B = 1e-3 and eps_S = 50% thresholds) for: full v2 recipe (shrunk map + density), v2 without map, raw-map recipe (Stage 1A sqrt(m^2 - var)); aim: smaller |residual| with the shrunk map than with the raw map; the residual is recorded as a closure systematic for Stage 2B, no correction is applied",
+  "tests": "tests/test_stage2a.py: shrinkage estimator, exact two-leg formula, region classifier, third-2 guard; tests/test_closure_v2.py: end-to-end injection closure (replica 0) recovers beta and s within 3 sigma"
+ },
+ "local_density": {
+  "variable": "as Stage 1A (stored tracks pT > 0.7 GeV, |dxy| > 100 um within dR < 0.4 of the K_S0 direction, legs excluded); signal tracks: n_dens of Stage 1B (other stored tracks within dR < 0.4 of the track)",
+  "edges": [0, 1, 2, 3, 5, 8, 10, 12, 15, 999],
+  "primary": "double ratio DR_k(n) = R2_k(n) / R2_ref(n) per gap (Stage 1A quantity); the single ratio R2_ref(n) is reported as a diagnostic only (it mixes K_S0 production-vs-density mismodelling with efficiency)",
+  "slope": "gamma_k from ln DR vs the bin-mean n over all bins with Y >= 30 in data and MC (both sides of the ratio)",
+  "per_track": "n < 12: f_k(n) = sqrt(DR_k(bin(n)) / DRbar_k), DRbar_k = K_S0 MC-weighted mean of DR_k over gap k; n >= 12 (sparse): f_k(n) = f_k(10-12) x exp(gamma_k (n - nbar_10-12) / 2); gap from the Stage 1B mapping (r < 7.3 -> 1, 7.3-10.2 -> 2, >= 10.2 -> 3); unmatched tracks: 1",
+  "uncertainty": "bootstrap replicas of the DR table and gamma (exported whole) + for n >= 12 an extra per-gap nuisance = half the bootstrap sd of the measured ln DR_k(n >= 12) bins (sparse region kept in the error budget)",
+  "preview": "the v1 (gamma +- 1 sigma) and v2 (replica sd) density uncertainties are both injected into the Stage 1B frozen models at the 0.85 baseline as a preview of the compression; Stage 2B recomputes it"
+ },
+ "bootstrap": {"replicas": 200, "closure_null_replicas": 50, "closure_injection_replicas": 20, "weights": "Poisson(1) per event, Stage 1A hash (salt 1 data / pseudo-data, salt 2 templates)", "G_prior_sampling": true},
+ "outputs": {
+  "interface": "outputs/stage2/calibration_interface_v2.json + calibration_interface_v2.npz (sha256 recorded, frozen, read-only)",
+  "report": "outputs/stage2/stage2a_report.md",
+  "fig1": "outputs/stage2/figs/fig1_v2_calibration_extrapolation.png",
+  "fig2": "outputs/stage2/figs/fig2_v2_3d_coverage.png",
+  "other": "outputs/stage2/replicas_v2/, outputs/stage2/summary_v2.json, outputs/stage2/closure_v2.json, outputs/stage2/tape_status.json"
+ },
+ "tape_check": "read-only metadata query of records 74177 / 74175 / 36239 / 36237; nothing downloaded; if still not online Stage 2B keeps the online samples"
+}

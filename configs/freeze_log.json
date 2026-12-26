@@ -1,0 +1,196 @@
+{
+ "entries": [
+  {
+   "file": "configs/ks_cuts_0b.json",
+   "sha256": "f8d43b4b3da040187956abd9dfe233817a166081e10da29c2769aace65c49670",
+   "bytes": 16373,
+   "frozen_at": "2026-12-15 21:51:14",
+   "logged_at": "2026-12-15 23:01:02",
+   "note": "K_S0 geometric cuts, calibrated on 24 DY aMC@NLO 35668 train-third files (Step 0B); frozen at creation, never to be retuned on data"
+  },
+  {
+   "file": "configs/manifests/gate0_closure.json",
+   "sha256": "1387b0e88053825da113d2503d91b0db7c9559b87e73821232d8f81bd7b56103",
+   "bytes": 54808,
+   "frozen_at": "2026-12-15 23:02:32",
+   "logged_at": "2026-12-15 23:02:32",
+   "note": "Gate 0 closure manifest: 30 DoubleMuon (10 Step 0B + 20 new), 60 DY LO 35670, 24 DY aMC@NLO 35668 electrons-only"
+  },
+  {
+   "file": "configs/pu_reweight_rule.json",
+   "sha256": "f735e480d68cb1709d50a5aa96bb348a005c3482c7c100f830042b3e81ae24b7",
+   "bytes": 2083,
+   "frozen_at": "2026-12-15 23:15:23",
+   "logged_at": "2026-12-15 23:15:23",
+   "note": "PU reweighting recipe (ngoodpv, Z events, min_count 100 merged tails, cap 5, renormalised); frozen before any closure skim exists (data/skims/closure holds only _test)"
+  },
+  {
+   "file": "configs/closure_rules.json",
+   "sha256": "28da8fec27c1e39709c4b2481cbf74264ff01b91c6e2ff2abe59764533cd3bc1",
+   "bytes": 5271,
+   "frozen_at": "2026-12-15 23:15:23",
+   "logged_at": "2026-12-15 23:15:23",
+   "note": "Gate 0 closure judgement rules for items 4, 5, 7 (fixed-tail fit, sideband, new item-5 criteria, new jet definition, eval >= 100k); frozen before any closure skim exists"
+  },
+  {
+   "file": "configs/layouts/pat_Electron_v38.json",
+   "sha256": "8d507ff4d29eea7a5c63868ddd20c7b3562a6d584c3b8033d0547cfb659fbe70",
+   "bytes": 3876,
+   "frozen_at": "2026-12-15 23:15:23",
+   "logged_at": "2026-12-15 23:15:23",
+   "note": "member-wise layout of pat::Electron v38 from the streamers of one DoubleMuon 2016H and one DY 35670 file"
+  },
+  {
+   "file": "data/aux/golden_json/Cert_271036-284044_13TeV_Legacy2016_Collisions16_JSON.txt",
+   "sha256": "e63961f7d175746c3d1ba985d293de0a822d041094c7991c41cffa661d982e28",
+   "bytes": 11686,
+   "frozen_at": "2026-12-16 10:54:17",
+   "logged_at": "2026-12-16 10:54:17",
+   "note": "CMS 2016 UL golden JSON (Open Data record 14220), downloaded 2026-12-16 with the user's approval; Stage 1 event mask on (run, lumi) of the DoubleMuon skims"
+  },
+  {
+   "file": "configs/pu_reweight_rule_stage1.json",
+   "sha256": "2897c1fa0df6ac06568c680240916e8ebb01eae0aa56a1bcb8772a4189378926",
+   "bytes": 2408,
+   "frozen_at": "2026-12-16 10:54:17",
+   "logged_at": "2026-12-16 10:54:17",
+   "note": "Stage 1 PU rule: v1 recipe, golden-masked data, LO sf_denom third only"
+  },
+  {
+   "file": "configs/pu_table_stage1_lo.json",
+   "sha256": "fe239f8b090365c26c3562b3f752daa868260d3b19fc5bb664fc4b27262ece66",
+   "bytes": 3226,
+   "frozen_at": "2026-12-16 10:54:18",
+   "logged_at": "2026-12-16 10:54:18",
+   "note": "Stage 1 PU table for LO DY sf_denom (derived by scripts/stage1/pu_stage1.py from pu_reweight_rule_stage1.json)"
+  },
+  {
+   "file": "configs/stage1a_rules.json",
+   "sha256": "f6cb466aa050f1bf055e818a9b6a9e53021c8a971ec8d39d59777a503af4b10f",
+   "bytes": 10199,
+   "frozen_at": "2026-12-16 10:59:54",
+   "logged_at": "2026-12-16 10:59:54",
+   "note": "Stage 1A analysis rules (binning, reference, yields, SF models, 18 holdout tasks, spatial map, rho, close-pair, density, bootstrap), frozen before any Stage 1 data/MC ratio was computed"
+  },
+  {
+   "file": "outputs/stage1/calibration_interface.npz",
+   "sha256": "15af5ecdab0c3ea4a559a004a3cc18f7a0652eaf964a7c2ccf6b0efd6b80b701",
+   "bytes": 570121,
+   "frozen_at": "2026-12-16 15:55:23",
+   "logged_at": "2026-12-16 15:55:23",
+   "note": "Stage 1A calibration interface (read-only for Stage 1B/2/3)"
+  },
+  {
+   "file": "outputs/stage1/calibration_interface.json",
+   "sha256": "62459722657f5cfc6630ab11af725d46cd7ce9f4ef94c07dc87864b1a2c461df",
+   "bytes": 22204,
+   "frozen_at": "2026-12-16 15:55:23",
+   "logged_at": "2026-12-16 15:55:23",
+   "note": "Stage 1A calibration interface (read-only for Stage 1B/2/3)"
+  },
+  {
+   "file": "configs/stage1b_rules.json",
+   "sha256": "75cf3ae85f9f961f61280bcc664118b5b29e8e1b0183abb9fef2fc543e73e513",
+   "bytes": 13007,
+   "frozen_at": "2026-12-16 16:15:25",
+   "logged_at": "2026-12-16 16:15:25",
+   "note": "Stage 1B pre-registration (frozen before any classifier training)"
+  },
+  {
+   "file": "configs/stage2a_rules.json",
+   "sha256": "0cf69a3b94a655cd4d52e1592cc0257e28cad94e1188cca2d9e4889325a8711d",
+   "bytes": 17575,
+   "frozen_at": "2026-12-16 20:57:05",
+   "logged_at": "2026-12-16 20:57:05",
+   "note": "Stage 2A pre-registration (frozen before any Stage 2A fit)"
+  },
+  {
+   "file": "outputs/stage2/calibration_interface_v2.npz",
+   "sha256": "f3b52bc97d443c85758bfd2257f0280db6190be6a71d8c601cb13e7064e98476",
+   "bytes": 566009,
+   "frozen_at": "2026-12-16 23:28:19",
+   "logged_at": "2026-12-16 23:28:19",
+   "note": "Stage 2A calibration interface v2 (read-only for Stage 2B/3)"
+  },
+  {
+   "file": "outputs/stage2/calibration_interface_v2.json",
+   "sha256": "57911f51526edb90a7d84970f16769a88d13f04efdd78c81932ee7a9d0f8c7cb",
+   "bytes": 126686,
+   "frozen_at": "2026-12-16 23:28:19",
+   "logged_at": "2026-12-16 23:28:19",
+   "note": "Stage 2A calibration interface v2 (read-only for Stage 2B/3)"
+  },
+  {
+   "file": "configs/stage2a_v2p1_rules.json",
+   "sha256": "124e889a1c3bc5be4b38a3d8b0089c81b9d62001abb51cff4817039baf2c9133",
+   "bytes": 11264,
+   "frozen_at": "2026-12-17 07:12:59",
+   "logged_at": "2026-12-17 07:12:59",
+   "note": "Stage 2A v2.1 rules amendment (D1-D5 of 2026-12-17), frozen before any v2.1 fit"
+  },
+  {
+   "file": "outputs/stage2/calibration_interface_v2p1.npz",
+   "sha256": "d18bbb2679278f3afaa119b84eca43697a61f0a9b67a19270dce416744584a6e",
+   "bytes": 1018141,
+   "frozen_at": "2026-12-17 11:23:16",
+   "logged_at": "2026-12-17 11:23:16",
+   "note": "Stage 2A calibration interface v2.1 (read-only for Stage 2B/3)"
+  },
+  {
+   "file": "outputs/stage2/calibration_interface_v2p1.json",
+   "sha256": "039df1ab846530253fa8983955207108cea29cd647291ed0998d14c8f4ea0201",
+   "bytes": 1595896,
+   "frozen_at": "2026-12-17 11:23:16",
+   "logged_at": "2026-12-17 11:23:16",
+   "note": "Stage 2A calibration interface v2.1 (read-only for Stage 2B/3)"
+  },
+  {
+   "file": "configs/stage2b_rules.json",
+   "sha256": "85610dde706d335ae96b38a2edb6c2f36fa50212fc40b2be7a26ec375860f537",
+   "bytes": 21212,
+   "frozen_at": "2026-12-17 11:42:33",
+   "logged_at": "2026-12-17 11:42:33",
+   "note": "Stage 2B rules (joint training, budget, vertex, extra tracks, 200 out-of-model toys); frozen before any Stage 2B training or toy"
+  },
+  {
+   "file": "configs/manifests/stage2c_dy_ks_extra.json",
+   "sha256": "0b210cf12956074c73d48f015ac5cc767d11d7748e036294dadee98100593be6",
+   "bytes": 88713,
+   "frozen_at": "2026-12-17 15:50:36",
+   "logged_at": "2026-12-17 15:50:36",
+   "note": "Stage 2C K_S0-template extension: 180 new online LO DY 35670 files (spread rule), the 60 Gate 0 files excluded"
+  },
+  {
+   "file": "configs/stage2c_rules.json",
+   "sha256": "930bc34a878b82fad971ea60ba33ccd18b5592c10a6b8d4a84171786a14b6bde",
+   "bytes": 16156,
+   "frozen_at": "2026-12-17 15:56:56",
+   "logged_at": "2026-12-17 15:56:56",
+   "note": "Stage 2C rules (Paper-Freeze revision): frozen before any new 35670 file is read and before any Stage 2C fit, downstream run or toy"
+  },
+  {
+   "file": "outputs/stage2/calibration_interface_v2p2.npz",
+   "sha256": "4b31f60c6cd4d34d8dd5445071fc0df618a0a851dc5c8e85683086b5e4763eea",
+   "bytes": 2597293,
+   "frozen_at": "2026-12-19 01:52:12",
+   "logged_at": "2026-12-19 01:52:12",
+   "note": "Stage 2C calibration interface v2.2 (read-only for Stage 2C downstream / Stage 3)"
+  },
+  {
+   "file": "outputs/stage2/calibration_interface_v2p2.json",
+   "sha256": "b26638ece47eca4fbdde5fdf287315cdc4da0b87909b4f04cb4c73532a192b09",
+   "bytes": 184717,
+   "frozen_at": "2026-12-19 01:52:12",
+   "logged_at": "2026-12-19 01:52:12",
+   "note": "Stage 2C calibration interface v2.2 (read-only for Stage 2C downstream / Stage 3)"
+  },
+  {
+   "file": "configs/manifests/paper_freeze_code.json",
+   "sha256": "c8c8997362d68271769945295b15313943a5644d6cff2b06667b35ef7d58dacc",
+   "bytes": 25320,
+   "frozen_at": "2026-12-21 16:39:14",
+   "logged_at": "2026-12-21 16:39:14",
+   "note": "Paper Freeze: SHA256 list of all experiment code (scripts/, src/, tests/) and remaining configs; no experiment code changes after this point"
+  }
+ ]
+}

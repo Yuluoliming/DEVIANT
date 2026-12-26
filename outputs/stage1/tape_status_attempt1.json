@@ -1,0 +1,89 @@
+{
+ "queried_utc": "2026-12-16T22:44:46+00:00",
+ "api": "https://opendata.cern.ch/api/records/",
+ "records": [
+  {
+   "recid": 74177,
+   "title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8",
+   "mode": "ZH",
+   "mS": 40,
+   "ctau_mm": 10.0,
+   "availability": "QUERY FAILED",
+   "n_files": 23,
+   "events": 49999,
+   "snapshot_availability": "requested",
+   "snapshot_details": {
+    "on demand": 22,
+    "online": 1
+   },
+   "snapshot_online_files": 1
+  },
+  {
+   "recid": 74175,
+   "title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8",
+   "mode": "ZH",
+   "mS": 40,
+   "ctau_mm": 100.0,
+   "availability": "QUERY FAILED",
+   "n_files": 26,
+   "events": 50000,
+   "snapshot_availability": "requested",
+   "snapshot_details": {
+    "on demand": 25,
+    "online": 1
+   },
+   "snapshot_online_files": 1
+  },
+  {
+   "recid": 36239,
+   "title": "ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8",
+   "mode": "ggH",
+   "mS": 40,
+   "ctau_mm": 10.0,
+   "availability": "QUERY FAILED",
+   "n_files": 41,
+   "events": 268402,
+   "snapshot_availability": "requested",
+   "snapshot_details": {
+    "on demand": 40,
+    "online": 1
+   },
+   "snapshot_online_files": 1
+  },
+  {
+   "recid": 36237,
+   "title": "ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8",
+   "mode": "ggH",
+   "mS": 40,
+   "ctau_mm": 100.0,
+   "availability": "requested",
+   "availability_details": {
+    "on demand": 38,
+    "online": 1
+   },
+   "n_files": 39,
+   "events": 269264,
+   "online_files": 1,
+   "online_MB": 978.2,
+   "snapshot_availability": "requested",
+   "snapshot_online_files": 1
+  }
+ ],
+ "attempts": [
+  {
+   "recid": 74177,
+   "utc": "2026-12-16T22:50:04+00:00",
+   "error": "https://opendata.cern.ch/api/records/74177: HTTP Error 504: Gateway Time-out"
+  },
+  {
+   "recid": 74175,
+   "utc": "2026-12-16T22:55:21+00:00",
+   "error": "https://opendata.cern.ch/api/records/74175: HTTP Error 504: Gateway Time-out"
+  },
+  {
+   "recid": 36239,
+   "utc": "2026-12-16T23:00:39+00:00",
+   "error": "https://opendata.cern.ch/api/records/36239: HTTP Error 504: Gateway Time-out"
+  }
+ ]
+}

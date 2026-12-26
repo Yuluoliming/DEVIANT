@@ -1,0 +1,98 @@
+{
+ "name": "stage1b_rules",
+ "version": 1,
+ "purpose": "Stage 1B (MVP Fig 3): LightGBM (hand-made 3D DOCA features) vs ParT + 3D DOCA, 5 seeds each; read-only calibration-shift injection on signal; Z->mumu data validation. Written and frozen before any classifier was trained or any score was computed.",
+ "user_decisions_2026_12_17": {
+  "1": "red line: the frozen interface (literal RED, validity_region) is not modified; Stage 1B reports two views in parallel: (a) results restricted to the 3D data-covered region, with the total signal-efficiency shift split into the part from tracks inside vs outside the 3D coverage; (b) full acceptance with the ln pT slope nuisance (beta_2, beta_3) and the red-line envelope propagated explicitly",
+  "2": "rho prior truncated to [0, 1] (B ~ Bernoulli(rho)); Fig 3 shows the shift as a continuous curve over rho in {0, 0.2, 0.35, 0.5, 0.7, 1.0} with the truncated-posterior 68% interval marked",
+  "3": "all 9 non-preregistered Stage 1A choices accepted and kept in the interface list",
+  "4": "Stage 1B unlocked"
+ },
+ "read_only_inputs": {
+  "calibration_interface_json": {"file": "outputs/stage1/calibration_interface.json", "sha256": "62459722657f5cfc6630ab11af725d46cd7ce9f4ef94c07dc87864b1a2c461df"},
+  "calibration_interface_npz": {"file": "outputs/stage1/calibration_interface.npz", "sha256": "15af5ecdab0c3ea4a559a004a3cc18f7a0652eaf964a7c2ccf6b0efd6b80b701"},
+  "coverage_grids": "outputs/stage1/coverage_grids.npz (the interface validity_region; H3_sel10 >= 10 = data-occupied (r, |d0|, pT) cell)",
+  "pu_table_lo": "configs/pu_table_stage1_lo.json (sha256 fe239f8b...)",
+  "covparam": "data/aux/covparam/CovarianceParameterization_version0.root (V01-00-01, sha256 a32a0894...): classifier inputs only, never the K_S0 cuts",
+  "jet_definition": "src/deviant/jets.py + configs/closure_rules.json item7 (frozen): slimmedJets pT > 20 GeV, |eta| < 2.4, no isolated mu/e within dR < 0.4, usable = n1hp >= 3 (highPurity tracks pT > 1 GeV, |dxy_bs| > 0.05 cm, dR < 0.4)"
+ },
+ "samples": {
+  "background": {
+   "sample": "LO DY 35670 (dy_lo_mlm, 60 files, data/skims/closure/dy_lo_mlm)",
+   "train": "event % 3 == 1 (third == 1); split by hash(run, lumi, event) into fit (85%) and validation (15%, early stopping and model selection only)",
+   "eval": "event % 3 == 2 (third == 2): all working points, thresholds and background rates",
+   "forbidden": "event % 3 == 0 (sf_denom) is never read by Stage 1B code (rows dropped at load, asserted)",
+   "jets": "all usable jets of all events (not only Z events)"
+  },
+  "signal": {
+   "sample": "the 10 online mS = 40 GeV files (ZH, W+H, W-H, ggZH, ggH x ctau 10 / 100 mm), re-streamed with the frozen v2 skim (configs/manifests/stage1b_restream.json) for the packed covariance and electrons",
+   "jets": "usable jets (frozen definition) within dR < 0.4 of a b quark from an S decay (Step 0A label: sq table kind == 1, |pdgId| == 5)",
+   "split": "by hash(recid, run, lumi, event): train 60% / validation 15% / eval 25%; every jet of an event goes to the same split (asserted: no (recid, run, lumi, event) in two splits)",
+   "light_llp_check": "the 9 online mS = 15 GeV files: all usable signal jets, evaluated with the frozen models only (nominal efficiency and the independent-loss central shift)"
+  },
+  "data": "30 DoubleMuon files (Gate 0 closure manifest), golden JSON mask, Z -> mu mu events (z_pass), usable jets",
+  "nlo": "aMC@NLO DY 35668 (24 files, re-streamed with the v2 skim): evaluation only (background-rate cross-check), weight = sign(generator weight) x PU weight"
+ },
+ "weights": {
+  "pu": "LO: configs/pu_table_stage1_lo.json by ngoodpv. aMC@NLO: the same frozen recipe (configs/pu_reweight_rule_stage1.json) re-derived on aMC@NLO Z events vs the masked data, recorded with its sha256. Signal: the LO table (same UL16 pileup scenario); signal efficiencies are quoted PU-weighted, unweighted reported",
+  "kinematic": "LO background per-jet weight w_kin = R2(jet pT, |eta|) x R1(ngoodpv): R2 = (data usable jets per Z event in the (pT, |eta|) bin) / (LO PU-weighted usable jets per Z event in the bin); R1 = data / (LO x R2) usable-jet ngoodpv shape ratio (normalised); derived from data Z events and LO TRAIN-third Z events only; bins pT [20, 40, 80, 200, inf) GeV x |eta| [0, 0.9, 1.6, 2.4], ngoodpv [0, 12, 17, 22, inf); a bin with < 50 data jets or LO N_eff < 50 is merged into its lower neighbour along pT (ngoodpv for R1)",
+  "background_primary": "PU x kinematic (applied to every LO usable jet in train and eval); 'unweighted' = PU only, reported; aMC@NLO cross-check",
+  "training": "background weight = PU x kinematic, signal weight = PU; each class normalised to the same total weight"
+ },
+ "baseline_predrop": "every MC track (signal and background, train / validation / eval) is kept iff V_i < 0.95 (the copula below with s_i = 1, rho = 0, its own hash seed 'base'), so that a data/MC scale factor up to 1/0.95 can be injected; data tracks are never dropped. The data/MC background-rate validation compares data with MC evaluated WITHOUT the pre-drop (primary) and with it (reported)",
+ "tracks": {
+  "set": "skim trk rows (charged, ptTrk > 0.7 GeV, |dxy_bs| > 0.01 cm; packedPFCandidates e/mu/pi, lostTracks, eleTracks) with dR(track eta/phi at vertex, jet axis) < 0.4; all qualities kept, highPurity as a feature",
+  "covariance": "sigma_dxy, sigma_dz from src/deviant/covparam.py (unit tests tests/test_covparam.py must pass, including the pull width on truth-matched signal tracks and the agreement with the Step 0A residual table); a track without stored covariance gets sigma = NaN (LightGBM: missing; ParT: sigma feature 0 + flag)",
+  "max_tracks": 40,
+  "order": "descending |dxy_bs| / sigma_dxy (tracks without covariance last)"
+ },
+ "pair_geometry": "for every pair of the (up to 40) jet tracks: helix crossing in the transverse plane and 3D DOCA from the tangent lines at the crossing (the frozen src/deviant/ks.py construction, any charges), crossing radius R_ij w.r.t. the beam spot, z_ij, transverse pointing cos2D of the pair momentum, pi-pi mass",
+ "features_lightgbm": {
+  "jet": ["pt", "eta", "mass", "n_trk", "n_hp", "n1hp"],
+  "tracks": "counts with |dxy|/sigma > 3, 5, 10; the 3 largest |dxy|/sigma and |dz_pv|/sigma_dz; median |dxy|/sigma; largest and median |dxy|; median sigma_dxy; fraction of the jet pT in tracks with |dxy|/sigma > 3; counts with npix == 0 and lost_inner > 0; mean chi2n; number of lostTracks",
+  "pairs": "over all pairs and over pairs of tracks both with |dxy|/sigma > 3: number of pairs, minimum DOCA, DOCA 10/25/50% quantiles, pairs with DOCA < 0.02, 0.05, 0.1 cm, number of distinct tracks in pairs with DOCA < 0.05 cm; for the minimum-DOCA pair: R_ij, cos2D, mass, pair pT; median R_ij of pairs with DOCA < 0.05 cm",
+  "missing": "NaN where undefined (LightGBM native missing handling)"
+ },
+ "features_part": {
+  "track": "log pT, log(pT / jet pT), d_eta, d_phi, dR to the jet axis, charge, signed dxy_bs (tanh(dxy / 1 cm)), dz_pv (tanh(dz / 5 cm)), log1p(|dxy| / sigma_dxy), log1p(|dz| / sigma_dz), log sigma_dxy, log sigma_dz, covariance flag, npix, nhits, npixlay, nstriplay, lost_inner, highPurity, chi2n, source one-hot (PF / lostTracks / eleTracks), PF id one-hot (e / mu / hadron)",
+  "pair": "ln dR, ln kT, ln z, ln m^2 (standard ParT interaction features) + ln(DOCA_3D + 1e-4 cm), ln(R_ij + 1e-2 cm), cos2D: embedded by a pointwise MLP into one additive attention bias per head (the explicit 3D DOCA / R_ij geometric attention bias)",
+  "global": "jet pT, eta, mass, n1hp concatenated to the class token output before the head (the same jet information LightGBM has)"
+ },
+ "models": {
+  "lightgbm": "binary objective, num_leaves 63, learning_rate 0.05, feature_fraction 0.8, bagging_fraction 0.8 (bagging_freq 1), min_child_weight 1e-3, lambda_l2 1, up to 3000 rounds, early stopping 100 rounds on validation binary logloss; seed varies bagging/feature sampling",
+  "part": "embedding 64, 8 heads, 4 particle-attention blocks with pair bias, 2 class-attention blocks, FFN x4, dropout 0.1; AdamW lr 1e-3, weight decay 0.01, cosine schedule with 1 warm-up epoch, 30 epochs, batch 256, mixed precision on the local RTX 4080 (12 GB); the epoch with the lowest validation loss is kept; seed varies initialisation, data order and dropout. If one seed takes more than 2 h locally, stop and report the timing before moving anything to the A100",
+  "seeds": [11, 12, 13, 14, 15],
+  "selection": "no hyperparameter is tuned on the eval splits; the values above are fixed here"
+ },
+ "metrics": {
+  "primary": "signal efficiency eps_S at a fixed background mistag eps_B = 1e-3 (threshold from the LO eval third, PU x kinematic weights, baseline pre-drop)",
+  "secondary": "eps_B at fixed eps_S = 50% (threshold from the nominal signal eval split)",
+  "not_primary": "AUC is reported only as a diagnostic",
+  "not_reported": "eps_B = 1e-4 (MVP)",
+  "data_validation": "eps_B = 1e-2: threshold from LO eval third Z events (PU x kinematic, no pre-drop); background rate in golden-masked data Z events at that threshold; Data/MC with statistical errors (data binomial, MC from the weighted counts); also vs LO PU-only and vs aMC@NLO",
+  "seeds": "every number per seed; summaries = mean and sd over the 5 seeds"
+ },
+ "shift_injection": {
+  "input": "ONLY outputs/stage1/calibration_interface.json + .npz (sha256 above) and the coverage grid; nothing else from Stage 1A",
+  "where": "signal eval jets (mS = 40); thresholds held fixed at their nominal values (eps_B = 1e-3 threshold from the background, eps_S = 50% threshold from the nominal signal); background is never shifted",
+  "track_truth": "reco track -> truth via the Step 0A one-to-one match (D < 10, outputs/gate0/matched); production radius r of the matched particle; unmatched tracks: s = 1",
+  "gap": "r in [4.4, 7.3) gap 1, [7.3, 10.2) gap 2, [10.2, 25.5) gap 3; r < 4.4 cm uses the gap-1 model (extrapolation in r), r >= 25.5 cm the gap-3 model (extrapolation); both are outside the data coverage",
+  "per_track_factor": "s_i = S_binned(gap, |d0_bs| bin, |eta| band) x (1 + beta_gap ln(pT / 2 GeV)) x m_gap(cell) x density factor x close-pair factor; binned parameters and covariance from the interface (cov_total); a pinned parameter (no measurement) takes the ramp-model value of its bin centre; cell = (signed track eta bin, truth vertex phi bin, run block), run block drawn per event by hash with the interface run_block_shares",
+  "copula": "a_i = min(1, 0.95 s_i); group g = (jet, gap, cell); B_g = [U(hash 'B', g) < rho]; keep track i iff (B_g ? U(hash 'Vg', g) : U(hash 'Vi', event, jet, track)) < a_i. Hashes are deterministic in (run, lumi, event, jet, cell, track) (splitmix64). Unit tests (tests/test_copula.py) must show: marginal survival = a_i, pair loss correlation = rho for equal a, reproducibility, independence across groups",
+  "reference": "shift Delta(rho) = eps(shifted, rho) - eps(nominal a = 0.95, rho), the same hashes in both (coupled), i.e. the reference has the same correlation of the baseline drop; the variant with the reference at rho = 0 is reported",
+  "scenarios": {
+   "1_independent": "rho = 0: central (interface nominal SFs, beta, m_nominal) and 100 toys (binned parameters incl. beta ~ MVN(x, cov_total), map = m_samples[t])",
+   "2_correlated": "rho in {0, 0.2, 0.35, 0.5, 0.7, 1.0}: central + 30 toys each; close-pair interpretation A (softer track of each nearest pair with dR < 0.3 in the same jet and gap gets R) and B (both get sqrt R), central R; local density factor exp(gamma_k (n - n_mean_k) / 2) at gamma and gamma +- sd, n = other skim tracks within dR < 0.4 of the track",
+   "3_pt_slope": "beta_2, beta_3 shifted by +-1 sd (interface sigma) and set to the red-line envelope (beta = 16% and 84% quantiles of the restricted-fit red-line ratio / ln 4: gap 2 [-0.0249, +0.1060], gap 3 [-0.0818, +0.0305]), each applied to (i) tracks inside the 3D coverage only, (ii) outside only, (iii) all tracks",
+   "coverage": "a track is inside the 3D coverage iff its truth (r, |d0|, pT) cell of the Step 0A grid has H3_sel10 >= 10 (Fig 2 definition); the total central shift is also split inside / outside / all",
+   "4_strong_correlation": "additional shift A(rho) = Delta(rho) - Delta(0) (central); criterion |A| >= 0.5 |Delta(0)|; the crossing rho* per model and seed by linear interpolation on the rho grid (also the toy-sd version: sd(rho) >= 1.5 sd(0)); compared with the truncated posterior rho ~ N(0.347, 0.461) on [0, 1] (68% central interval) and the bootstrap interval [0.00, 0.94]"
+  },
+  "statistics": "Delta and its statistical error from the per-jet paired pass indicators (coupled hashes); relative shift Delta / eps_nominal is the headline number"
+ },
+ "outputs": {
+  "fig3": "outputs/mvp/fig3_tagger_shift_comparison.png",
+  "report": "outputs/stage1/stage1b_report.md",
+  "summary": "outputs/stage1/stage1b_summary.json",
+  "models": "models/stage1b/ (LightGBM text models, ParT state dicts), sha256 recorded"
+ }
+}

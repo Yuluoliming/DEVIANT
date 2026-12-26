@@ -1,0 +1,224 @@
+{
+ "definition": {
+  "purpose": "one exact 5-region split for Stage 2B's three columns (share of tracks / of the central shift / of tagger sensitivity)",
+  "grid": "Step 0A / Fig 2 grid: r edges [1,2,3,4.4,5.8,7.3,8.75,10.2,13,16,19,22,25.5], |d0| edges [0,.01,.02,.035,.05,.075,.1,.15,.2,.3,.45,.65,.9,1.25,1.75,2.5,3.5] cm, pT edges [0.7,1,1.5,2,3,4,6,8,12,20,50,1e4] GeV; occupancy H2_sel10 / H3_sel10 of outputs/stage1/coverage_grids.npz (data unchanged in Stage 2A); occupied = >= 10 sideband-subtracted data K_S0 legs",
+  "R1": "r < 4.4 cm (plus tracks without truth match, reported as sub-row R1u)",
+  "R2": "4.4 <= r < 25.5 cm, (r, |d0|) cell occupied, (r, |d0|, pT) cell not occupied: |d0| covered, pT not",
+  "R3": "4.4 <= r < 25.5 cm, (r, |d0|) cell not occupied or |d0| >= 3.5 cm (outside the grid = not occupied): |d0| beyond coverage",
+  "R4": "r >= 25.5 cm",
+  "R5": "4.4 <= r < 25.5 cm, (r, |d0|, pT) cell occupied: inside 3D coverage",
+  "variables": "truth r, truth |d0| (dxy_true), truth pT of the matched particle",
+  "unified_coverage": "3D coverage = R5 / all truth-matched tracks of usable signal jets (Stage 1B frozen jet definition; mS = 40 eval split, mS = 15 all jets). This single definition replaces both the Fig 2 v1 16.6% (Step 0A population: pT > 2 GeV, |d0| < 3.5 cm, 1 < r < 25.5 cm, hadrons + muons, all matched-table tracks) and the Stage 1B 11.9%; the Step 0A-population number is quoted once for continuity"
+ },
+ "samples": {
+  "sig40_eval": {
+   "jets": 14731,
+   "tracks": 119520,
+   "matched": 66596,
+   "regions": {
+    "R1u unmatched": {
+     "n": 52924,
+     "share_all": 0.4428045515394913,
+     "share_matched": null,
+     "wshare_all": 0.4576431741900002,
+     "wshare_matched": null,
+     "frac_n_ge8": 0.48550752021767063,
+     "frac_n_ge12": 0.1672587106038848,
+     "by_gap": {
+      "1": 0,
+      "2": 0,
+      "3": 0
+     }
+    },
+    "R1 r<4.4": {
+     "n": 42334,
+     "share_all": 0.35420013386880855,
+     "share_matched": 0.6356838248543456,
+     "wshare_all": 0.345026056742627,
+     "wshare_matched": 0.6361606240086257,
+     "frac_n_ge8": 0.5285586053762933,
+     "frac_n_ge12": 0.179760948646478,
+     "by_gap": {
+      "1": 42334,
+      "2": 0,
+      "3": 0
+     }
+    },
+    "R2 |d0| covered, pT not": {
+     "n": 8824,
+     "share_all": 0.07382864792503346,
+     "share_matched": 0.13250045047750617,
+     "wshare_all": 0.07174138938118571,
+     "wshare_matched": 0.13227710239295187,
+     "frac_n_ge8": 0.4514959202175884,
+     "frac_n_ge12": 0.1486854034451496,
+     "by_gap": {
+      "1": 4008,
+      "2": 1983,
+      "3": 2833
+     }
+    },
+    "R3 |d0| beyond coverage": {
+     "n": 4460,
+     "share_all": 0.037315930388219544,
+     "share_matched": 0.06697098924860352,
+     "wshare_all": 0.036558662930809165,
+     "wshare_matched": 0.06740703018941355,
+     "frac_n_ge8": 0.21928251121076234,
+     "frac_n_ge12": 0.037219730941704034,
+     "by_gap": {
+      "1": 1408,
+      "2": 567,
+      "3": 2485
+     }
+    },
+    "R4 r>=25.5": {
+     "n": 3072,
+     "share_all": 0.02570281124497992,
+     "share_matched": 0.046128896630428254,
+     "wshare_all": 0.025013395282524206,
+     "wshare_matched": 0.04611981280989166,
+     "frac_n_ge8": 0.18717447916666666,
+     "frac_n_ge12": 0.031575520833333336,
+     "by_gap": {
+      "1": 0,
+      "2": 0,
+      "3": 3072
+     }
+    },
+    "R5 inside 3D": {
+     "n": 7906,
+     "share_all": 0.0661479250334672,
+     "share_matched": 0.11871583878911646,
+     "wshare_all": 0.06401732147285374,
+     "wshare_matched": 0.11803543059911724,
+     "frac_n_ge8": 0.46015684290412345,
+     "frac_n_ge12": 0.16316721477358967,
+     "by_gap": {
+      "1": 3010,
+      "2": 1554,
+      "3": 3342
+     }
+    }
+   },
+   "unified_coverage_3d": 0.11871583878911646,
+   "unified_coverage_3d_wjet": 0.11803543059911724,
+   "r_lt_4p4": {
+    "share_of_matched": 0.6356838248543456,
+    "share_of_gap1": 0.8340031520882585
+   },
+   "density": {
+    "median": 7.0,
+    "frac_ge8": 0.4737671932248183,
+    "frac_ge12": 0.15729172923298695
+   }
+  },
+  "sig15": {
+   "jets": 12905,
+   "tracks": 111395,
+   "matched": 63179,
+   "regions": {
+    "R1u unmatched": {
+     "n": 48216,
+     "share_all": 0.432838098657929,
+     "share_matched": null,
+     "wshare_all": 0.4475351505010405,
+     "wshare_matched": null,
+     "frac_n_ge8": 0.5220673635307782,
+     "frac_n_ge12": 0.18460676953708313,
+     "by_gap": {
+      "1": 0,
+      "2": 0,
+      "3": 0
+     }
+    },
+    "R1 r<4.4": {
+     "n": 25893,
+     "share_all": 0.23244310785941918,
+     "share_matched": 0.40983554662150395,
+     "wshare_all": 0.22503055244939285,
+     "wshare_matched": 0.4073210316520178,
+     "frac_n_ge8": 0.673888695786506,
+     "frac_n_ge12": 0.28111844900166066,
+     "by_gap": {
+      "1": 25893,
+      "2": 0,
+      "3": 0
+     }
+    },
+    "R2 |d0| covered, pT not": {
+     "n": 10941,
+     "share_all": 0.09821805287490462,
+     "share_matched": 0.1731746308108707,
+     "wshare_all": 0.0957220823115761,
+     "wshare_matched": 0.17326366084355999,
+     "frac_n_ge8": 0.5033360753130427,
+     "frac_n_ge12": 0.12923864363403711,
+     "by_gap": {
+      "1": 3938,
+      "2": 2373,
+      "3": 4630
+     }
+    },
+    "R3 |d0| beyond coverage": {
+     "n": 1723,
+     "share_all": 0.01546748058709996,
+     "share_matched": 0.027271720033555453,
+     "wshare_all": 0.014940923790161582,
+     "wshare_matched": 0.0270441165690664,
+     "frac_n_ge8": 0.2501450957632037,
+     "frac_n_ge12": 0.042948345908299476,
+     "by_gap": {
+      "1": 238,
+      "2": 84,
+      "3": 1401
+     }
+    },
+    "R4 r>=25.5": {
+     "n": 7080,
+     "share_all": 0.06355761030566902,
+     "share_matched": 0.11206255243039617,
+     "wshare_all": 0.06304600568930632,
+     "wshare_matched": 0.11411767779702893,
+     "frac_n_ge8": 0.15268361581920903,
+     "frac_n_ge12": 0.014265536723163842,
+     "by_gap": {
+      "1": 0,
+      "2": 0,
+      "3": 7080
+     }
+    },
+    "R5 inside 3D": {
+     "n": 17542,
+     "share_all": 0.15747564971497824,
+     "share_matched": 0.2776555501036737,
+     "wshare_all": 0.15372528525852247,
+     "wshare_matched": 0.2782535131383269,
+     "frac_n_ge8": 0.5415003990422985,
+     "frac_n_ge12": 0.1550564359822141,
+     "by_gap": {
+      "1": 5392,
+      "2": 3373,
+      "3": 8777
+     }
+    }
+   },
+   "unified_coverage_3d": 0.2776555501036737,
+   "unified_coverage_3d_wjet": 0.2782535131383269,
+   "r_lt_4p4": {
+    "share_of_matched": 0.40983554662150395,
+    "share_of_gap1": 0.7301824539635092
+   },
+   "density": {
+    "median": 8.0,
+    "frac_ge8": 0.5376311749157157,
+    "frac_ge12": 0.1834153753620665
+   }
+  }
+ },
+ "continuity": {
+  "step0a_population_cov3D_mS40": 0.16585653378391654,
+  "step0a_population_cov3D_mS15": 0.380074794315632,
+  "note": "Step 0A population (pT > 2, |d0| < 3.5, 1 < r < 25.5, hadrons + muons, all matched-table tracks): quoted once for continuity, superseded by unified_coverage_3d"
+ }
+}

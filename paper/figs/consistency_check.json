@@ -1,0 +1,1134 @@
+{
+ "tolerance": 1e-12,
+ "frozen_render": {
+  "fig1a_calibration_sf_map": {
+   "same_shape": true,
+   "max_pixel_difference": 0,
+   "frozen_png_sha256": "250329135ad40afd92147e2ca62c7d0e661b07f7849c7a88c8f26b920d611e1f"
+  },
+  "fig1b_extrapolation_closure": {
+   "same_shape": true,
+   "max_pixel_difference": 0,
+   "frozen_png_sha256": "88948ebfb659062ffefe83481eb9d4e502511b5208bab03e3d92b25fb112d054"
+  },
+  "fig2_3d_coverage": {
+   "same_shape": true,
+   "max_pixel_difference": 0,
+   "frozen_png_sha256": "e48940b5849d7b5799ad011cfc49bd57d25acda7e3df64151f41d9bf9661b90b"
+  },
+  "fig3_tagger_shift_budget": {
+   "same_shape": true,
+   "max_pixel_difference": 0,
+   "frozen_png_sha256": "a3f5e13ea4f0cbca1cc2cfa00bf59fc6dcd600231bd6d29a9492e265bced9563"
+  },
+  "fig4_toy_coverage_benchmark": {
+   "same_shape": true,
+   "max_pixel_difference": 0,
+   "frozen_png_sha256": "1443671e11186fe33e363f333d3066de2d804219ed1ff3a1052a780fde4d9347"
+  }
+ },
+ "layout": {
+  "fig01_coverage": {
+   "width_in": 7.0,
+   "min_font_pt": 7.6,
+   "text_outside_canvas": [],
+   "text_overlaps": []
+  },
+  "fig02_track_factors": {
+   "width_in": 7.0,
+   "min_font_pt": 7.6,
+   "text_outside_canvas": [],
+   "text_overlaps": []
+  },
+  "fig03_calibration_checks": {
+   "width_in": 7.0,
+   "min_font_pt": 7.6,
+   "text_outside_canvas": [],
+   "text_overlaps": []
+  },
+  "fig04_heldout": {
+   "width_in": 7.0,
+   "min_font_pt": 7.6,
+   "text_outside_canvas": [],
+   "text_overlaps": []
+  },
+  "fig05_closure": {
+   "width_in": 7.0,
+   "min_font_pt": 7.6,
+   "text_outside_canvas": [],
+   "text_overlaps": []
+  },
+  "fig06_track_loss": {
+   "width_in": 7.0,
+   "min_font_pt": 7.6,
+   "text_outside_canvas": [],
+   "text_overlaps": []
+  },
+  "fig07_budget": {
+   "width_in": 7.0,
+   "min_font_pt": 7.6,
+   "text_outside_canvas": [],
+   "text_overlaps": []
+  },
+  "fig08_pseudoexperiments": {
+   "width_in": 7.0,
+   "min_font_pt": 7.5,
+   "text_outside_canvas": [],
+   "text_overlaps": []
+  },
+  "fig09_scale": {
+   "width_in": 7.0,
+   "min_font_pt": 7.6,
+   "text_outside_canvas": [],
+   "text_overlaps": []
+  },
+  "fig10_pseudoexperiments_app": {
+   "width_in": 7.0,
+   "min_font_pt": 7.6,
+   "text_outside_canvas": [],
+   "text_overlaps": []
+  }
+ },
+ "panels": [
+  {
+   "v3": "fig1a_calibration_sf_map[0]",
+   "new": "fig02_track_factors(a)",
+   "ok": true,
+   "elements": {
+    "hline": {
+     "v3": 1,
+     "new": 1,
+     "matched": 1,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "segment": {
+     "v3": 18,
+     "new": 18,
+     "matched": 18,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vertex": {
+     "v3": 18,
+     "new": 18,
+     "matched": 18,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vspan": {
+     "v3": 1,
+     "new": 1,
+     "matched": 1,
+     "max_abs_diff": 0.0,
+     "ok": true
+    }
+   },
+   "vertices_outside_axes": {
+    "v3": 0,
+    "new": 0
+   }
+  },
+  {
+   "v3": "fig1a_calibration_sf_map[1]",
+   "new": "fig02_track_factors(b)",
+   "ok": true,
+   "elements": {
+    "hline": {
+     "v3": 1,
+     "new": 1,
+     "matched": 1,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "segment": {
+     "v3": 72,
+     "new": 72,
+     "matched": 72,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vertex": {
+     "v3": 72,
+     "new": 72,
+     "matched": 72,
+     "max_abs_diff": 0.0,
+     "ok": true
+    }
+   },
+   "vertices_outside_axes": {
+    "v3": 0,
+    "new": 0
+   }
+  },
+  {
+   "v3": "fig1a_calibration_sf_map[2]",
+   "new": "fig02_track_factors(c)",
+   "ok": true,
+   "elements": {
+    "hline": {
+     "v3": 1,
+     "new": 1,
+     "matched": 1,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "segment": {
+     "v3": 81,
+     "new": 81,
+     "matched": 81,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vertex": {
+     "v3": 81,
+     "new": 81,
+     "matched": 81,
+     "max_abs_diff": 0.0,
+     "ok": true
+    }
+   },
+   "vertices_outside_axes": {
+    "v3": 1,
+    "new": 0
+   }
+  },
+  {
+   "v3": "fig1a_calibration_sf_map[3]",
+   "new": "fig02_track_factors(d)",
+   "ok": true,
+   "elements": {
+    "hline": {
+     "v3": 1,
+     "new": 1,
+     "matched": 1,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "segment": {
+     "v3": 6,
+     "new": 6,
+     "matched": 6,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vertex": {
+     "v3": 6,
+     "new": 6,
+     "matched": 6,
+     "max_abs_diff": 0.0,
+     "ok": true
+    }
+   },
+   "vertices_outside_axes": {
+    "v3": 0,
+    "new": 0
+   }
+  },
+  {
+   "v3": "fig1a_calibration_sf_map[4]",
+   "new": "fig03_calibration_checks(a)",
+   "ok": true,
+   "elements": {
+    "hline": {
+     "v3": 1,
+     "new": 1,
+     "matched": 1,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "segment": {
+     "v3": 10,
+     "new": 10,
+     "matched": 10,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vertex": {
+     "v3": 10,
+     "new": 10,
+     "matched": 10,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vspan": {
+     "v3": 1,
+     "new": 1,
+     "matched": 1,
+     "max_abs_diff": 0.0,
+     "ok": true
+    }
+   },
+   "vertices_outside_axes": {
+    "v3": 0,
+    "new": 0
+   }
+  },
+  {
+   "v3": "fig1a_calibration_sf_map[5]",
+   "new": "fig03_calibration_checks(b1)",
+   "ok": true,
+   "elements": {
+    "hline": {
+     "v3": 1,
+     "new": 1,
+     "matched": 1,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "segment": {
+     "v3": 6,
+     "new": 6,
+     "matched": 6,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vertex": {
+     "v3": 6,
+     "new": 6,
+     "matched": 6,
+     "max_abs_diff": 0.0,
+     "ok": true
+    }
+   },
+   "vertices_outside_axes": {
+    "v3": 0,
+    "new": 0
+   }
+  },
+  {
+   "v3": "fig1a_calibration_sf_map[6]",
+   "new": "fig03_calibration_checks(b2)",
+   "ok": true,
+   "elements": {
+    "hline": {
+     "v3": 1,
+     "new": 1,
+     "matched": 1,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "segment": {
+     "v3": 12,
+     "new": 12,
+     "matched": 12,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vertex": {
+     "v3": 12,
+     "new": 12,
+     "matched": 12,
+     "max_abs_diff": 0.0,
+     "ok": true
+    }
+   },
+   "vertices_outside_axes": {
+    "v3": 0,
+    "new": 0
+   }
+  },
+  {
+   "v3": "fig1a_calibration_sf_map[7]",
+   "new": "fig03_calibration_checks(c)",
+   "ok": true,
+   "elements": {
+    "hline": {
+     "v3": 1,
+     "new": 1,
+     "matched": 1,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "segment": {
+     "v3": 21,
+     "new": 21,
+     "matched": 21,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vertex": {
+     "v3": 81,
+     "new": 81,
+     "matched": 81,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vspan": {
+     "v3": 1,
+     "new": 1,
+     "matched": 1,
+     "max_abs_diff": 0.0,
+     "ok": true
+    }
+   },
+   "vertices_outside_axes": {
+    "v3": 1,
+    "new": 1
+   }
+  },
+  {
+   "v3": "fig1a_calibration_sf_map[8]",
+   "new": "fig03_calibration_checks(d)",
+   "ok": true,
+   "elements": {
+    "vertex": {
+     "v3": 577,
+     "new": 577,
+     "matched": 577,
+     "max_abs_diff": 0.0,
+     "ok": true
+    }
+   },
+   "vertices_outside_axes": {
+    "v3": 2,
+    "new": 2
+   }
+  },
+  {
+   "v3": "fig1b_extrapolation_closure[0]",
+   "new": "fig04_heldout(a)",
+   "ok": true,
+   "elements": {
+    "hline": {
+     "v3": 3,
+     "new": 3,
+     "matched": 3,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "hspan": {
+     "v3": 1,
+     "new": 1,
+     "matched": 1,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vertex": {
+     "v3": 72,
+     "new": 72,
+     "matched": 72,
+     "max_abs_diff": 0.0,
+     "ok": true
+    }
+   },
+   "vertices_outside_axes": {
+    "v3": 0,
+    "new": 0
+   }
+  },
+  {
+   "v3": "fig1b_extrapolation_closure[1]",
+   "new": "fig04_heldout(b)",
+   "ok": true,
+   "elements": {
+    "hline": {
+     "v3": 3,
+     "new": 3,
+     "matched": 3,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "hspan": {
+     "v3": 1,
+     "new": 1,
+     "matched": 1,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vertex": {
+     "v3": 36,
+     "new": 36,
+     "matched": 36,
+     "max_abs_diff": 0.0,
+     "ok": true
+    }
+   },
+   "vertices_outside_axes": {
+    "v3": 0,
+    "new": 0
+   }
+  },
+  {
+   "v3": "fig1b_extrapolation_closure[2]",
+   "new": "fig04_heldout(c)",
+   "ok": true,
+   "elements": {
+    "hline": {
+     "v3": 3,
+     "new": 3,
+     "matched": 3,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "hspan": {
+     "v3": 1,
+     "new": 1,
+     "matched": 1,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vertex": {
+     "v3": 36,
+     "new": 36,
+     "matched": 36,
+     "max_abs_diff": 0.0,
+     "ok": true
+    }
+   },
+   "vertices_outside_axes": {
+    "v3": 0,
+    "new": 0
+   }
+  },
+  {
+   "v3": "fig1b_extrapolation_closure[3]",
+   "new": "fig04_heldout(d)",
+   "ok": true,
+   "elements": {
+    "bar": {
+     "v3": 3,
+     "new": 3,
+     "matched": 3,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "hline": {
+     "v3": 1,
+     "new": 1,
+     "matched": 1,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vertex": {
+     "v3": 12,
+     "new": 12,
+     "matched": 12,
+     "max_abs_diff": 0.0,
+     "ok": true
+    }
+   },
+   "vertices_outside_axes": {
+    "v3": 0,
+    "new": 0
+   }
+  },
+  {
+   "v3": "fig1b_extrapolation_closure[4]",
+   "new": "fig05_closure(a)",
+   "ok": true,
+   "elements": {
+    "hline": {
+     "v3": 1,
+     "new": 1,
+     "matched": 1,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "segment": {
+     "v3": 18,
+     "new": 18,
+     "matched": 18,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vertex": {
+     "v3": 18,
+     "new": 18,
+     "matched": 18,
+     "max_abs_diff": 0.0,
+     "ok": true
+    }
+   },
+   "vertices_outside_axes": {
+    "v3": 0,
+    "new": 0
+   }
+  },
+  {
+   "v3": "fig1b_extrapolation_closure[5]",
+   "new": "fig05_closure(b)",
+   "ok": true,
+   "elements": {
+    "segment": {
+     "v3": 8,
+     "new": 8,
+     "matched": 8,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vertex": {
+     "v3": 24,
+     "new": 24,
+     "matched": 24,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vline": {
+     "v3": 1,
+     "new": 1,
+     "matched": 1,
+     "max_abs_diff": 0.0,
+     "ok": true
+    }
+   },
+   "vertices_outside_axes": {
+    "v3": 0,
+    "new": 0
+   }
+  },
+  {
+   "v3": "fig2_3d_coverage[0]",
+   "new": "fig01_coverage(a)",
+   "ok": true,
+   "elements": {
+    "hline": {
+     "v3": 1,
+     "new": 1,
+     "matched": 1,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "mesh_cell": {
+     "v3": 4160,
+     "new": 4160,
+     "matched": 4160,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "mesh_edges_x": {
+     "v3": 2,
+     "new": 2,
+     "matched": 2,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "mesh_edges_y": {
+     "v3": 2,
+     "new": 2,
+     "matched": 2,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vertex": {
+     "v3": 1692,
+     "new": 1692,
+     "matched": 1692,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vline": {
+     "v3": 2,
+     "new": 2,
+     "matched": 2,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vspan": {
+     "v3": 2,
+     "new": 2,
+     "matched": 2,
+     "max_abs_diff": 0.0,
+     "ok": true
+    }
+   },
+   "vertices_outside_axes": {
+    "v3": 0,
+    "new": 0
+   }
+  },
+  {
+   "v3": "fig2_3d_coverage[1]",
+   "new": "fig01_coverage(b)",
+   "ok": true,
+   "elements": {
+    "hline": {
+     "v3": 1,
+     "new": 1,
+     "matched": 1,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "mesh_cell": {
+     "v3": 4160,
+     "new": 4160,
+     "matched": 4160,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "mesh_edges_x": {
+     "v3": 2,
+     "new": 2,
+     "matched": 2,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "mesh_edges_y": {
+     "v3": 2,
+     "new": 2,
+     "matched": 2,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vertex": {
+     "v3": 1428,
+     "new": 1428,
+     "matched": 1428,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vline": {
+     "v3": 2,
+     "new": 2,
+     "matched": 2,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vspan": {
+     "v3": 2,
+     "new": 2,
+     "matched": 2,
+     "max_abs_diff": 0.0,
+     "ok": true
+    }
+   },
+   "vertices_outside_axes": {
+    "v3": 0,
+    "new": 0
+   }
+  },
+  {
+   "v3": "fig2_3d_coverage[4]",
+   "new": "fig01_coverage(c)",
+   "ok": true,
+   "elements": {
+    "bar": {
+     "v3": 12,
+     "new": 12,
+     "matched": 12,
+     "max_abs_diff": 0.0,
+     "ok": true
+    }
+   },
+   "vertices_outside_axes": {
+    "v3": 0,
+    "new": 0
+   }
+  },
+  {
+   "v3": "fig3_tagger_shift_budget[0]",
+   "new": "fig06_track_loss(a)",
+   "ok": true,
+   "elements": {
+    "band_vertex": {
+     "v3": 90,
+     "new": 90,
+     "matched": 90,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "hline": {
+     "v3": 1,
+     "new": 1,
+     "matched": 1,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vertex": {
+     "v3": 36,
+     "new": 36,
+     "matched": 36,
+     "max_abs_diff": 0.0,
+     "ok": true
+    }
+   },
+   "vertices_outside_axes": {
+    "v3": 0,
+    "new": 0
+   }
+  },
+  {
+   "v3": "fig3_tagger_shift_budget[1]",
+   "new": "fig06_track_loss(b)",
+   "ok": true,
+   "elements": {
+    "band_vertex": {
+     "v3": 90,
+     "new": 90,
+     "matched": 90,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "hline": {
+     "v3": 1,
+     "new": 1,
+     "matched": 1,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vertex": {
+     "v3": 36,
+     "new": 36,
+     "matched": 36,
+     "max_abs_diff": 0.0,
+     "ok": true
+    }
+   },
+   "vertices_outside_axes": {
+    "v3": 0,
+    "new": 0
+   }
+  },
+  {
+   "v3": "fig3_tagger_shift_budget[2]",
+   "new": "fig06_track_loss(c)",
+   "ok": true,
+   "elements": {
+    "bar": {
+     "v3": 12,
+     "new": 12,
+     "matched": 12,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vline": {
+     "v3": 1,
+     "new": 1,
+     "matched": 1,
+     "max_abs_diff": 0.0,
+     "ok": true
+    }
+   },
+   "vertices_outside_axes": {
+    "v3": 0,
+    "new": 0
+   }
+  },
+  {
+   "v3": "fig3_tagger_shift_budget[3]",
+   "new": "fig07_budget(a)",
+   "ok": true,
+   "elements": {
+    "bar": {
+     "v3": 18,
+     "new": 18,
+     "matched": 18,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "segment": {
+     "v3": 22,
+     "new": 22,
+     "matched": 22,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vertex": {
+     "v3": 32,
+     "new": 32,
+     "matched": 32,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vline": {
+     "v3": 1,
+     "new": 1,
+     "matched": 1,
+     "max_abs_diff": 0.0,
+     "ok": true
+    }
+   },
+   "vertices_outside_axes": {
+    "v3": 0,
+    "new": 0
+   }
+  },
+  {
+   "v3": "fig3_tagger_shift_budget[4]",
+   "new": "fig07_budget(b)",
+   "ok": true,
+   "elements": {
+    "bar": {
+     "v3": 18,
+     "new": 18,
+     "matched": 18,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "segment": {
+     "v3": 22,
+     "new": 22,
+     "matched": 22,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vertex": {
+     "v3": 32,
+     "new": 32,
+     "matched": 32,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vline": {
+     "v3": 1,
+     "new": 1,
+     "matched": 1,
+     "max_abs_diff": 0.0,
+     "ok": true
+    }
+   },
+   "vertices_outside_axes": {
+    "v3": 0,
+    "new": 0
+   }
+  },
+  {
+   "v3": "fig3_tagger_shift_budget[5]",
+   "new": "fig06_track_loss(d)",
+   "ok": true,
+   "elements": {
+    "hline": {
+     "v3": 1,
+     "new": 1,
+     "matched": 1,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "segment": {
+     "v3": 8,
+     "new": 8,
+     "matched": 8,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vertex": {
+     "v3": 12,
+     "new": 12,
+     "matched": 12,
+     "max_abs_diff": 0.0,
+     "ok": true
+    }
+   },
+   "vertices_outside_axes": {
+    "v3": 0,
+    "new": 0
+   }
+  },
+  {
+   "v3": "fig4_toy_coverage_benchmark[0]",
+   "new": "fig08_pseudoexperiments(a)",
+   "ok": true,
+   "elements": {
+    "hline": {
+     "v3": 2,
+     "new": 2,
+     "matched": 2,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "segment": {
+     "v3": 24,
+     "new": 24,
+     "matched": 24,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vertex": {
+     "v3": 24,
+     "new": 24,
+     "matched": 24,
+     "max_abs_diff": 0.0,
+     "ok": true
+    }
+   },
+   "vertices_outside_axes": {
+    "v3": 0,
+    "new": 0
+   }
+  },
+  {
+   "v3": "fig4_toy_coverage_benchmark[1]",
+   "new": "fig08_pseudoexperiments(b)",
+   "ok": true,
+   "elements": {
+    "hline": {
+     "v3": 1,
+     "new": 1,
+     "matched": 1,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "segment": {
+     "v3": 12,
+     "new": 12,
+     "matched": 12,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vertex": {
+     "v3": 12,
+     "new": 12,
+     "matched": 12,
+     "max_abs_diff": 0.0,
+     "ok": true
+    }
+   },
+   "vertices_outside_axes": {
+    "v3": 0,
+    "new": 0
+   }
+  },
+  {
+   "v3": "fig4_toy_coverage_benchmark[2]",
+   "new": "fig08_pseudoexperiments(c)",
+   "ok": true,
+   "elements": {
+    "band_vertex": {
+     "v3": 7,
+     "new": 7,
+     "matched": 7,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vertex": {
+     "v3": 82,
+     "new": 82,
+     "matched": 82,
+     "max_abs_diff": 0.0,
+     "ok": true
+    }
+   },
+   "vertices_outside_axes": {
+    "v3": 2,
+    "new": 2
+   }
+  },
+  {
+   "v3": "fig4_toy_coverage_benchmark[3]",
+   "new": "fig08_pseudoexperiments(d)",
+   "ok": true,
+   "elements": {
+    "bar": {
+     "v3": 12,
+     "new": 12,
+     "matched": 12,
+     "max_abs_diff": 0.0,
+     "ok": true
+    }
+   },
+   "vertices_outside_axes": {
+    "v3": 0,
+    "new": 0
+   }
+  },
+  {
+   "v3": "fig4_toy_coverage_benchmark[4]",
+   "new": "fig10_pseudoexperiments_app(a)",
+   "ok": true,
+   "elements": {
+    "vertex": {
+     "v3": 482,
+     "new": 482,
+     "matched": 482,
+     "max_abs_diff": 0.0,
+     "ok": true
+    }
+   },
+   "vertices_outside_axes": {
+    "v3": 0,
+    "new": 0
+   }
+  },
+  {
+   "v3": "fig4_toy_coverage_benchmark[5]",
+   "new": "fig09_scale(a)",
+   "ok": true,
+   "elements": {
+    "band_vertex": {
+     "v3": 806,
+     "new": 806,
+     "matched": 806,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "hline": {
+     "v3": 3,
+     "new": 3,
+     "matched": 3,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vertex": {
+     "v3": 200,
+     "new": 200,
+     "matched": 200,
+     "max_abs_diff": 0.0,
+     "ok": true
+    }
+   },
+   "vertices_outside_axes": {
+    "v3": 0,
+    "new": 0
+   }
+  },
+  {
+   "v3": "fig4_toy_coverage_benchmark[6]",
+   "new": "fig09_scale(b)",
+   "ok": true,
+   "elements": {
+    "bar": {
+     "v3": 8,
+     "new": 8,
+     "matched": 8,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vertex": {
+     "v3": 8,
+     "new": 8,
+     "matched": 8,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vspan": {
+     "v3": 1,
+     "new": 1,
+     "matched": 1,
+     "max_abs_diff": 0.0,
+     "ok": true
+    }
+   },
+   "vertices_outside_axes": {
+    "v3": 0,
+    "new": 0
+   }
+  },
+  {
+   "v3": "fig4_toy_coverage_benchmark[7]",
+   "new": "fig10_pseudoexperiments_app(b)",
+   "ok": true,
+   "elements": {
+    "histogram_vertex": {
+     "v3": 164,
+     "new": 164,
+     "matched": 164,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vertex": {
+     "v3": 200,
+     "new": 200,
+     "matched": 200,
+     "max_abs_diff": 0.0,
+     "ok": true
+    }
+   },
+   "vertices_outside_axes": {
+    "v3": 0,
+    "new": 0
+   }
+  }
+ ],
+ "ok": true,
+ "n_elements_matched": 15294
+}

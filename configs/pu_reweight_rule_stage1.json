@@ -1,0 +1,30 @@
+{
+ "name": "pu_reweight_rule_stage1",
+ "version": 2,
+ "purpose": "Stage 1 PU reweighting of the LO DY sf_denom third to the golden-JSON-masked DoubleMuon data. Same recipe as configs/pu_reweight_rule.json v1 (frozen 2026-12-15 23:15:23, sha256 f735e480d68cb170...); only the two inputs below differ.",
+ "variable": "ngoodpv",
+ "good_pv_definition": "offlineSlimmedPrimaryVertices with ndof > 4, |z| < 24 cm and transverse distance to the beam spot < 2 cm (column ngoodpv of the skims)",
+ "event_selection": "z_pass (Z -> mu mu: two PF muons pT > 25/15 GeV, |eta| < 2.4, track relative isolation < 0.25, opposite sign, 70 < m < 110 GeV, Mu17/Mu8 DZ trigger OR), identical in data and MC",
+ "data": "all 30 DoubleMuon files of configs/manifests/gate0_closure.json, events in the golden JSON (data/aux/golden_json/Cert_271036-284044_13TeV_Legacy2016_Collisions16_JSON.txt) only",
+ "mc_samples": {
+  "dy_lo_mlm": "recid 35670, the 60 manifest files, sf_denom third only (event % 3 == 0), generator weight (always +1); train and eval thirds are not read"
+ },
+ "one_table_per_mc_sample": true,
+ "min_value": 1,
+ "below_min_value": "events with ngoodpv < 1 get weight 0; their number is reported",
+ "binning": "integer bins of ngoodpv starting at min_value, merged greedily from low to high until both the data count and the MC effective count (sum w)^2/sum w^2 of the bin are >= min_count; a short last bin is merged into the previous one, and the last bin extends to infinity (flat top: one weight for the whole high-pileup tail)",
+ "min_count": 100,
+ "normalisation": "data and MC histograms each normalised to unit sum over the bins",
+ "weight": "w_bin = h_data / h_mc",
+ "cap": 5.0,
+ "cap_rule": "w_bin = min(w_bin, cap), so a single bin can never carry a large weight",
+ "renormalise": "after the cap, all bin weights are multiplied by one factor so that sum(w_gen * w_pu) = sum(w_gen) over the MC sample the table was derived on",
+ "applied_to": "every LO DY sf_denom event used in Stage 1 (Z-selected and inclusive)",
+ "implementation": "src/deviant/pu.py (derive, apply)",
+ "no_changes_after_freeze": "any change needs a new rule file with a new name and the user's approval",
+ "changes_from_v1": [
+  "data: golden-JSON mask added",
+  "MC: sf_denom third only instead of all three thirds (Stage 1 never touches train/eval)",
+  "aMC@NLO table dropped (not used in Stage 1)"
+ ]
+}

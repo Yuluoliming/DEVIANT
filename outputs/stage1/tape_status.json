@@ -1,0 +1,79 @@
+{
+ "queried_utc": "2026-12-16T23:55:30+00:00",
+ "api": "https://opendata.cern.ch/api/records/",
+ "records": [
+  {
+   "recid": 74177,
+   "title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8",
+   "mode": "ZH",
+   "mS": 40,
+   "ctau_mm": 10.0,
+   "availability": "requested",
+   "availability_details": {
+    "on demand": 22,
+    "online": 1
+   },
+   "n_files": 23,
+   "events": 49999,
+   "online_files": 1,
+   "online_MB": 245.1,
+   "snapshot_availability": "requested",
+   "snapshot_online_files": 1
+  },
+  {
+   "recid": 74175,
+   "title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8",
+   "mode": "ZH",
+   "mS": 40,
+   "ctau_mm": 100.0,
+   "availability": "requested",
+   "availability_details": {
+    "on demand": 25,
+    "online": 1
+   },
+   "n_files": 26,
+   "events": 50000,
+   "online_files": 1,
+   "online_MB": 45.9,
+   "snapshot_availability": "requested",
+   "snapshot_online_files": 1
+  },
+  {
+   "recid": 36239,
+   "title": "ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8",
+   "mode": "ggH",
+   "mS": 40,
+   "ctau_mm": 10.0,
+   "availability": "requested",
+   "availability_details": {
+    "on demand": 40,
+    "online": 1
+   },
+   "n_files": 41,
+   "events": 268402,
+   "online_files": 1,
+   "online_MB": 503.4,
+   "snapshot_availability": "requested",
+   "snapshot_online_files": 1
+  },
+  {
+   "recid": 36237,
+   "title": "ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8",
+   "mode": "ggH",
+   "mS": 40,
+   "ctau_mm": 100.0,
+   "availability": "requested",
+   "availability_details": {
+    "on demand": 38,
+    "online": 1
+   },
+   "n_files": 39,
+   "events": 269264,
+   "online_files": 1,
+   "online_MB": 978.2,
+   "snapshot_availability": "requested",
+   "snapshot_online_files": 1
+  }
+ ],
+ "attempts": []
+}

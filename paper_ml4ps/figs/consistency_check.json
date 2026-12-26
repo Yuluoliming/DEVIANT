@@ -1,0 +1,271 @@
+{
+ "ok": true,
+ "tolerance": 1e-12,
+ "n_elements_matched": 6190,
+ "frozen_render": {
+  "fig1a_calibration_sf_map": {
+   "same_shape": true,
+   "max_pixel_difference": 0,
+   "frozen_png_sha256": "250329135ad40afd92147e2ca62c7d0e661b07f7849c7a88c8f26b920d611e1f"
+  },
+  "fig1b_extrapolation_closure": {
+   "same_shape": true,
+   "max_pixel_difference": 0,
+   "frozen_png_sha256": "88948ebfb659062ffefe83481eb9d4e502511b5208bab03e3d92b25fb112d054"
+  },
+  "fig2_3d_coverage": {
+   "same_shape": true,
+   "max_pixel_difference": 0,
+   "frozen_png_sha256": "e48940b5849d7b5799ad011cfc49bd57d25acda7e3df64151f41d9bf9661b90b"
+  },
+  "fig3_tagger_shift_budget": {
+   "same_shape": true,
+   "max_pixel_difference": 0,
+   "frozen_png_sha256": "a3f5e13ea4f0cbca1cc2cfa00bf59fc6dcd600231bd6d29a9492e265bced9563"
+  },
+  "fig4_toy_coverage_benchmark": {
+   "same_shape": true,
+   "max_pixel_difference": 0,
+   "frozen_png_sha256": "1443671e11186fe33e363f333d3066de2d804219ed1ff3a1052a780fde4d9347"
+  }
+ },
+ "layout": {
+  "fig1_coverage": {
+   "width_in": 5.5,
+   "min_font_pt": 7.5,
+   "text_outside_canvas": [],
+   "text_overlaps": []
+  },
+  "fig2_loss_budget": {
+   "width_in": 5.5,
+   "min_font_pt": 7.6,
+   "text_outside_canvas": [],
+   "text_overlaps": []
+  },
+  "fig3_pseudoexperiments": {
+   "width_in": 5.5,
+   "min_font_pt": 7.6,
+   "text_outside_canvas": [],
+   "text_overlaps": []
+  }
+ },
+ "panels": [
+  {
+   "v3": "fig2_3d_coverage[0]",
+   "new": "fig1_coverage(a)",
+   "ok": true,
+   "subset_of_rows": false,
+   "elements": {
+    "hline": {
+     "v3": 1,
+     "new": 1,
+     "matched": 1,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "mesh_cell": {
+     "v3": 4160,
+     "new": 4160,
+     "matched": 4160,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "mesh_edges_x": {
+     "v3": 2,
+     "new": 2,
+     "matched": 2,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "mesh_edges_y": {
+     "v3": 2,
+     "new": 2,
+     "matched": 2,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vertex": {
+     "v3": 1692,
+     "new": 1692,
+     "matched": 1692,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vline": {
+     "v3": 2,
+     "new": 2,
+     "matched": 2,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vspan": {
+     "v3": 2,
+     "new": 2,
+     "matched": 2,
+     "max_abs_diff": 0.0,
+     "ok": true
+    }
+   },
+   "vertices_outside_axes": {
+    "v3": 0,
+    "new": 0
+   }
+  },
+  {
+   "v3": "fig2_3d_coverage[4]",
+   "new": "fig1_coverage(b)",
+   "ok": true,
+   "subset_of_rows": false,
+   "elements": {
+    "bar": {
+     "v3": 12,
+     "new": 12,
+     "matched": 12,
+     "max_abs_diff": 0.0,
+     "ok": true
+    }
+   },
+   "vertices_outside_axes": {
+    "v3": 0,
+    "new": 0
+   }
+  },
+  {
+   "v3": "fig3_tagger_shift_budget[0]",
+   "new": "fig2_loss_budget(a)",
+   "ok": true,
+   "subset_of_rows": false,
+   "elements": {
+    "band_vertex": {
+     "v3": 90,
+     "new": 90,
+     "matched": 90,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "hline": {
+     "v3": 1,
+     "new": 1,
+     "matched": 1,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vertex": {
+     "v3": 36,
+     "new": 36,
+     "matched": 36,
+     "max_abs_diff": 0.0,
+     "ok": true
+    }
+   },
+   "vertices_outside_axes": {
+    "v3": 0,
+    "new": 0
+   }
+  },
+  {
+   "v3": "fig3_tagger_shift_budget[3]",
+   "new": "fig2_loss_budget(b)",
+   "ok": true,
+   "subset_of_rows": true,
+   "elements": {
+    "bar": {
+     "v3": 10,
+     "new": 10,
+     "matched": 10,
+     "max_abs_diff": 1.7763568394002505e-15,
+     "ok": true
+    },
+    "segment": {
+     "v3": 16,
+     "new": 16,
+     "matched": 16,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vertex": {
+     "v3": 24,
+     "new": 24,
+     "matched": 24,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vline": {
+     "v3": 1,
+     "new": 1,
+     "matched": 1,
+     "max_abs_diff": 0.0,
+     "ok": true
+    }
+   },
+   "vertices_outside_axes": {
+    "v3": 0,
+    "new": 0
+   }
+  },
+  {
+   "v3": "fig4_toy_coverage_benchmark[2]",
+   "new": "fig3_pseudoexperiments(a)",
+   "ok": true,
+   "subset_of_rows": false,
+   "elements": {
+    "band_vertex": {
+     "v3": 7,
+     "new": 7,
+     "matched": 7,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vertex": {
+     "v3": 82,
+     "new": 82,
+     "matched": 82,
+     "max_abs_diff": 0.0,
+     "ok": true
+    }
+   },
+   "vertices_outside_axes": {
+    "v3": 2,
+    "new": 2
+   }
+  },
+  {
+   "v3": "fig4_toy_coverage_benchmark[0]",
+   "new": "fig3_pseudoexperiments(b)",
+   "ok": true,
+   "subset_of_rows": false,
+   "elements": {
+    "hline": {
+     "v3": 2,
+     "new": 2,
+     "matched": 2,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "segment": {
+     "v3": 24,
+     "new": 24,
+     "matched": 24,
+     "max_abs_diff": 0.0,
+     "ok": true
+    },
+    "vertex": {
+     "v3": 24,
+     "new": 24,
+     "matched": 24,
+     "max_abs_diff": 0.0,
+     "ok": true
+    }
+   },
+   "vertices_outside_axes": {
+    "v3": 0,
+    "new": 0
+   }
+  }
+ ],
+ "pdf_sha256": {
+  "fig1_coverage.pdf": "3cf3953501da7b4ae8ad52ab079df3f08e6cda2571c15b9f388dc0e7921a5447",
+  "fig2_loss_budget.pdf": "8bf87639738095f8292440921f599c9ffc3619e3f68ba2ab7456184abc62fd44",
+  "fig3_pseudoexperiments.pdf": "e14d7b194177d90a1d0fe2209326af967dd54655ed92adf237ad357445d673f4"
+ }
+}

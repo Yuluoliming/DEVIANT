@@ -1,0 +1,1017 @@
+[
+{
+"recid": 70236,
+"title": "WminusH_HToSSTobbbb_WToLNu_MH-125_MS-55_ctauS-3_TuneCP5_13TeV-powheg-pythia8",
+"events": 24996,
+"n_files": 14,
+"size": 1539053534
+},
+{
+"recid": 70234,
+"title": "WminusH_HToSSTobbbb_WToLNu_MH-125_MS-55_ctauS-30_TuneCP5_13TeV-powheg-pythia8",
+"events": 24208,
+"n_files": 8,
+"size": 1444015621
+},
+{
+"recid": 70232,
+"title": "WminusH_HToSSTobbbb_WToLNu_MH-125_MS-55_ctauS-300_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 14,
+"size": 1458436209
+},
+{
+"recid": 70230,
+"title": "WminusH_HToSSTobbbb_WToLNu_MH-125_MS-55_ctauS-1_TuneCP5_13TeV-powheg-pythia8",
+"events": 24233,
+"n_files": 14,
+"size": 1506448546
+},
+{
+"recid": 70228,
+"title": "WminusH_HToSSTobbbb_WToLNu_MH-125_MS-55_ctauS-10_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 4,
+"size": 1502968734
+},
+{
+"recid": 70226,
+"title": "WminusH_HToSSTobbbb_WToLNu_MH-125_MS-55_ctauS-100_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 12,
+"size": 1479211077
+},
+{
+"recid": 70224,
+"title": "WminusH_HToSSTobbbb_WToLNu_MH-125_MS-55_ctauS-1000_TuneCP5_13TeV-powheg-pythia8",
+"events": 24997,
+"n_files": 12,
+"size": 1429721687
+},
+{
+"recid": 70222,
+"title": "WminusH_HToSSTobbbb_WToLNu_MH-125_MS-55_ctauS-0_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 3,
+"size": 1544040424
+},
+{
+"recid": 70220,
+"title": "WminusH_HToSSTobbbb_WToLNu_MH-125_MS-55_ctauS-0p3_TuneCP5_13TeV-powheg-pythia8",
+"events": 47707,
+"n_files": 20,
+"size": 2972023446
+},
+{
+"recid": 70218,
+"title": "WminusH_HToSSTobbbb_WToLNu_MH-125_MS-55_ctauS-0p1_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 10,
+"size": 1554548693
+},
+{
+"recid": 70216,
+"title": "WminusH_HToSSTobbbb_WToLNu_MH-125_MS-55_ctauS-0p03_TuneCP5_13TeV-powheg-pythia8",
+"events": 24215,
+"n_files": 7,
+"size": 1502438960
+},
+{
+"recid": 70188,
+"title": "WminusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-300_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 12,
+"size": 1430611762
+},
+{
+"recid": 70186,
+"title": "WminusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8",
+"events": 24245,
+"n_files": 15,
+"size": 1480290903
+},
+{
+"recid": 70184,
+"title": "WminusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 15,
+"size": 1469415491
+},
+{
+"recid": 70182,
+"title": "WminusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-0_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 8,
+"size": 1556663732
+},
+{
+"recid": 70180,
+"title": "WminusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-0p1_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 16,
+"size": 1568118490
+},
+{
+"recid": 70178,
+"title": "WminusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-0p03_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 15,
+"size": 1571031939
+},
+{
+"recid": 70176,
+"title": "WminusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-0p01_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 8,
+"size": 1556053369
+},
+{
+"recid": 70192,
+"title": "WminusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-3_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 19,
+"size": 1551659934
+},
+{
+"recid": 70190,
+"title": "WminusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-30_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 10,
+"size": 1487882369
+},
+{
+"recid": 70214,
+"title": "WminusH_HToSSTobbbb_WToLNu_MH-125_MS-55_ctauS-0p01_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 10,
+"size": 1559379186
+},
+{
+"recid": 70212,
+"title": "WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-3_TuneCP5_13TeV-powheg-pythia8",
+"events": 24247,
+"n_files": 16,
+"size": 1502145733
+},
+{
+"recid": 70210,
+"title": "WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-30_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 13,
+"size": 1499756721
+},
+{
+"recid": 70208,
+"title": "WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-300_TuneCP5_13TeV-powheg-pythia8",
+"events": 24998,
+"n_files": 8,
+"size": 1443756317
+},
+{
+"recid": 70206,
+"title": "WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8",
+"events": 24998,
+"n_files": 16,
+"size": 1531080279
+},
+{
+"recid": 70204,
+"title": "WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8",
+"events": 24998,
+"n_files": 15,
+"size": 1483447458
+},
+{
+"recid": 70202,
+"title": "WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-1000_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 10,
+"size": 1420783715
+},
+{
+"recid": 70200,
+"title": "WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-0_TuneCP5_13TeV-powheg-pythia8",
+"events": 24998,
+"n_files": 12,
+"size": 1564197491
+},
+{
+"recid": 70198,
+"title": "WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-0p3_TuneCP5_13TeV-powheg-pythia8",
+"events": 24997,
+"n_files": 6,
+"size": 1547802551
+},
+{
+"recid": 70196,
+"title": "WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-0p1_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 14,
+"size": 1565711875
+},
+{
+"recid": 70194,
+"title": "WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-0p03_TuneCP5_13TeV-powheg-pythia8",
+"events": 24997,
+"n_files": 9,
+"size": 1556407119
+},
+{
+"recid": 36646,
+"title": "ggZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-30_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 8,
+"size": 1861400931
+},
+{
+"recid": 36644,
+"title": "ggZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-300_TuneCP5_13TeV-powheg-pythia8",
+"events": 24152,
+"n_files": 16,
+"size": 1752163387
+},
+{
+"recid": 36642,
+"title": "ggZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-1_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 2,
+"size": 1922486143
+},
+{
+"recid": 36640,
+"title": "ggZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 7,
+"size": 1895761397
+},
+{
+"recid": 36630,
+"title": "ggZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-0p1_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 2,
+"size": 1936319502
+},
+{
+"recid": 36628,
+"title": "ggZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-0p03_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 13,
+"size": 1955686792
+},
+{
+"recid": 36626,
+"title": "ggZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-0p01_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 14,
+"size": 1962866803
+},
+{
+"recid": 36668,
+"title": "ggZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-300_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 13,
+"size": 1849237887
+},
+{
+"recid": 36658,
+"title": "ggZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-0_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 14,
+"size": 1979746402
+},
+{
+"recid": 36636,
+"title": "ggZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-1000_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 13,
+"size": 1755479270
+},
+{
+"recid": 36632,
+"title": "ggZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-0p3_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 16,
+"size": 1964101731
+},
+{
+"recid": 36674,
+"title": "ggZH_HToSSTobbbb_ZToLL_MH-125_MS-55_ctauS-0p01_TuneCP5_13TeV-powheg-pythia8",
+"events": 24122,
+"n_files": 15,
+"size": 1920965612
+},
+{
+"recid": 36666,
+"title": "ggZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-1_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 12,
+"size": 1965521881
+},
+{
+"recid": 36634,
+"title": "ggZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-0_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 8,
+"size": 1947650683
+},
+{
+"recid": 36638,
+"title": "ggZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 6,
+"size": 1824941364
+},
+{
+"recid": 36656,
+"title": "ggZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-0p3_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 5,
+"size": 1954874947
+},
+{
+"recid": 36654,
+"title": "ggZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-0p1_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 3,
+"size": 1406454745
+},
+{
+"recid": 36652,
+"title": "ggZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-0p03_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 13,
+"size": 1977531333
+},
+{
+"recid": 36650,
+"title": "ggZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-0p01_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 15,
+"size": 1984214321
+},
+{
+"recid": 36648,
+"title": "ggZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-3_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 12,
+"size": 1937176204
+},
+{
+"recid": 36229,
+"title": "ggH_HToSSTobbbb_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8",
+"events": 256193,
+"n_files": 25,
+"size": 15043990093
+},
+{
+"recid": 36227,
+"title": "ggH_HToSSTobbbb_MH-125_MS-15_ctauS0p1_TuneCP5_13TeV-powheg-pythia8",
+"events": 256169,
+"n_files": 35,
+"size": 16319831617
+},
+{
+"recid": 36233,
+"title": "ggH_HToSSTobbbb_MH-125_MS-15_ctauS-1_TuneCP5_13TeV-powheg-pythia8",
+"events": 252275,
+"n_files": 25,
+"size": 15963575233
+},
+{
+"recid": 36231,
+"title": "ggH_HToSSTobbbb_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8",
+"events": 266932,
+"n_files": 29,
+"size": 16383759422
+},
+{
+"recid": 36249,
+"title": "ggH_HToSSTobbbb_MH-125_MS-55_ctauS-1_TuneCP5_13TeV-powheg-pythia8",
+"events": 263064,
+"n_files": 40,
+"size": 17374946853
+},
+{
+"recid": 36247,
+"title": "ggH_HToSSTobbbb_MH-125_MS-55_ctauS-10_TuneCP5_13TeV-powheg-pythia8",
+"events": 270165,
+"n_files": 38,
+"size": 17363410661
+},
+{
+"recid": 36245,
+"title": "ggH_HToSSTobbbb_MH-125_MS-55_ctauS-100_TuneCP5_13TeV-powheg-pythia8",
+"events": 263700,
+"n_files": 30,
+"size": 16317556084
+},
+{
+"recid": 36243,
+"title": "ggH_HToSSTobbbb_MH-125_MS-55_ctauS0p1_TuneCP5_13TeV-powheg-pythia8",
+"events": 265739,
+"n_files": 40,
+"size": 17666290264
+},
+{
+"recid": 36241,
+"title": "ggH_HToSSTobbbb_MH-125_MS-40_ctauS-1_TuneCP5_13TeV-powheg-pythia8",
+"events": 260358,
+"n_files": 26,
+"size": 17014940180
+},
+{
+"recid": 36239,
+"title": "ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8",
+"events": 268402,
+"n_files": 41,
+"size": 17121701647
+},
+{
+"recid": 36237,
+"title": "ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8",
+"events": 269264,
+"n_files": 39,
+"size": 16512011236
+},
+{
+"recid": 36235,
+"title": "ggH_HToSSTobbbb_MH-125_MS-40_ctauS0p1_TuneCP5_13TeV-powheg-pythia8",
+"events": 267732,
+"n_files": 33,
+"size": 17656795034
+},
+{
+"recid": 74151,
+"title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8",
+"events": 50000,
+"n_files": 14,
+"size": 3292797705
+},
+{
+"recid": 74149,
+"title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-1000_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 3,
+"size": 1130833027
+},
+{
+"recid": 74147,
+"title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-0_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 2,
+"size": 1225454409
+},
+{
+"recid": 74145,
+"title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-0p3_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 4,
+"size": 1273224916
+},
+{
+"recid": 74143,
+"title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-0p1_TuneCP5_13TeV-powheg-pythia8",
+"events": 24344,
+"n_files": 12,
+"size": 1704486255
+},
+{
+"recid": 74141,
+"title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-0p03_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 4,
+"size": 1271715774
+},
+{
+"recid": 74139,
+"title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-0p01_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 20,
+"size": 1766573346
+},
+{
+"recid": 74209,
+"title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-55_ctauS-3_TuneCP5_13TeV-powheg-pythia8",
+"events": 24996,
+"n_files": 15,
+"size": 1736788251
+},
+{
+"recid": 74207,
+"title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-55_ctauS-30_TuneCP5_13TeV-powheg-pythia8",
+"events": 24994,
+"n_files": 17,
+"size": 1705955724
+},
+{
+"recid": 74205,
+"title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-55_ctauS-300_TuneCP5_13TeV-powheg-pythia8",
+"events": 24999,
+"n_files": 15,
+"size": 1659520931
+},
+{
+"recid": 74203,
+"title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-55_ctauS-1_TuneCP5_13TeV-powheg-pythia8",
+"events": 49995,
+"n_files": 31,
+"size": 3500489315
+},
+{
+"recid": 74201,
+"title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-55_ctauS-10_TuneCP5_13TeV-powheg-pythia8",
+"events": 49998,
+"n_files": 27,
+"size": 3435560716
+},
+{
+"recid": 74199,
+"title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-55_ctauS-100_TuneCP5_13TeV-powheg-pythia8",
+"events": 49996,
+"n_files": 28,
+"size": 3360430582
+},
+{
+"recid": 74197,
+"title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-55_ctauS-1000_TuneCP5_13TeV-powheg-pythia8",
+"events": 24999,
+"n_files": 3,
+"size": 1160149152
+},
+{
+"recid": 74195,
+"title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-55_ctauS-0_TuneCP5_13TeV-powheg-pythia8",
+"events": 24994,
+"n_files": 20,
+"size": 1768316822
+},
+{
+"recid": 74193,
+"title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-55_ctauS-0p3_TuneCP5_13TeV-powheg-pythia8",
+"events": 24996,
+"n_files": 21,
+"size": 1768950524
+},
+{
+"recid": 74191,
+"title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-55_ctauS-0p1_TuneCP5_13TeV-powheg-pythia8",
+"events": 24998,
+"n_files": 3,
+"size": 1256834795
+},
+{
+"recid": 74189,
+"title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-55_ctauS-0p03_TuneCP5_13TeV-powheg-pythia8",
+"events": 24999,
+"n_files": 5,
+"size": 1732612713
+},
+{
+"recid": 74187,
+"title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-55_ctauS-0p01_TuneCP5_13TeV-powheg-pythia8",
+"events": 24334,
+"n_files": 8,
+"size": 1697949312
+},
+{
+"recid": 74185,
+"title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-3_TuneCP5_13TeV-powheg-pythia8",
+"events": 24999,
+"n_files": 5,
+"size": 1711462450
+},
+{
+"recid": 74183,
+"title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-30_TuneCP5_13TeV-powheg-pythia8",
+"events": 24997,
+"n_files": 10,
+"size": 1686344882
+},
+{
+"recid": 74181,
+"title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-300_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 14,
+"size": 1653147610
+},
+{
+"recid": 74179,
+"title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-1_TuneCP5_13TeV-powheg-pythia8",
+"events": 49996,
+"n_files": 21,
+"size": 3475645995
+},
+{
+"recid": 74177,
+"title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8",
+"events": 49999,
+"n_files": 23,
+"size": 3423111314
+},
+{
+"recid": 74175,
+"title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8",
+"events": 50000,
+"n_files": 26,
+"size": 3346122939
+},
+{
+"recid": 74173,
+"title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-1000_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 3,
+"size": 1599415445
+},
+{
+"recid": 74171,
+"title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-0_TuneCP5_13TeV-powheg-pythia8",
+"events": 24998,
+"n_files": 4,
+"size": 1735206074
+},
+{
+"recid": 74169,
+"title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-0p3_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 2,
+"size": 1727293601
+},
+{
+"recid": 74167,
+"title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-0p1_TuneCP5_13TeV-powheg-pythia8",
+"events": 24999,
+"n_files": 13,
+"size": 1752939964
+},
+{
+"recid": 74165,
+"title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-0p03_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 15,
+"size": 1760687688
+},
+{
+"recid": 74163,
+"title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-0p01_TuneCP5_13TeV-powheg-pythia8",
+"events": 24999,
+"n_files": 14,
+"size": 1760819174
+},
+{
+"recid": 74161,
+"title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-3_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 2,
+"size": 1209251153
+},
+{
+"recid": 74159,
+"title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-30_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 3,
+"size": 1199862977
+},
+{
+"recid": 74157,
+"title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-300_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 11,
+"size": 1628740282
+},
+{
+"recid": 74153,
+"title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8",
+"events": 49999,
+"n_files": 22,
+"size": 3404822812
+},
+{
+"recid": 74155,
+"title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-1_TuneCP5_13TeV-powheg-pythia8",
+"events": 50000,
+"n_files": 16,
+"size": 3463168388
+},
+{
+"recid": 71044,
+"title": "WplusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-0p3_TuneCP5_13TeV-powheg-pythia8",
+"events": 24998,
+"n_files": 12,
+"size": 1575839222
+},
+{
+"recid": 71042,
+"title": "WplusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-0p1_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 8,
+"size": 1566086713
+},
+{
+"recid": 71040,
+"title": "WplusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-0p03_TuneCP5_13TeV-powheg-pythia8",
+"events": 24999,
+"n_files": 4,
+"size": 1556977961
+},
+{
+"recid": 71038,
+"title": "WplusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-0p01_TuneCP5_13TeV-powheg-pythia8",
+"events": 24999,
+"n_files": 16,
+"size": 1587509027
+},
+{
+"recid": 71036,
+"title": "WplusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-3_TuneCP5_13TeV-powheg-pythia8",
+"events": 24999,
+"n_files": 2,
+"size": 1099148712
+},
+{
+"recid": 71034,
+"title": "WplusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-30_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 12,
+"size": 1506902231
+},
+{
+"recid": 71032,
+"title": "WplusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-300_TuneCP5_13TeV-powheg-pythia8",
+"events": 24999,
+"n_files": 14,
+"size": 1450013542
+},
+{
+"recid": 71030,
+"title": "WplusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-1_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 16,
+"size": 1571376387
+},
+{
+"recid": 71028,
+"title": "WplusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 15,
+"size": 1535453460
+},
+{
+"recid": 71025,
+"title": "WplusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-1000_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 20,
+"size": 1422835634
+},
+{
+"recid": 71023,
+"title": "WplusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-0_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 5,
+"size": 1557783617
+},
+{
+"recid": 71021,
+"title": "WplusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-0p3_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 8,
+"size": 1558764587
+},
+{
+"recid": 71019,
+"title": "WplusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-0p1_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 17,
+"size": 1583321375
+},
+{
+"recid": 71017,
+"title": "WplusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-0p03_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 13,
+"size": 1575492722
+},
+{
+"recid": 71064,
+"title": "WplusH_HToSSTobbbb_WToLNu_MH-125_MS-55_ctauS-0p03_TuneCP5_13TeV-powheg-pythia8",
+"events": 24999,
+"n_files": 14,
+"size": 1585804665
+},
+{
+"recid": 71062,
+"title": "WplusH_HToSSTobbbb_WToLNu_MH-125_MS-55_ctauS-0p01_TuneCP5_13TeV-powheg-pythia8",
+"events": 24996,
+"n_files": 15,
+"size": 1585123169
+},
+{
+"recid": 71072,
+"title": "WplusH_HToSSTobbbb_WToLNu_MH-125_MS-55_ctauS-300_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 15,
+"size": 1474319813
+},
+{
+"recid": 71066,
+"title": "WplusH_HToSSTobbbb_WToLNu_MH-125_MS-55_ctauS-1000_TuneCP5_13TeV-powheg-pythia8",
+"events": 24998,
+"n_files": 16,
+"size": 1453334328
+},
+{
+"recid": 71076,
+"title": "WplusH_HToSSTobbbb_WToLNu_MH-125_MS-55_ctauS-3_TuneCP5_13TeV-powheg-pythia8",
+"events": 24999,
+"n_files": 12,
+"size": 1550678974
+},
+{
+"recid": 71068,
+"title": "WplusH_HToSSTobbbb_WToLNu_MH-125_MS-55_ctauS-100_TuneCP5_13TeV-powheg-pythia8",
+"events": 24999,
+"n_files": 11,
+"size": 1490083909
+},
+{
+"recid": 71074,
+"title": "WplusH_HToSSTobbbb_WToLNu_MH-125_MS-55_ctauS-30_TuneCP5_13TeV-powheg-pythia8",
+"events": 24999,
+"n_files": 10,
+"size": 1515025830
+},
+{
+"recid": 71070,
+"title": "WplusH_HToSSTobbbb_WToLNu_MH-125_MS-55_ctauS-10_TuneCP5_13TeV-powheg-pythia8",
+"events": 24997,
+"n_files": 3,
+"size": 1511168606
+},
+{
+"recid": 71052,
+"title": "WplusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8",
+"events": 24191,
+"n_files": 15,
+"size": 1493258646
+},
+{
+"recid": 71050,
+"title": "WplusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8",
+"events": 24997,
+"n_files": 6,
+"size": 1476020751
+},
+{
+"recid": 71056,
+"title": "WplusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-300_TuneCP5_13TeV-powheg-pythia8",
+"events": 48438,
+"n_files": 20,
+"size": 2839851141
+},
+{
+"recid": 71058,
+"title": "WplusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-30_TuneCP5_13TeV-powheg-pythia8",
+"events": 24999,
+"n_files": 14,
+"size": 1520992802
+},
+{
+"recid": 71054,
+"title": "WplusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-1_TuneCP5_13TeV-powheg-pythia8",
+"events": 24999,
+"n_files": 14,
+"size": 1569047725
+},
+{
+"recid": 71048,
+"title": "WplusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-1000_TuneCP5_13TeV-powheg-pythia8",
+"events": 24998,
+"n_files": 14,
+"size": 1442887092
+},
+{
+"recid": 71046,
+"title": "WplusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-0_TuneCP5_13TeV-powheg-pythia8",
+"events": 24196,
+"n_files": 14,
+"size": 1531661021
+},
+{
+"recid": 71060,
+"title": "WplusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-3_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 11,
+"size": 1549811286
+},
+{
+"recid": 36696,
+"title": "ggZH_HToSSTobbbb_ZToLL_MH-125_MS-55_ctauS-3_TuneCP5_13TeV-powheg-pythia8",
+"events": 24998,
+"n_files": 13,
+"size": 1954609437
+},
+{
+"recid": 36694,
+"title": "ggZH_HToSSTobbbb_ZToLL_MH-125_MS-55_ctauS-30_TuneCP5_13TeV-powheg-pythia8",
+"events": 24997,
+"n_files": 9,
+"size": 1903141448
+},
+{
+"recid": 36692,
+"title": "ggZH_HToSSTobbbb_ZToLL_MH-125_MS-55_ctauS-300_TuneCP5_13TeV-powheg-pythia8",
+"events": 24997,
+"n_files": 16,
+"size": 1864354081
+},
+{
+"recid": 36690,
+"title": "ggZH_HToSSTobbbb_ZToLL_MH-125_MS-55_ctauS-1_TuneCP5_13TeV-powheg-pythia8",
+"events": 24998,
+"n_files": 9,
+"size": 1959937898
+},
+{
+"recid": 36688,
+"title": "ggZH_HToSSTobbbb_ZToLL_MH-125_MS-55_ctauS-10_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 7,
+"size": 1923966276
+},
+{
+"recid": 36686,
+"title": "ggZH_HToSSTobbbb_ZToLL_MH-125_MS-55_ctauS-100_TuneCP5_13TeV-powheg-pythia8",
+"events": 24999,
+"n_files": 17,
+"size": 1892063227
+},
+{
+"recid": 36684,
+"title": "ggZH_HToSSTobbbb_ZToLL_MH-125_MS-55_ctauS-1000_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 15,
+"size": 1832674567
+},
+{
+"recid": 36682,
+"title": "ggZH_HToSSTobbbb_ZToLL_MH-125_MS-55_ctauS-0_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 16,
+"size": 1992605570
+},
+{
+"recid": 36676,
+"title": "ggZH_HToSSTobbbb_ZToLL_MH-125_MS-55_ctauS-0p03_TuneCP5_13TeV-powheg-pythia8",
+"events": 24999,
+"n_files": 14,
+"size": 1986757057
+},
+{
+"recid": 36680,
+"title": "ggZH_HToSSTobbbb_ZToLL_MH-125_MS-55_ctauS-0p3_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 14,
+"size": 1985006440
+},
+{
+"recid": 36678,
+"title": "ggZH_HToSSTobbbb_ZToLL_MH-125_MS-55_ctauS-0p1_TuneCP5_13TeV-powheg-pythia8",
+"events": 24999,
+"n_files": 10,
+"size": 1973795277
+},
+{
+"recid": 36664,
+"title": "ggZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 19,
+"size": 1944633522
+},
+{
+"recid": 36662,
+"title": "ggZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8",
+"events": 24153,
+"n_files": 6,
+"size": 1792590003
+},
+{
+"recid": 36660,
+"title": "ggZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-1000_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 13,
+"size": 1804368615
+},
+{
+"recid": 36672,
+"title": "ggZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-3_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 14,
+"size": 1953822871
+},
+{
+"recid": 36670,
+"title": "ggZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-30_TuneCP5_13TeV-powheg-pythia8",
+"events": 25000,
+"n_files": 7,
+"size": 1891480204
+}
+]

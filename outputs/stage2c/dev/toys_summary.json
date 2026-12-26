@@ -1,0 +1,7188 @@
+{
+ "n_toys": 6,
+ "K": 2,
+ "t68": 1.8372719590491235,
+ "t95": 12.706204736432095,
+ "families": [
+  "F1_step",
+  "F2_layers",
+  "F3_pt",
+  "F4_blocks",
+  "F5_corr_extra",
+  "F6_inner_flat"
+ ],
+ "budgets": {
+  "all_lgbm_joint_B": {
+   "i_none": {
+    "coverage68": {
+     "value": 0.16666666666666666,
+     "err": 0.15214515486254615,
+     "k": 1,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 0.16666666666666666,
+     "err": 0.15214515486254615,
+     "k": 1,
+     "n": 6
+    },
+    "tail_hi": 0.5,
+    "tail_lo": 0.3333333333333333,
+    "mean_pull": 0.3532736626541116,
+    "rms_resid": 0.024847911875234815,
+    "mean_resid": 0.0014411144121771432,
+    "median_half68": 0.004079314606557951,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.04433925595049841,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.011226399482326867,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.035602283607669344,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.002668118949683845,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.01214117500572055,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.0138007643428144,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_A_stat": {
+    "coverage68": {
+     "value": 0.5,
+     "err": 0.2041241452319315,
+     "k": 3,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 0.6666666666666666,
+     "err": 0.19245008972987526,
+     "k": 4,
+     "n": 6
+    },
+    "tail_hi": 0.16666666666666666,
+    "tail_lo": 0.3333333333333333,
+    "mean_pull": -3.50617757870112,
+    "rms_resid": 0.29884122465168755,
+    "mean_resid": -0.13686320264497973,
+    "median_half68": 0.1218472291275232,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.1002099525615918,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.7045027689121848,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.09257913561977818,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.053906170768825784,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.12161435923099963,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.05659907543733344,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_A_full": {
+    "coverage68": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.16666666666666666,
+    "mean_pull": -0.6282012531216449,
+    "rms_resid": 0.29884122465168755,
+    "mean_resid": -0.13686320264497973,
+    "median_half68": 0.2402607260013837,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.1002099525615918,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.7045027689121848,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.09257913561977818,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.053906170768825784,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.12161435923099963,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.05659907543733344,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_B_stat": {
+    "coverage68": {
+     "value": 0.5,
+     "err": 0.2041241452319315,
+     "k": 3,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 0.6666666666666666,
+     "err": 0.19245008972987526,
+     "k": 4,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.5,
+    "mean_pull": -13.528268093105531,
+    "rms_resid": 0.18462112245158693,
+    "mean_resid": -0.12952406301747116,
+    "median_half68": 0.035852058581548135,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0015389021014859325,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.3982627797822369,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.1147727760495364,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.01584988593039344,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.15010461401852068,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.09969322442562531,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_B_full": {
+    "coverage68": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.16666666666666666,
+    "mean_pull": -0.748444298419718,
+    "rms_resid": 0.18462112245158693,
+    "mean_resid": -0.12952406301747116,
+    "median_half68": 0.17090220090535496,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0015389021014859325,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.3982627797822369,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.1147727760495364,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.01584988593039344,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.15010461401852068,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.09969322442562531,
+      "n": 1
+     }
+    }
+   },
+   "iii_unbounded_stat": {
+    "coverage68": {
+     "value": 0.5,
+     "err": 0.2041241452319315,
+     "k": 3,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "tail_hi": 0.16666666666666666,
+    "tail_lo": 0.3333333333333333,
+    "mean_pull": -1.6902305157634752,
+    "rms_resid": 0.35007729261104015,
+    "mean_resid": -0.129395462819339,
+    "median_half68": 0.20197252103125468,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.10990180616824417,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.839172686525521,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.05548101929274046,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.09461233867585257,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.08366126300978156,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0025719529320877236,
+      "n": 1
+     }
+    }
+   },
+   "iii_unbounded_full": {
+    "coverage68": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.16666666666666666,
+    "mean_pull": -0.4448645129351332,
+    "rms_resid": 0.35007729261104015,
+    "mean_resid": -0.129395462819339,
+    "median_half68": 0.35592530507437437,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.10990180616824417,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.839172686525521,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.05548101929274046,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.09461233867585257,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.08366126300978156,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0025719529320877236,
+      "n": 1
+     }
+    }
+   },
+   "i_none_same_sigma": {
+    "coverage68": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.0,
+    "mean_pull": 5.238727481792169e-05,
+    "rms_resid": 0.024847911875234815,
+    "mean_resid": 0.0014411144121771432,
+    "median_half68": 0.2402607260013837,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.04433925595049841,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.011226399482326867,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.035602283607669344,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.002668118949683845,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.01214117500572055,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0138007643428144,
+      "n": 1
+     }
+    }
+   }
+  },
+  "all_part_joint_B": {
+   "i_none": {
+    "coverage68": {
+     "value": 0.16666666666666666,
+     "err": 0.15214515486254615,
+     "k": 1,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 0.3333333333333333,
+     "err": 0.19245008972987526,
+     "k": 2,
+     "n": 6
+    },
+    "tail_hi": 0.5,
+    "tail_lo": 0.3333333333333333,
+    "mean_pull": -0.339595553158059,
+    "rms_resid": 0.022950995396818007,
+    "mean_resid": -0.00118341361232407,
+    "median_half68": 0.003484773582336248,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.0446701775427116,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.01153407874948249,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.02865875650650036,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0030985959882764394,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.003640587387566358,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.01370583473590652,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_A_stat": {
+    "coverage68": {
+     "value": 0.5,
+     "err": 0.2041241452319315,
+     "k": 3,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 0.6666666666666666,
+     "err": 0.19245008972987526,
+     "k": 4,
+     "n": 6
+    },
+    "tail_hi": 0.16666666666666666,
+    "tail_lo": 0.3333333333333333,
+    "mean_pull": -5.2371706429402245,
+    "rms_resid": 0.3013350036623964,
+    "mean_resid": -0.14797088662658522,
+    "median_half68": 0.11258556300179111,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.06314671201266774,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.7150715255062848,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.09794709877334977,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.040294694229420294,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.12375368658316248,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.05449441513880249,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_A_full": {
+    "coverage68": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.16666666666666666,
+    "mean_pull": -0.7118729017174338,
+    "rms_resid": 0.3013350036623964,
+    "mean_resid": -0.14797088662658522,
+    "median_half68": 0.22953527844589133,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.06314671201266774,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.7150715255062848,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.09794709877334977,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.040294694229420294,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.12375368658316248,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.05449441513880249,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_B_stat": {
+    "coverage68": {
+     "value": 0.5,
+     "err": 0.2041241452319315,
+     "k": 3,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 0.6666666666666666,
+     "err": 0.19245008972987526,
+     "k": 4,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.5,
+    "mean_pull": -4.436561600103374,
+    "rms_resid": 0.18936592117612025,
+    "mean_resid": -0.12996291999717938,
+    "median_half68": 0.032745585716860114,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0008865118373736561,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.41516965040724724,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.11450778784505976,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.01514230945339086,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.14653596657646506,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.08930831753828701,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_B_full": {
+    "coverage68": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.16666666666666666,
+    "mean_pull": -0.7783250444250501,
+    "rms_resid": 0.18936592117612025,
+    "mean_resid": -0.12996291999717938,
+    "median_half68": 0.16332640158128148,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0008865118373736561,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.41516965040724724,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.11450778784505976,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.01514230945339086,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.14653596657646506,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.08930831753828701,
+      "n": 1
+     }
+    }
+   },
+   "iii_unbounded_stat": {
+    "coverage68": {
+     "value": 0.5,
+     "err": 0.2041241452319315,
+     "k": 3,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "tail_hi": 0.16666666666666666,
+    "tail_lo": 0.3333333333333333,
+    "mean_pull": -0.9754179417857046,
+    "rms_resid": 0.3604748904550031,
+    "mean_resid": -0.14606953512643348,
+    "median_half68": 0.22765220866080682,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.06813512342254696,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.8707459900235303,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.060790360842001526,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.07681768828376752,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.08479437474293296,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.005039296856450718,
+      "n": 1
+     }
+    }
+   },
+   "iii_unbounded_full": {
+    "coverage68": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.16666666666666666,
+    "mean_pull": -0.45980462798559424,
+    "rms_resid": 0.3604748904550031,
+    "mean_resid": -0.14606953512643348,
+    "median_half68": 0.37054132535172035,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.06813512342254696,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.8707459900235303,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.060790360842001526,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.07681768828376752,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.08479437474293296,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.005039296856450718,
+      "n": 1
+     }
+    }
+   },
+   "i_none_same_sigma": {
+    "coverage68": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.0,
+    "mean_pull": -0.010526590170837158,
+    "rms_resid": 0.022950995396818007,
+    "mean_resid": -0.00118341361232407,
+    "median_half68": 0.22953527844589133,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0446701775427116,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.01153407874948249,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.02865875650650036,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0030985959882764394,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.003640587387566358,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.01370583473590652,
+      "n": 1
+     }
+    }
+   }
+  },
+  "all_lgbm_joint_S": {
+   "i_none": {
+    "coverage68": {
+     "value": 0.16666666666666666,
+     "err": 0.15214515486254615,
+     "k": 1,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 0.16666666666666666,
+     "err": 0.15214515486254615,
+     "k": 1,
+     "n": 6
+    },
+    "tail_hi": 0.5,
+    "tail_lo": 0.3333333333333333,
+    "mean_pull": 0.3318215455023575,
+    "rms_resid": 0.02552565776027036,
+    "mean_resid": 0.001515267245949528,
+    "median_half68": 0.0045665125320765556,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.04537476892924601,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.012394990052840163,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.03617829236927911,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0031982889559986475,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.01359188671205389,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.013892894420451694,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_A_stat": {
+    "coverage68": {
+     "value": 0.5,
+     "err": 0.2041241452319315,
+     "k": 3,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 0.6666666666666666,
+     "err": 0.19245008972987526,
+     "k": 4,
+     "n": 6
+    },
+    "tail_hi": 0.16666666666666666,
+    "tail_lo": 0.3333333333333333,
+    "mean_pull": -2.0903896642662034,
+    "rms_resid": 0.3058704199828007,
+    "mean_resid": -0.13868747334647374,
+    "median_half68": 0.13029126127271354,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.10767122186124588,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.7200867583845703,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0960460770280731,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.05770447544184205,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.12400407192873622,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.057363630040550936,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_A_full": {
+    "coverage68": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.16666666666666666,
+    "mean_pull": -0.6138631362301116,
+    "rms_resid": 0.3058704199828007,
+    "mean_resid": -0.13868747334647374,
+    "median_half68": 0.25007551191538124,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.10767122186124588,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.7200867583845703,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0960460770280731,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.05770447544184205,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.12400407192873622,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.057363630040550936,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_B_stat": {
+    "coverage68": {
+     "value": 0.5,
+     "err": 0.2041241452319315,
+     "k": 3,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 0.6666666666666666,
+     "err": 0.19245008972987526,
+     "k": 4,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.5,
+    "mean_pull": -8.99075899671764,
+    "rms_resid": 0.18967694463246623,
+    "mean_resid": -0.13231993635248204,
+    "median_half68": 0.03874786371921159,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.004512784903812829,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.4095490277959114,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.11882794855093096,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.015151657221076741,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.15270726673600848,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.10219650271477765,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_B_full": {
+    "coverage68": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.16666666666666666,
+    "mean_pull": -0.7426070355855612,
+    "rms_resid": 0.18967694463246623,
+    "mean_resid": -0.13231993635248204,
+    "median_half68": 0.17627767660874527,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.004512784903812829,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.4095490277959114,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.11882794855093096,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.015151657221076741,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.15270726673600848,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.10219650271477765,
+      "n": 1
+     }
+    }
+   },
+   "iii_unbounded_stat": {
+    "coverage68": {
+     "value": 0.5,
+     "err": 0.2041241452319315,
+     "k": 3,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "tail_hi": 0.16666666666666666,
+    "tail_lo": 0.3333333333333333,
+    "mean_pull": -1.8406716189049102,
+    "rms_resid": 0.3563082866146573,
+    "mean_resid": -0.12937707854639044,
+    "median_half68": 0.20395577724127015,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.118266169447746,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.8527100884879335,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.05863900053997065,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.10093502466994338,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.08369949182682654,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.000415084541301354,
+      "n": 1
+     }
+    }
+   },
+   "iii_unbounded_full": {
+    "coverage68": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.16666666666666666,
+    "mean_pull": -0.4396538212111172,
+    "rms_resid": 0.3563082866146573,
+    "mean_resid": -0.12937707854639044,
+    "median_half68": 0.36322228896724107,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.118266169447746,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.8527100884879335,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.05863900053997065,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.10093502466994338,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.08369949182682654,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.000415084541301354,
+      "n": 1
+     }
+    }
+   },
+   "i_none_same_sigma": {
+    "coverage68": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.0,
+    "mean_pull": 0.0005264284471453497,
+    "rms_resid": 0.02552565776027036,
+    "mean_resid": 0.001515267245949528,
+    "median_half68": 0.25007551191538124,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.04537476892924601,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.012394990052840163,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.03617829236927911,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0031982889559986475,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.01359188671205389,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.013892894420451694,
+      "n": 1
+     }
+    }
+   }
+  },
+  "all_part_joint_S": {
+   "i_none": {
+    "coverage68": {
+     "value": 0.3333333333333333,
+     "err": 0.19245008972987526,
+     "k": 2,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 0.3333333333333333,
+     "err": 0.19245008972987526,
+     "k": 2,
+     "n": 6
+    },
+    "tail_hi": 0.3333333333333333,
+    "tail_lo": 0.3333333333333333,
+    "mean_pull": -0.19892940574208673,
+    "rms_resid": 0.02574978467119194,
+    "mean_resid": -0.0007992760684131002,
+    "median_half68": 0.004017887981072875,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.04886605724265844,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.013054057733923818,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.03346437226307333,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0033816460463513805,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.003693245440717881,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.016585194815961064,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_A_stat": {
+    "coverage68": {
+     "value": 0.5,
+     "err": 0.2041241452319315,
+     "k": 3,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 0.6666666666666666,
+     "err": 0.19245008972987526,
+     "k": 4,
+     "n": 6
+    },
+    "tail_hi": 0.16666666666666666,
+    "tail_lo": 0.3333333333333333,
+    "mean_pull": -10.468923125161739,
+    "rms_resid": 0.31137037473543555,
+    "mean_resid": -0.14967649909044453,
+    "median_half68": 0.12788042895206703,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.06901211798257906,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.7396356705564751,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.09593154341899432,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.0450077109836616,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.12749057740887665,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.04902103212456195,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_A_full": {
+    "coverage68": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.16666666666666666,
+    "mean_pull": -0.6951441584004278,
+    "rms_resid": 0.31137037473543555,
+    "mean_resid": -0.14967649909044453,
+    "median_half68": 0.24472322523508225,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.06901211798257906,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.7396356705564751,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.09593154341899432,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0450077109836616,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.12749057740887665,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.04902103212456195,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_B_stat": {
+    "coverage68": {
+     "value": 0.5,
+     "err": 0.2041241452319315,
+     "k": 3,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.5,
+    "mean_pull": -3.7914505646490535,
+    "rms_resid": 0.19800966768246625,
+    "mean_resid": -0.1333449881775113,
+    "median_half68": 0.0374510318572345,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0020179559327982294,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.4380995878150026,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.11421493800092766,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.013771822483221858,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.15138169228324536,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.08461984441546855,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_B_full": {
+    "coverage68": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.16666666666666666,
+    "mean_pull": -0.7712159094378664,
+    "rms_resid": 0.19800966768246625,
+    "mean_resid": -0.1333449881775113,
+    "median_half68": 0.16913500444108132,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0020179559327982294,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.4380995878150026,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.11421493800092766,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.013771822483221858,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.15138169228324536,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.08461984441546855,
+      "n": 1
+     }
+    }
+   },
+   "iii_unbounded_stat": {
+    "coverage68": {
+     "value": 0.5,
+     "err": 0.2041241452319315,
+     "k": 3,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.16666666666666666,
+    "tail_lo": 0.3333333333333333,
+    "mean_pull": -0.8275867986217897,
+    "rms_resid": 0.3698861111518817,
+    "mean_resid": -0.14494695962563617,
+    "median_half68": 0.24396384331954363,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.07721797720357779,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.8924963234504852,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.057749503527617485,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.08732392306213507,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.08612222047552288,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0021443894340957264,
+      "n": 1
+     }
+    }
+   },
+   "iii_unbounded_full": {
+    "coverage68": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.16666666666666666,
+    "mean_pull": -0.4418166899191585,
+    "rms_resid": 0.3698861111518817,
+    "mean_resid": -0.14494695962563617,
+    "median_half68": 0.3873567859560594,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.07721797720357779,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.8924963234504852,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.057749503527617485,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.08732392306213507,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.08612222047552288,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0021443894340957264,
+      "n": 1
+     }
+    }
+   },
+   "i_none_same_sigma": {
+    "coverage68": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.0,
+    "mean_pull": -0.00924314943493397,
+    "rms_resid": 0.02574978467119194,
+    "mean_resid": -0.0007992760684131002,
+    "median_half68": 0.24472322523508225,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.04886605724265844,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.013054057733923818,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.03346437226307333,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0033816460463513805,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.003693245440717881,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.016585194815961064,
+      "n": 1
+     }
+    }
+   }
+  },
+  "ct10_lgbm_joint_B": {
+   "i_none": {
+    "coverage68": {
+     "value": 0.3333333333333333,
+     "err": 0.19245008972987526,
+     "k": 2,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 0.6666666666666666,
+     "err": 0.19245008972987526,
+     "k": 4,
+     "n": 6
+    },
+    "tail_hi": 0.3333333333333333,
+    "tail_lo": 0.3333333333333333,
+    "mean_pull": 0.5400271109696279,
+    "rms_resid": 0.013712528272570577,
+    "mean_resid": 0.003332027527346551,
+    "median_half68": 0.006170111573405708,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.013216423726803983,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.009815969237295977,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.027446814220267325,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0016803770261759887,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.008440963683912523,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.005456403197823427,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_A_stat": {
+    "coverage68": {
+     "value": 0.3333333333333333,
+     "err": 0.19245008972987526,
+     "k": 2,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "tail_hi": 0.3333333333333333,
+    "tail_lo": 0.3333333333333333,
+    "mean_pull": 1.1743926745401316,
+    "rms_resid": 0.30548226969134934,
+    "mean_resid": -0.14885738545525531,
+    "median_half68": 0.12176795259115833,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.11911994633676978,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.6999425477797504,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.12222054399692461,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.07438641974101662,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.14564767547306687,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.11883991155957631,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_A_full": {
+    "coverage68": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.16666666666666666,
+    "mean_pull": -0.44090588058530455,
+    "rms_resid": 0.30548226969134934,
+    "mean_resid": -0.14885738545525531,
+    "median_half68": 0.26118105733679264,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.11911994633676978,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.6999425477797504,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.12222054399692461,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.07438641974101662,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.14564767547306687,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.11883991155957631,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_B_stat": {
+    "coverage68": {
+     "value": 0.3333333333333333,
+     "err": 0.19245008972987526,
+     "k": 2,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.6666666666666666,
+    "mean_pull": -2.078636371862991,
+    "rms_resid": 0.16785589381744304,
+    "mean_resid": -0.13441949221837188,
+    "median_half68": 0.039038204581000074,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.001756792682215142,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.2898881160097075,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.14876338535475683,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.01572138344045714,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.179669246255468,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.1742316149320569,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_B_full": {
+    "coverage68": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.16666666666666666,
+    "mean_pull": -0.6115363089590325,
+    "rms_resid": 0.16785589381744304,
+    "mean_resid": -0.13441949221837188,
+    "median_half68": 0.18467082460200057,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.001756792682215142,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.2898881160097075,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.14876338535475683,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.01572138344045714,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.179669246255468,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.1742316149320569,
+      "n": 1
+     }
+    }
+   },
+   "iii_unbounded_stat": {
+    "coverage68": {
+     "value": 0.3333333333333333,
+     "err": 0.19245008972987526,
+     "k": 2,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.3333333333333333,
+    "tail_lo": 0.3333333333333333,
+    "mean_pull": -0.07334410428025918,
+    "rms_resid": 0.35102187223470205,
+    "mean_resid": -0.14127256776141398,
+    "median_half68": 0.14748947766612508,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.12562998187712987,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.8297670031479649,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.07904552157396155,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.11136699062530722,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.1090622933523312,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.06675756099666319,
+      "n": 1
+     }
+    }
+   },
+   "iii_unbounded_full": {
+    "coverage68": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.16666666666666666,
+    "mean_pull": -0.3417840100733971,
+    "rms_resid": 0.35102187223470205,
+    "mean_resid": -0.14127256776141398,
+    "median_half68": 0.32316036896966743,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.12562998187712987,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.8297670031479649,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.07904552157396155,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.11136699062530722,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.1090622933523312,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.06675756099666319,
+      "n": 1
+     }
+    }
+   },
+   "i_none_same_sigma": {
+    "coverage68": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.0,
+    "mean_pull": 0.011680076460180757,
+    "rms_resid": 0.013712528272570577,
+    "mean_resid": 0.003332027527346551,
+    "median_half68": 0.26118105733679264,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.013216423726803983,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.009815969237295977,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.027446814220267325,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0016803770261759887,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.008440963683912523,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.005456403197823427,
+      "n": 1
+     }
+    }
+   }
+  },
+  "ct10_part_joint_B": {
+   "i_none": {
+    "coverage68": {
+     "value": 0.3333333333333333,
+     "err": 0.19245008972987526,
+     "k": 2,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 0.6666666666666666,
+     "err": 0.19245008972987526,
+     "k": 4,
+     "n": 6
+    },
+    "tail_hi": 0.3333333333333333,
+    "tail_lo": 0.3333333333333333,
+    "mean_pull": 0.11664049271978912,
+    "rms_resid": 0.012422042753808902,
+    "mean_resid": 0.000640205104401155,
+    "median_half68": 0.005488703703774203,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.016786758572994134,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.009436438289743476,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.022573354154820247,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0017334292865867477,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0007173508515536412,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.006474994899291184,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_A_stat": {
+    "coverage68": {
+     "value": 0.3333333333333333,
+     "err": 0.19245008972987526,
+     "k": 2,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "tail_hi": 0.3333333333333333,
+    "tail_lo": 0.3333333333333333,
+    "mean_pull": 1.819142340565458,
+    "rms_resid": 0.3083045840732292,
+    "mean_resid": -0.16219838833267233,
+    "median_half68": 0.10402232830981653,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.08244790147221431,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.7087538299983668,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.13349374303230915,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.06459846275794719,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.1555495416892687,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.122439579506251,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_A_full": {
+    "coverage68": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.16666666666666666,
+    "mean_pull": -0.5255598081348819,
+    "rms_resid": 0.3083045840732292,
+    "mean_resid": -0.16219838833267233,
+    "median_half68": 0.24989541280318245,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.08244790147221431,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.7087538299983668,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.13349374303230915,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.06459846275794719,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.1555495416892687,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.122439579506251,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_B_stat": {
+    "coverage68": {
+     "value": 0.3333333333333333,
+     "err": 0.19245008972987526,
+     "k": 2,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.6666666666666666,
+    "mean_pull": -2.1500805266040186,
+    "rms_resid": 0.17368106827527657,
+    "mean_resid": -0.1396408640039182,
+    "median_half68": 0.03864610940769275,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.003862111685023782,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.3034605988378471,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.15618017015008437,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.01618078081912579,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.18591920343897578,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.17224231909245238,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_B_full": {
+    "coverage68": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.16666666666666666,
+    "mean_pull": -0.633068407694889,
+    "rms_resid": 0.17368106827527657,
+    "mean_resid": -0.1396408640039182,
+    "median_half68": 0.1872065057277374,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.003862111685023782,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.3034605988378471,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.15618017015008437,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.01618078081912579,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.18591920343897578,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.17224231909245238,
+      "n": 1
+     }
+    }
+   },
+   "iii_unbounded_stat": {
+    "coverage68": {
+     "value": 0.5,
+     "err": 0.2041241452319315,
+     "k": 3,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.16666666666666666,
+    "tail_lo": 0.3333333333333333,
+    "mean_pull": -0.25209723578887916,
+    "rms_resid": 0.3596021560014105,
+    "mean_resid": -0.15959081034222994,
+    "median_half68": 0.13642869622124576,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.08316730101936716,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.856303650958625,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0876378316346097,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.09457411759887117,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.11540120883869484,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.07594358923968833,
+      "n": 1
+     }
+    }
+   },
+   "iii_unbounded_full": {
+    "coverage68": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.16666666666666666,
+    "mean_pull": -0.39991874352124634,
+    "rms_resid": 0.3596021560014105,
+    "mean_resid": -0.15959081034222994,
+    "median_half68": 0.32662441820746413,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.08316730101936716,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.856303650958625,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0876378316346097,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.09457411759887117,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.11540120883869484,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.07594358923968833,
+      "n": 1
+     }
+    }
+   },
+   "i_none_same_sigma": {
+    "coverage68": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.0,
+    "mean_pull": 0.0012392529893745505,
+    "rms_resid": 0.012422042753808902,
+    "mean_resid": 0.000640205104401155,
+    "median_half68": 0.24989541280318245,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.016786758572994134,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.009436438289743476,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.022573354154820247,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0017334292865867477,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0007173508515536412,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.006474994899291184,
+      "n": 1
+     }
+    }
+   }
+  },
+  "ct10_lgbm_joint_S": {
+   "i_none": {
+    "coverage68": {
+     "value": 0.3333333333333333,
+     "err": 0.19245008972987526,
+     "k": 2,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "tail_hi": 0.3333333333333333,
+    "tail_lo": 0.3333333333333333,
+    "mean_pull": 0.5024563192036159,
+    "rms_resid": 0.0141798889223336,
+    "mean_resid": 0.003440784093053104,
+    "median_half68": 0.006847926797908889,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.012447723104196269,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.01209356459706259,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.027800749727885925,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0019164289931735989,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.009857953600989268,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.00561085993752869,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_A_stat": {
+    "coverage68": {
+     "value": 0.3333333333333333,
+     "err": 0.19245008972987526,
+     "k": 2,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "tail_hi": 0.3333333333333333,
+    "tail_lo": 0.3333333333333333,
+    "mean_pull": 1.547814640251505,
+    "rms_resid": 0.31393688967873745,
+    "mean_resid": -0.1490127387803065,
+    "median_half68": 0.12583571477887556,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.13458076015445172,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.7181080366980843,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.1236786567865151,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.07982818861489442,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.14588022402482273,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.12081846394176285,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_A_full": {
+    "coverage68": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.16666666666666666,
+    "mean_pull": -0.4223131799369419,
+    "rms_resid": 0.31393688967873745,
+    "mean_resid": -0.1490127387803065,
+    "median_half68": 0.26893201416012735,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.13458076015445172,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.7181080366980843,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.1236786567865151,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.07982818861489442,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.14588022402482273,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.12081846394176285,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_B_stat": {
+    "coverage68": {
+     "value": 0.3333333333333333,
+     "err": 0.19245008972987526,
+     "k": 2,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.6666666666666666,
+    "mean_pull": -2.0610470148494557,
+    "rms_resid": 0.17302651015973072,
+    "mean_resid": -0.1378025466428612,
+    "median_half68": 0.038582495259880195,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.004050927915690837,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.3018334210272605,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.15243918214379998,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.016001240625369492,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.18130732220072662,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.1792850417757015,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_B_full": {
+    "coverage68": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.16666666666666666,
+    "mean_pull": -0.6108131576850147,
+    "rms_resid": 0.17302651015973072,
+    "mean_resid": -0.1378025466428612,
+    "median_half68": 0.1888075320642274,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.004050927915690837,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.3018334210272605,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.15243918214379998,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.016001240625369492,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.18130732220072662,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.1792850417757015,
+      "n": 1
+     }
+    }
+   },
+   "iii_unbounded_stat": {
+    "coverage68": {
+     "value": 0.3333333333333333,
+     "err": 0.19245008972987526,
+     "k": 2,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.3333333333333333,
+    "tail_lo": 0.3333333333333333,
+    "mean_pull": -0.027174634681283217,
+    "rms_resid": 0.3584626931645211,
+    "mean_resid": -0.1395828112299102,
+    "median_half68": 0.15366304756546328,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.1413669474585746,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.845168039290557,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.08080094892816375,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.11983088948570873,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.10726816776015963,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.06545754834486404,
+      "n": 1
+     }
+    }
+   },
+   "iii_unbounded_full": {
+    "coverage68": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.16666666666666666,
+    "mean_pull": -0.3261302069396092,
+    "rms_resid": 0.3584626931645211,
+    "mean_resid": -0.1395828112299102,
+    "median_half68": 0.33325875849966313,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.1413669474585746,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.845168039290557,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.08080094892816375,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.11983088948570873,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.10726816776015963,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.06545754834486404,
+      "n": 1
+     }
+    }
+   },
+   "i_none_same_sigma": {
+    "coverage68": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.0,
+    "mean_pull": 0.012228010136323452,
+    "rms_resid": 0.0141798889223336,
+    "mean_resid": 0.003440784093053104,
+    "median_half68": 0.26893201416012735,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.012447723104196269,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.01209356459706259,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.027800749727885925,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0019164289931735989,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.009857953600989268,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.00561085993752869,
+      "n": 1
+     }
+    }
+   }
+  },
+  "ct10_part_joint_S": {
+   "i_none": {
+    "coverage68": {
+     "value": 0.3333333333333333,
+     "err": 0.19245008972987526,
+     "k": 2,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 0.6666666666666666,
+     "err": 0.19245008972987526,
+     "k": 4,
+     "n": 6
+    },
+    "tail_hi": 0.3333333333333333,
+    "tail_lo": 0.3333333333333333,
+    "mean_pull": 0.1724978930771426,
+    "rms_resid": 0.014449081879132339,
+    "mean_resid": 0.0010128725933582375,
+    "median_half68": 0.005871796897283102,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.019139958196814293,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.010992672317887973,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.026179383196631656,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0022245221138767974,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0008248015246280381,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.008630762288971278,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_A_stat": {
+    "coverage68": {
+     "value": 0.3333333333333333,
+     "err": 0.19245008972987526,
+     "k": 2,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "tail_hi": 0.3333333333333333,
+    "tail_lo": 0.3333333333333333,
+    "mean_pull": 2.0247718931241865,
+    "rms_resid": 0.3193157857552444,
+    "mean_resid": -0.16574801966227978,
+    "median_half68": 0.11686326371526454,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.08857329967855004,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.7347442452351601,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.13347616154003375,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.0702681422214558,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.16104753158377624,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.12406162151471448,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_A_full": {
+    "coverage68": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.16666666666666666,
+    "mean_pull": -0.5008149238493916,
+    "rms_resid": 0.3193157857552444,
+    "mean_resid": -0.16574801966227978,
+    "median_half68": 0.26641846598380337,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.08857329967855004,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.7347442452351601,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.13347616154003375,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0702681422214558,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.16104753158377624,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.12406162151471448,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_B_stat": {
+    "coverage68": {
+     "value": 0.3333333333333333,
+     "err": 0.19245008972987526,
+     "k": 2,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.6666666666666666,
+    "mean_pull": -2.020137414997326,
+    "rms_resid": 0.18116183471699618,
+    "mean_resid": -0.14532713452123644,
+    "median_half68": 0.04634200269585431,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.005233645319001416,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.3204234511018853,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.15939963937740742,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.01718471338919942,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.19404170348835073,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.1756796544515744,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_B_full": {
+    "coverage68": {
+     "value": 0.6666666666666666,
+     "err": 0.19245008972987526,
+     "k": 4,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.3333333333333333,
+    "mean_pull": -0.6352630220696625,
+    "rms_resid": 0.18116183471699618,
+    "mean_resid": -0.14532713452123644,
+    "median_half68": 0.19537727784633208,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.005233645319001416,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.3204234511018853,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.15939963937740742,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.01718471338919942,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.19404170348835073,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.1756796544515744,
+      "n": 1
+     }
+    }
+   },
+   "iii_unbounded_stat": {
+    "coverage68": {
+     "value": 0.5,
+     "err": 0.2041241452319315,
+     "k": 3,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.16666666666666666,
+    "tail_lo": 0.3333333333333333,
+    "mean_pull": -0.17455896970515586,
+    "rms_resid": 0.369085948073061,
+    "mean_resid": -0.16012016396359896,
+    "median_half68": 0.14279390215774634,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.09113405798542912,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.8778563617333769,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.08648272460343988,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.10602461727323967,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.11867868959486404,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.07486188310858166,
+      "n": 1
+     }
+    }
+   },
+   "iii_unbounded_full": {
+    "coverage68": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.16666666666666666,
+    "mean_pull": -0.3861401400162448,
+    "rms_resid": 0.369085948073061,
+    "mean_resid": -0.16012016396359896,
+    "median_half68": 0.33847133759880854,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.09113405798542912,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.8778563617333769,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.08648272460343988,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.10602461727323967,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.11867868959486404,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.07486188310858166,
+      "n": 1
+     }
+    }
+   },
+   "i_none_same_sigma": {
+    "coverage68": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.0,
+    "mean_pull": 0.002078924615845987,
+    "rms_resid": 0.014449081879132339,
+    "mean_resid": 0.0010128725933582375,
+    "median_half68": 0.26641846598380337,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.019139958196814293,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.010992672317887973,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.026179383196631656,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0022245221138767974,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0008248015246280381,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.008630762288971278,
+      "n": 1
+     }
+    }
+   }
+  },
+  "ct100_lgbm_joint_B": {
+   "i_none": {
+    "coverage68": {
+     "value": 0.16666666666666666,
+     "err": 0.15214515486254615,
+     "k": 1,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 0.16666666666666666,
+     "err": 0.15214515486254615,
+     "k": 1,
+     "n": 6
+    },
+    "tail_hi": 0.5,
+    "tail_lo": 0.3333333333333333,
+    "mean_pull": -0.09211964814945262,
+    "rms_resid": 0.038229030590516515,
+    "mean_resid": -0.0005326681215000276,
+    "median_half68": 0.005782350803553236,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.07674209358560417,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.012693462128597469,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.044091910368155816,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.003696942525663751,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.015962841212281975,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.022487852879099934,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_A_stat": {
+    "coverage68": {
+     "value": 0.6666666666666666,
+     "err": 0.19245008972987526,
+     "k": 4,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.16666666666666666,
+    "tail_lo": 0.16666666666666666,
+    "mean_pull": 0.07560540482568721,
+    "rms_resid": 0.2954632899977844,
+    "mean_resid": -0.12437821458565414,
+    "median_half68": 0.2255938256925433,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.08053014229483658,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.7092467785938599,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.06172169409161166,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.03258897842737385,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.09662459415110958,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.008204658600445836,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_A_full": {
+    "coverage68": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.16666666666666666,
+    "mean_pull": -0.4706234668675451,
+    "rms_resid": 0.2954632899977844,
+    "mean_resid": -0.12437821458565414,
+    "median_half68": 0.29103888943207845,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.08053014229483658,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.7092467785938599,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.06172169409161166,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.03258897842737385,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.09662459415110958,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.008204658600445836,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_B_stat": {
+    "coverage68": {
+     "value": 0.5,
+     "err": 0.2041241452319315,
+     "k": 3,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.5,
+    "mean_pull": -1.0335334416638133,
+    "rms_resid": 0.21698950243122916,
+    "mean_resid": -0.12443021919239905,
+    "median_half68": 0.17366791716342517,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0013166590399142364,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.5110914620536068,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.07938436709679872,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.01598090596160105,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.11935378551722339,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.02208745356507845,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_B_full": {
+    "coverage68": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.16666666666666666,
+    "mean_pull": -0.5351131379079789,
+    "rms_resid": 0.21698950243122916,
+    "mean_resid": -0.12443021919239905,
+    "median_half68": 0.2342552367414751,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0013166590399142364,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.5110914620536068,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.07938436709679872,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.01598090596160105,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.11935378551722339,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.02208745356507845,
+      "n": 1
+     }
+    }
+   },
+   "iii_unbounded_stat": {
+    "coverage68": {
+     "value": 0.5,
+     "err": 0.2041241452319315,
+     "k": 3,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.16666666666666666,
+    "tail_lo": 0.3333333333333333,
+    "mean_pull": -0.4512679455728046,
+    "rms_resid": 0.3520896510765757,
+    "mean_resid": -0.11703113409053251,
+    "median_half68": 0.4674455077166932,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.09353507057774137,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.8489604485550638,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.030949047716881832,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.07717502384429546,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.05724592604709408,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.06425852335380793,
+      "n": 1
+     }
+    }
+   },
+   "iii_unbounded_full": {
+    "coverage68": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.16666666666666666,
+    "mean_pull": -0.2665200487333851,
+    "rms_resid": 0.3520896510765757,
+    "mean_resid": -0.11703113409053251,
+    "median_half68": 0.538808366008769,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.09353507057774137,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.8489604485550638,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.030949047716881832,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.07717502384429546,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.05724592604709408,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.06425852335380793,
+      "n": 1
+     }
+    }
+   },
+   "i_none_same_sigma": {
+    "coverage68": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.0,
+    "mean_pull": 0.002628220787604474,
+    "rms_resid": 0.038229030590516515,
+    "mean_resid": -0.0005326681215000276,
+    "median_half68": 0.29103888943207845,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.07674209358560417,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.012693462128597469,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.044091910368155816,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.003696942525663751,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.015962841212281975,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.022487852879099934,
+      "n": 1
+     }
+    }
+   }
+  },
+  "ct100_part_joint_B": {
+   "i_none": {
+    "coverage68": {
+     "value": 0.16666666666666666,
+     "err": 0.15214515486254615,
+     "k": 1,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 0.3333333333333333,
+     "err": 0.19245008972987526,
+     "k": 2,
+     "n": 6
+    },
+    "tail_hi": 0.5,
+    "tail_lo": 0.3333333333333333,
+    "mean_pull": -0.6180939002065666,
+    "rms_resid": 0.033171504633002655,
+    "mean_resid": -0.002795053689525182,
+    "median_half68": 0.00452205350771311,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.06920867858852638,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.013385170260853129,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.03400784697437813,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0043029598162044255,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.007449048922596426,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.02006367099904944,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_A_stat": {
+    "coverage68": {
+     "value": 0.5,
+     "err": 0.2041241452319315,
+     "k": 3,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.16666666666666666,
+    "tail_lo": 0.3333333333333333,
+    "mean_pull": 0.2878771736464638,
+    "rms_resid": 0.2987486475502278,
+    "mean_resid": -0.1354571593490255,
+    "median_half68": 0.24338957472916162,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.04620076334065222,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.7206639519062312,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.06669467423787855,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.01893188490166215,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.09580661893305414,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.005289640740696346,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_A_full": {
+    "coverage68": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.16666666666666666,
+    "mean_pull": -0.49995237912112284,
+    "rms_resid": 0.2987486475502278,
+    "mean_resid": -0.1354571593490255,
+    "median_half68": 0.2982259312973373,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.04620076334065222,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.7206639519062312,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.06669467423787855,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.01893188490166215,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.09580661893305414,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.005289640740696346,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_B_stat": {
+    "coverage68": {
+     "value": 0.5,
+     "err": 0.2041241452319315,
+     "k": 3,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.5,
+    "mean_pull": -1.1525266897487556,
+    "rms_resid": 0.21707856243274398,
+    "mean_resid": -0.12145506035950228,
+    "median_half68": 0.19219244644272723,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.005069251923631793,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.5134744872789125,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0778668860190328,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.014212488742757358,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.11191478942110954,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.016330962618833218,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_B_full": {
+    "coverage68": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.16666666666666666,
+    "mean_pull": -0.5230768852276536,
+    "rms_resid": 0.21707856243274398,
+    "mean_resid": -0.12145506035950228,
+    "median_half68": 0.24005804000535988,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.005069251923631793,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.5134744872789125,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0778668860190328,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.014212488742757358,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.11191478942110954,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.016330962618833218,
+      "n": 1
+     }
+    }
+   },
+   "iii_unbounded_stat": {
+    "coverage68": {
+     "value": 0.5,
+     "err": 0.2041241452319315,
+     "k": 3,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.16666666666666666,
+    "tail_lo": 0.3333333333333333,
+    "mean_pull": -0.3089174831615977,
+    "rms_resid": 0.3640881434629558,
+    "mean_resid": -0.13415887828099382,
+    "median_half68": 0.46433813625690307,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.05494614575499669,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.8834979770403649,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.03715467579990761,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.06125371404962156,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.05787267422019804,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.057372197569889385,
+      "n": 1
+     }
+    }
+   },
+   "iii_unbounded_full": {
+    "coverage68": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.16666666666666666,
+    "mean_pull": -0.2908665284665264,
+    "rms_resid": 0.3640881434629558,
+    "mean_resid": -0.13415887828099382,
+    "median_half68": 0.5368996492795319,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.05494614575499669,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.8834979770403649,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.03715467579990761,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.06125371404962156,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.05787267422019804,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.057372197569889385,
+      "n": 1
+     }
+    }
+   },
+   "i_none_same_sigma": {
+    "coverage68": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.0,
+    "mean_pull": -0.00739241735799906,
+    "rms_resid": 0.033171504633002655,
+    "mean_resid": -0.002795053689525182,
+    "median_half68": 0.2982259312973373,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.06920867858852638,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.013385170260853129,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.03400784697437813,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0043029598162044255,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.007449048922596426,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.02006367099904944,
+      "n": 1
+     }
+    }
+   }
+  },
+  "ct100_lgbm_joint_S": {
+   "i_none": {
+    "coverage68": {
+     "value": 0.16666666666666666,
+     "err": 0.15214515486254615,
+     "k": 1,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 0.16666666666666666,
+     "err": 0.15214515486254615,
+     "k": 1,
+     "n": 6
+    },
+    "tail_hi": 0.5,
+    "tail_lo": 0.3333333333333333,
+    "mean_pull": -0.0779396750720313,
+    "rms_resid": 0.03937967716116176,
+    "mean_resid": -0.0004820119800782151,
+    "median_half68": 0.006184423782017893,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.07940621468662719,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.01270520901750293,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.044834812153123835,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.004523036932655793,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.017411165221806624,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.02245033751607457,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_A_stat": {
+    "coverage68": {
+     "value": 0.6666666666666666,
+     "err": 0.19245008972987526,
+     "k": 4,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.16666666666666666,
+    "tail_lo": 0.16666666666666666,
+    "mean_pull": 0.21716706889155388,
+    "rms_resid": 0.30109971284003034,
+    "mean_resid": -0.12801854960525968,
+    "median_half68": 0.22386651812596464,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0798655885598706,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.7221236373574578,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.06748630666749855,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.034851605066271364,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.10143298121767365,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.008214433984929922,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_A_full": {
+    "coverage68": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.16666666666666666,
+    "mean_pull": -0.4883623907654824,
+    "rms_resid": 0.30109971284003034,
+    "mean_resid": -0.12801854960525968,
+    "median_half68": 0.29384801510574254,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0798655885598706,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.7221236373574578,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.06748630666749855,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.034851605066271364,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.10143298121767365,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.008214433984929922,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_B_stat": {
+    "coverage68": {
+     "value": 0.5,
+     "err": 0.2041241452319315,
+     "k": 3,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.5,
+    "mean_pull": -1.015762387233629,
+    "rms_resid": 0.22146577680613705,
+    "mean_resid": -0.1266617547447764,
+    "median_half68": 0.17054260880430733,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0049858094535717296,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.5208629662201917,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.08409414870964908,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.014274060469372497,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.12319133922753979,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.022533823295477064,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_B_full": {
+    "coverage68": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.16666666666666666,
+    "mean_pull": -0.5421979698623532,
+    "rms_resid": 0.22146577680613705,
+    "mean_resid": -0.1266617547447764,
+    "median_half68": 0.23491601407565052,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0049858094535717296,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.5208629662201917,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.08409414870964908,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.014274060469372497,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.12319133922753979,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.022533823295477064,
+      "n": 1
+     }
+    }
+   },
+   "iii_unbounded_stat": {
+    "coverage68": {
+     "value": 0.5,
+     "err": 0.2041241452319315,
+     "k": 3,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.16666666666666666,
+    "tail_lo": 0.3333333333333333,
+    "mean_pull": -0.9104797724021113,
+    "rms_resid": 0.3571327093764666,
+    "mean_resid": -0.11883150976241859,
+    "median_half68": 0.470471403455341,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.09439443829330567,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.8604995211174385,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.03572728806890772,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0814159832672649,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.059374816050667814,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.06680214510193191,
+      "n": 1
+     }
+    }
+   },
+   "iii_unbounded_full": {
+    "coverage68": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.16666666666666666,
+    "mean_pull": -0.2707973070970729,
+    "rms_resid": 0.3571327093764666,
+    "mean_resid": -0.11883150976241859,
+    "median_half68": 0.5437021234063217,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.09439443829330567,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.8604995211174385,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.03572728806890772,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0814159832672649,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.059374816050667814,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.06680214510193191,
+      "n": 1
+     }
+    }
+   },
+   "i_none_same_sigma": {
+    "coverage68": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.0,
+    "mean_pull": 0.0031526521150479618,
+    "rms_resid": 0.03937967716116176,
+    "mean_resid": -0.0004820119800782151,
+    "median_half68": 0.29384801510574254,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.07940621468662719,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.01270520901750293,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.044834812153123835,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.004523036932655793,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.017411165221806624,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.02245033751607457,
+      "n": 1
+     }
+    }
+   }
+  },
+  "ct100_part_joint_S": {
+   "i_none": {
+    "coverage68": {
+     "value": 0.16666666666666666,
+     "err": 0.15214515486254615,
+     "k": 1,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 0.3333333333333333,
+     "err": 0.19245008972987526,
+     "k": 2,
+     "n": 6
+    },
+    "tail_hi": 0.5,
+    "tail_lo": 0.3333333333333333,
+    "mean_pull": -0.453812946237713,
+    "rms_resid": 0.03640225009070191,
+    "mean_resid": -0.0023659891245643196,
+    "median_half68": 0.005213577850035563,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.07437399256862567,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.014821446747101152,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.03969915747894515,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.004372143984734598,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.007521772091839236,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 0.0,
+      "coverage95": 0.0,
+      "rms_resid": 0.023406431012821916,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_A_stat": {
+    "coverage68": {
+     "value": 0.5,
+     "err": 0.2041241452319315,
+     "k": 3,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.16666666666666666,
+    "tail_lo": 0.3333333333333333,
+    "mean_pull": -0.08610370184305678,
+    "rms_resid": 0.3084124863093249,
+    "mean_resid": -0.13592540755606228,
+    "median_half68": 0.25356453964624653,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.052280898019568145,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.7438832170092655,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.06380778766080467,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.023343158904278273,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.09880756473044942,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.015322067140299359,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_A_full": {
+    "coverage68": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.16666666666666666,
+    "mean_pull": -0.49755975934852686,
+    "rms_resid": 0.3084124863093249,
+    "mean_resid": -0.13592540755606228,
+    "median_half68": 0.31008019580237767,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.052280898019568145,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.7438832170092655,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.06380778766080467,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.023343158904278273,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.09880756473044942,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.015322067140299359,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_B_stat": {
+    "coverage68": {
+     "value": 0.6666666666666666,
+     "err": 0.19245008972987526,
+     "k": 4,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.3333333333333333,
+    "mean_pull": -1.0001525409541714,
+    "rms_resid": 0.22717021084530215,
+    "mean_resid": -0.1230801988382272,
+    "median_half68": 0.20653026491408388,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.008243557996105447,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.5389919067339292,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.07552600600797757,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.01083237472224792,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.11486378700449844,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.006510676556815597,
+      "n": 1
+     }
+    }
+   },
+   "ii_bounded_B_full": {
+    "coverage68": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.16666666666666666,
+    "mean_pull": -0.509829295191841,
+    "rms_resid": 0.22717021084530215,
+    "mean_resid": -0.1230801988382272,
+    "median_half68": 0.25394689669109927,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.008243557996105447,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.5389919067339292,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.07552600600797757,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.01083237472224792,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.11486378700449844,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.006510676556815597,
+      "n": 1
+     }
+    }
+   },
+   "iii_unbounded_stat": {
+    "coverage68": {
+     "value": 0.5,
+     "err": 0.2041241452319315,
+     "k": 3,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.16666666666666666,
+    "tail_lo": 0.3333333333333333,
+    "mean_pull": -0.2143542523305493,
+    "rms_resid": 0.3736469238183366,
+    "mean_resid": -0.13193372653367683,
+    "median_half68": 0.4893461774353566,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.06532961881559443,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.9050842172198013,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.03312978218058662,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.07132252692099156,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0582367919015759,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.06819628636331672,
+      "n": 1
+     }
+    }
+   },
+   "iii_unbounded_full": {
+    "coverage68": {
+     "value": 0.8333333333333334,
+     "err": 0.15214515486254612,
+     "k": 5,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.16666666666666666,
+    "mean_pull": -0.27235073523603787,
+    "rms_resid": 0.3736469238183366,
+    "mean_resid": -0.13193372653367683,
+    "median_half68": 0.5621087584279411,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.06532961881559443,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 0.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.9050842172198013,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.03312978218058662,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.07132252692099156,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.0582367919015759,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.06819628636331672,
+      "n": 1
+     }
+    }
+   },
+   "i_none_same_sigma": {
+    "coverage68": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "coverage95": {
+     "value": 1.0,
+     "err": 0.0,
+     "k": 6,
+     "n": 6
+    },
+    "tail_hi": 0.0,
+    "tail_lo": 0.0,
+    "mean_pull": -0.005233777656961176,
+    "rms_resid": 0.03640225009070191,
+    "mean_resid": -0.0023659891245643196,
+    "median_half68": 0.31008019580237767,
+    "per_family": {
+     "F1_step": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.07437399256862567,
+      "n": 1
+     },
+     "F2_layers": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.014821446747101152,
+      "n": 1
+     },
+     "F3_pt": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.03969915747894515,
+      "n": 1
+     },
+     "F4_blocks": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.004372143984734598,
+      "n": 1
+     },
+     "F5_corr_extra": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.007521772091839236,
+      "n": 1
+     },
+     "F6_inner_flat": {
+      "coverage68": 1.0,
+      "coverage95": 1.0,
+      "rms_resid": 0.023406431012821916,
+      "n": 1
+     }
+    }
+   }
+  }
+ },
+ "response": {
+  "all_lgbm_joint_B": {
+   "p4_A": {
+    "rms_pred_minus_truth": 0.29884122465168755,
+    "median_sigma_toy": 0.06631964774043848,
+    "mean_sigma_toy": 0.07157023749653897,
+    "rms_truth": 0.024847911875234815,
+    "corr_pred_truth": 0.11192635801698125,
+    "slope_pred_on_truth": 1.5247809483232795,
+    "per_family": {
+     "F1_step": {
+      "rms": 0.1002099525615918,
+      "median_sigma": 0.08394374758758003
+     },
+     "F2_layers": {
+      "rms": 0.7045027689121848,
+      "median_sigma": 0.014112113840469436
+     },
+     "F3_pt": {
+      "rms": 0.09257913561977818,
+      "median_sigma": 0.11160696038931003
+     },
+     "F4_blocks": {
+      "rms": 0.053906170768825784,
+      "median_sigma": 0.003922489854000381
+     },
+     "F5_corr_extra": {
+      "rms": 0.12161435923099963,
+      "median_sigma": 0.04869554789329694
+     },
+     "F6_inner_flat": {
+      "rms": 0.05659907543733344,
+      "median_sigma": 0.16714056541457697
+     }
+    }
+   },
+   "p4_B": {
+    "rms_pred_minus_truth": 0.18462112245158693,
+    "median_sigma_toy": 0.01951374613048756,
+    "mean_sigma_toy": 0.03440266083282268,
+    "rms_truth": 0.024847911875234815,
+    "corr_pred_truth": 0.27130541965182303,
+    "slope_pred_on_truth": 1.789288258322113,
+    "per_family": {
+     "F1_step": {
+      "rms": 0.0015389021014859325,
+      "median_sigma": 0.08448676562357291
+     },
+     "F2_layers": {
+      "rms": 0.3982627797822369,
+      "median_sigma": 0.003541267081144859
+     },
+     "F3_pt": {
+      "rms": 0.1147727760495364,
+      "median_sigma": 0.004018700436655026
+     },
+     "F4_blocks": {
+      "rms": 0.01584988593039344,
+      "median_sigma": 0.01109845395866942
+     },
+     "F5_corr_extra": {
+      "rms": 0.15010461401852068,
+      "median_sigma": 0.0279290383023057
+     },
+     "F6_inner_flat": {
+      "rms": 0.09969322442562531,
+      "median_sigma": 0.07534173959458819
+     }
+    }
+   },
+   "nom_A": {
+    "rms_pred_minus_truth": 0.35007729261104015,
+    "median_sigma_toy": 0.1099306610741423,
+    "mean_sigma_toy": 0.1993375177860921,
+    "rms_truth": 0.024847911875234815,
+    "corr_pred_truth": 0.016537676694068616,
+    "slope_pred_on_truth": 0.521160041478287,
+    "per_family": {
+     "F1_step": {
+      "rms": 0.10990180616824417,
+      "median_sigma": 0.17995895267574488
+     },
+     "F2_layers": {
+      "rms": 0.839172686525521,
+      "median_sigma": 0.03990236947253973
+     },
+     "F3_pt": {
+      "rms": 0.05548101929274046,
+      "median_sigma": 0.017188993234927157
+     },
+     "F4_blocks": {
+      "rms": 0.09461233867585257,
+      "median_sigma": 0.01815423890142267
+     },
+     "F5_corr_extra": {
+      "rms": 0.08366126300978156,
+      "median_sigma": 0.43731820537483646
+     },
+     "F6_inner_flat": {
+      "rms": 0.0025719529320877236,
+      "median_sigma": 0.5035023470570819
+     }
+    }
+   }
+  },
+  "all_part_joint_B": {
+   "p4_A": {
+    "rms_pred_minus_truth": 0.3013350036623964,
+    "median_sigma_toy": 0.061278659616652256,
+    "mean_sigma_toy": 0.06715313932828905,
+    "rms_truth": 0.022950995396818007,
+    "corr_pred_truth": 0.07336672797740103,
+    "slope_pred_on_truth": 0.5104226759381627,
+    "per_family": {
+     "F1_step": {
+      "rms": 0.06314671201266774,
+      "median_sigma": 0.0858580655179951
+     },
+     "F2_layers": {
+      "rms": 0.7150715255062848,
+      "median_sigma": 0.009507115414118267
+     },
+     "F3_pt": {
+      "rms": 0.09794709877334977,
+      "median_sigma": 0.1138997746045442
+     },
+     "F4_blocks": {
+      "rms": 0.040294694229420294,
+      "median_sigma": 0.001889134949109068
+     },
+     "F5_corr_extra": {
+      "rms": 0.12375368658316248,
+      "median_sigma": 0.03669925371530942
+     },
+     "F6_inner_flat": {
+      "rms": 0.05449441513880249,
+      "median_sigma": 0.15506549176865828
+     }
+    }
+   },
+   "p4_B": {
+    "rms_pred_minus_truth": 0.18936592117612025,
+    "median_sigma_toy": 0.017822938817292744,
+    "mean_sigma_toy": 0.0364940081873975,
+    "rms_truth": 0.022950995396818007,
+    "corr_pred_truth": 0.2273396389335083,
+    "slope_pred_on_truth": 1.1066587879196652,
+    "per_family": {
+     "F1_step": {
+      "rms": 0.0008865118373736561,
+      "median_sigma": 0.08693275277679775
+     },
+     "F2_layers": {
+      "rms": 0.41516965040724724,
+      "median_sigma": 0.015901095690313533
+     },
+     "F3_pt": {
+      "rms": 0.11450778784505976,
+      "median_sigma": 0.0088499409147772
+     },
+     "F4_blocks": {
+      "rms": 0.01514230945339086,
+      "median_sigma": 0.011964358323112843
+     },
+     "F5_corr_extra": {
+      "rms": 0.14653596657646506,
+      "median_sigma": 0.01974478194427196
+     },
+     "F6_inner_flat": {
+      "rms": 0.08930831753828701,
+      "median_sigma": 0.07557111947511173
+     }
+    }
+   },
+   "nom_A": {
+    "rms_pred_minus_truth": 0.3604748904550031,
+    "median_sigma_toy": 0.12390773589046,
+    "mean_sigma_toy": 0.2081210118054236,
+    "rms_truth": 0.022950995396818007,
+    "corr_pred_truth": -0.020565775966608017,
+    "slope_pred_on_truth": -0.6192830495605982,
+    "per_family": {
+     "F1_step": {
+      "rms": 0.06813512342254696,
+      "median_sigma": 0.18344524843236906
+     },
+     "F2_layers": {
+      "rms": 0.8707459900235303,
+      "median_sigma": 0.06437022334855094
+     },
+     "F3_pt": {
+      "rms": 0.060790360842001526,
+      "median_sigma": 0.029336561765449066
+     },
+     "F4_blocks": {
+      "rms": 0.07681768828376752,
+      "median_sigma": 0.01642650821437972
+     },
+     "F5_corr_extra": {
+      "rms": 0.08479437474293296,
+      "median_sigma": 0.44314636762431314
+     },
+     "F6_inner_flat": {
+      "rms": 0.005039296856450718,
+      "median_sigma": 0.5120011614474795
+     }
+    }
+   }
+  },
+  "all_lgbm_joint_S": {
+   "p4_A": {
+    "rms_pred_minus_truth": 0.3058704199828007,
+    "median_sigma_toy": 0.07091560976097709,
+    "mean_sigma_toy": 0.07540274799585094,
+    "rms_truth": 0.02552565776027036,
+    "corr_pred_truth": 0.10422151994391292,
+    "slope_pred_on_truth": 1.4432219963995663,
+    "per_family": {
+     "F1_step": {
+      "rms": 0.10767122186124588,
+      "median_sigma": 0.08848043898207818
+     },
+     "F2_layers": {
+      "rms": 0.7200867583845703,
+      "median_sigma": 0.01920352571265436
+     },
+     "F3_pt": {
+      "rms": 0.0960460770280731,
+      "median_sigma": 0.1144636806098533
+     },
+     "F4_blocks": {
+      "rms": 0.05770447544184205,
+      "median_sigma": 0.0034489243153060026
+     },
+     "F5_corr_extra": {
+      "rms": 0.12400407192873622,
+      "median_sigma": 0.05335078053987601
+     },
+     "F6_inner_flat": {
+      "rms": 0.057363630040550936,
+      "median_sigma": 0.1734691378153378
+     }
+    }
+   },
+   "p4_B": {
+    "rms_pred_minus_truth": 0.18967694463246623,
+    "median_sigma_toy": 0.02108989011037074,
+    "mean_sigma_toy": 0.036411059717930086,
+    "rms_truth": 0.02552565776027036,
+    "corr_pred_truth": 0.2638960957039828,
+    "slope_pred_on_truth": 1.7600350978844734,
+    "per_family": {
+     "F1_step": {
+      "rms": 0.004512784903812829,
+      "median_sigma": 0.08768072247146398
+     },
+     "F2_layers": {
+      "rms": 0.4095490277959114,
+      "median_sigma": 0.007344730152286864
+     },
+     "F3_pt": {
+      "rms": 0.11882794855093096,
+      "median_sigma": 0.0033176090204780004
+     },
+     "F4_blocks": {
+      "rms": 0.015151657221076741,
+      "median_sigma": 0.010927640215556183
+     },
+     "F5_corr_extra": {
+      "rms": 0.15270726673600848,
+      "median_sigma": 0.031252140005185294
+     },
+     "F6_inner_flat": {
+      "rms": 0.10219650271477765,
+      "median_sigma": 0.07794351644261019
+     }
+    }
+   },
+   "nom_A": {
+    "rms_pred_minus_truth": 0.3563082866146573,
+    "median_sigma_toy": 0.11101011814648663,
+    "mean_sigma_toy": 0.20243349001175895,
+    "rms_truth": 0.02552565776027036,
+    "corr_pred_truth": 0.009050718156974759,
+    "slope_pred_on_truth": 0.42164562786697096,
+    "per_family": {
+     "F1_step": {
+      "rms": 0.118266169447746,
+      "median_sigma": 0.18390385579475052
+     },
+     "F2_layers": {
+      "rms": 0.8527100884879335,
+      "median_sigma": 0.03811638049822274
+     },
+     "F3_pt": {
+      "rms": 0.05863900053997065,
+      "median_sigma": 0.014156734520307135
+     },
+     "F4_blocks": {
+      "rms": 0.10093502466994338,
+      "median_sigma": 0.017500128912684054
+     },
+     "F5_corr_extra": {
+      "rms": 0.08369949182682654,
+      "median_sigma": 0.44642623081040395
+     },
+     "F6_inner_flat": {
+      "rms": 0.000415084541301354,
+      "median_sigma": 0.5144976095341852
+     }
+    }
+   }
+  },
+  "all_part_joint_S": {
+   "p4_A": {
+    "rms_pred_minus_truth": 0.31137037473543555,
+    "median_sigma_toy": 0.06960342932477526,
+    "mean_sigma_toy": 0.07266685960773604,
+    "rms_truth": 0.02574978467119194,
+    "corr_pred_truth": 0.06514319721396039,
+    "slope_pred_on_truth": 0.5121216564766237,
+    "per_family": {
+     "F1_step": {
+      "rms": 0.06901211798257906,
+      "median_sigma": 0.09639647417578093
+     },
+     "F2_layers": {
+      "rms": 0.7396356705564751,
+      "median_sigma": 0.005750744557244382
+     },
+     "F3_pt": {
+      "rms": 0.09593154341899432,
+      "median_sigma": 0.12143012547872506
+     },
+     "F4_blocks": {
+      "rms": 0.0450077109836616,
+      "median_sigma": 0.0027185249221504783
+     },
+     "F5_corr_extra": {
+      "rms": 0.12749057740887665,
+      "median_sigma": 0.04281038447376958
+     },
+     "F6_inner_flat": {
+      "rms": 0.04902103212456195,
+      "median_sigma": 0.1668949040387459
+     }
+    }
+   },
+   "p4_B": {
+    "rms_pred_minus_truth": 0.19800966768246625,
+    "median_sigma_toy": 0.020384043675611967,
+    "mean_sigma_toy": 0.041599954979991895,
+    "rms_truth": 0.02574978467119194,
+    "corr_pred_truth": 0.20888382214673584,
+    "slope_pred_on_truth": 1.0530027325894136,
+    "per_family": {
+     "F1_step": {
+      "rms": 0.0020179559327982294,
+      "median_sigma": 0.09691368870957028
+     },
+     "F2_layers": {
+      "rms": 0.4380995878150026,
+      "median_sigma": 0.017281456563244754
+     },
+     "F3_pt": {
+      "rms": 0.11421493800092766,
+      "median_sigma": 0.014593004276720271
+     },
+     "F4_blocks": {
+      "rms": 0.013771822483221858,
+      "median_sigma": 0.011394388455443378
+     },
+     "F5_corr_extra": {
+      "rms": 0.15138169228324536,
+      "median_sigma": 0.023486630787979183
+     },
+     "F6_inner_flat": {
+      "rms": 0.08461984441546855,
+      "median_sigma": 0.08593056108699348
+     }
+    }
+   },
+   "nom_A": {
+    "rms_pred_minus_truth": 0.3698861111518817,
+    "median_sigma_toy": 0.1327859177940138,
+    "mean_sigma_toy": 0.21611122799279714,
+    "rms_truth": 0.02574978467119194,
+    "corr_pred_truth": -0.024626082067393536,
+    "slope_pred_on_truth": -0.49752157917602663,
+    "per_family": {
+     "F1_step": {
+      "rms": 0.07721797720357779,
+      "median_sigma": 0.19478821778728878
+     },
+     "F2_layers": {
+      "rms": 0.8924963234504852,
+      "median_sigma": 0.07078361780073884
+     },
+     "F3_pt": {
+      "rms": 0.057749503527617485,
+      "median_sigma": 0.02339885951054803
+     },
+     "F4_blocks": {
+      "rms": 0.08732392306213507,
+      "median_sigma": 0.015208654305647343
+     },
+     "F5_corr_extra": {
+      "rms": 0.08612222047552288,
+      "median_sigma": 0.4573198136104595
+     },
+     "F6_inner_flat": {
+      "rms": 0.0021443894340957264,
+      "median_sigma": 0.5351682049421004
+     }
+    }
+   }
+  },
+  "ct10_lgbm_joint_B": {
+   "p4_A": {
+    "rms_pred_minus_truth": 0.30548226969134934,
+    "median_sigma_toy": 0.06627649869221271,
+    "mean_sigma_toy": 0.07009577288921165,
+    "rms_truth": 0.013712528272570577,
+    "corr_pred_truth": -0.09940642242800464,
+    "slope_pred_on_truth": 0.8325986650547433,
+    "per_family": {
+     "F1_step": {
+      "rms": 0.11911994633676978,
+      "median_sigma": 0.019604431864214573
+     },
+     "F2_layers": {
+      "rms": 0.6999425477797504,
+      "median_sigma": 0.1333430263550552
+     },
+     "F3_pt": {
+      "rms": 0.12222054399692461,
+      "median_sigma": 0.0886012876652824
+     },
+     "F4_blocks": {
+      "rms": 0.07438641974101662,
+      "median_sigma": 0.004197790874653296
+     },
+     "F5_corr_extra": {
+      "rms": 0.14564767547306687,
+      "median_sigma": 0.04395170971914302
+     },
+     "F6_inner_flat": {
+      "rms": 0.11883991155957631,
+      "median_sigma": 0.1308763908569214
+     }
+    }
+   },
+   "p4_B": {
+    "rms_pred_minus_truth": 0.16785589381744304,
+    "median_sigma_toy": 0.021247918354560975,
+    "mean_sigma_toy": 0.04567153226937568,
+    "rms_truth": 0.013712528272570577,
+    "corr_pred_truth": 0.25858095404647735,
+    "slope_pred_on_truth": 4.327816079309993,
+    "per_family": {
+     "F1_step": {
+      "rms": 0.001756792682215142,
+      "median_sigma": 0.021872980339586935
+     },
+     "F2_layers": {
+      "rms": 0.2898881160097075,
+      "median_sigma": 0.11804394907863497
+     },
+     "F3_pt": {
+      "rms": 0.14876338535475683,
+      "median_sigma": 0.07835950008011228
+     },
+     "F4_blocks": {
+      "rms": 0.01572138344045714,
+      "median_sigma": 0.015561151768804784
+     },
+     "F5_corr_extra": {
+      "rms": 0.179669246255468,
+      "median_sigma": 0.019568755979580084
+     },
+     "F6_inner_flat": {
+      "rms": 0.1742316149320569,
+      "median_sigma": 0.020622856369535012
+     }
+    }
+   },
+   "nom_A": {
+    "rms_pred_minus_truth": 0.35102187223470205,
+    "median_sigma_toy": 0.0802763450123399,
+    "mean_sigma_toy": 0.18622641902214918,
+    "rms_truth": 0.013712528272570577,
+    "corr_pred_truth": -0.1959381772646385,
+    "slope_pred_on_truth": -1.8517376192862989,
+    "per_family": {
+     "F1_step": {
+      "rms": 0.12562998187712987,
+      "median_sigma": 0.0514229827444101
+     },
+     "F2_layers": {
+      "rms": 0.8297670031479649,
+      "median_sigma": 0.1091297072802697
+     },
+     "F3_pt": {
+      "rms": 0.07904552157396155,
+      "median_sigma": 0.02697400907874936
+     },
+     "F4_blocks": {
+      "rms": 0.11136699062530722,
+      "median_sigma": 0.014524972404498678
+     },
+     "F5_corr_extra": {
+      "rms": 0.1090622933523312,
+      "median_sigma": 0.453996027025816
+     },
+     "F6_inner_flat": {
+      "rms": 0.06675756099666319,
+      "median_sigma": 0.46131081559915127
+     }
+    }
+   }
+  },
+  "ct10_part_joint_B": {
+   "p4_A": {
+    "rms_pred_minus_truth": 0.3083045840732292,
+    "median_sigma_toy": 0.05661781740992393,
+    "mean_sigma_toy": 0.06354604390431735,
+    "rms_truth": 0.012422042753808902,
+    "corr_pred_truth": -0.073153295842323,
+    "slope_pred_on_truth": -0.8593241649165471,
+    "per_family": {
+     "F1_step": {
+      "rms": 0.08244790147221431,
+      "median_sigma": 0.021719596333159712
+     },
+     "F2_layers": {
+      "rms": 0.7087538299983668,
+      "median_sigma": 0.11913764929865726
+     },
+     "F3_pt": {
+      "rms": 0.13349374303230915,
+      "median_sigma": 0.07317605409587319
+     },
+     "F4_blocks": {
+      "rms": 0.06459846275794719,
+      "median_sigma": 0.002235725390806661
+     },
+     "F5_corr_extra": {
+      "rms": 0.1555495416892687,
+      "median_sigma": 0.040059580723974676
+     },
+     "F6_inner_flat": {
+      "rms": 0.122439579506251,
+      "median_sigma": 0.12494765758343256
+     }
+    }
+   },
+   "p4_B": {
+    "rms_pred_minus_truth": 0.17368106827527657,
+    "median_sigma_toy": 0.021034506741012895,
+    "mean_sigma_toy": 0.04487838297109797,
+    "rms_truth": 0.012422042753808902,
+    "corr_pred_truth": 0.25340503856217667,
+    "slope_pred_on_truth": 2.7357565304415004,
+    "per_family": {
+     "F1_step": {
+      "rms": 0.003862111685023782,
+      "median_sigma": 0.02140420947867545
+     },
+     "F2_layers": {
+      "rms": 0.3034605988378471,
+      "median_sigma": 0.11182235040579938
+     },
+     "F3_pt": {
+      "rms": 0.15618017015008437,
+      "median_sigma": 0.07805792800930714
+     },
+     "F4_blocks": {
+      "rms": 0.01618078081912579,
+      "median_sigma": 0.01788767445120398
+     },
+     "F5_corr_extra": {
+      "rms": 0.18591920343897578,
+      "median_sigma": 0.019433331478251527
+     },
+     "F6_inner_flat": {
+      "rms": 0.17224231909245238,
+      "median_sigma": 0.02066480400335034
+     }
+    }
+   },
+   "nom_A": {
+    "rms_pred_minus_truth": 0.3596021560014105,
+    "median_sigma_toy": 0.0742561249842697,
+    "mean_sigma_toy": 0.1892249344557534,
+    "rms_truth": 0.012422042753808902,
+    "corr_pred_truth": -0.17434174323233906,
+    "slope_pred_on_truth": -3.818370161400364,
+    "per_family": {
+     "F1_step": {
+      "rms": 0.08316730101936716,
+      "median_sigma": 0.05174047663473388
+     },
+     "F2_layers": {
+      "rms": 0.856303650958625,
+      "median_sigma": 0.09677177333380552
+     },
+     "F3_pt": {
+      "rms": 0.0876378316346097,
+      "median_sigma": 0.0462183821411725
+     },
+     "F4_blocks": {
+      "rms": 0.09457411759887117,
+      "median_sigma": 0.01396673439629635
+     },
+     "F5_corr_extra": {
+      "rms": 0.11540120883869484,
+      "median_sigma": 0.4635293926590963
+     },
+     "F6_inner_flat": {
+      "rms": 0.07594358923968833,
+      "median_sigma": 0.46312284756941585
+     }
+    }
+   }
+  },
+  "ct10_lgbm_joint_S": {
+   "p4_A": {
+    "rms_pred_minus_truth": 0.31393688967873745,
+    "median_sigma_toy": 0.06849052159050073,
+    "mean_sigma_toy": 0.073137008247027,
+    "rms_truth": 0.0141798889223336,
+    "corr_pred_truth": -0.15702566502632345,
+    "slope_pred_on_truth": -0.3328008513425698,
+    "per_family": {
+     "F1_step": {
+      "rms": 0.13458076015445172,
+      "median_sigma": 0.021960159596435592
+     },
+     "F2_layers": {
+      "rms": 0.7181080366980843,
+      "median_sigma": 0.13817320415751383
+     },
+     "F3_pt": {
+      "rms": 0.1236786567865151,
+      "median_sigma": 0.08979458503638259
+     },
+     "F4_blocks": {
+      "rms": 0.07982818861489442,
+      "median_sigma": 0.003717128357471212
+     },
+     "F5_corr_extra": {
+      "rms": 0.14588022402482273,
+      "median_sigma": 0.047186458144618866
+     },
+     "F6_inner_flat": {
+      "rms": 0.12081846394176285,
+      "median_sigma": 0.1379905141897399
+     }
+    }
+   },
+   "p4_B": {
+    "rms_pred_minus_truth": 0.17302651015973072,
+    "median_sigma_toy": 0.020999882499621064,
+    "mean_sigma_toy": 0.04646255893477284,
+    "rms_truth": 0.0141798889223336,
+    "corr_pred_truth": 0.1993618911077356,
+    "slope_pred_on_truth": 3.869686337657289,
+    "per_family": {
+     "F1_step": {
+      "rms": 0.004050927915690837,
+      "median_sigma": 0.021313056663911124
+     },
+     "F2_layers": {
+      "rms": 0.3018334210272605,
+      "median_sigma": 0.1216091091033072
+     },
+     "F3_pt": {
+      "rms": 0.15243918214379998,
+      "median_sigma": 0.07901367383489563
+     },
+     "F4_blocks": {
+      "rms": 0.016001240625369492,
+      "median_sigma": 0.015558842994387052
+     },
+     "F5_corr_extra": {
+      "rms": 0.18130732220072662,
+      "median_sigma": 0.020593962676805043
+     },
+     "F6_inner_flat": {
+      "rms": 0.1792850417757015,
+      "median_sigma": 0.020686708335331
+     }
+    }
+   },
+   "nom_A": {
+    "rms_pred_minus_truth": 0.3584626931645211,
+    "median_sigma_toy": 0.08363652795582385,
+    "mean_sigma_toy": 0.19039726744079166,
+    "rms_truth": 0.0141798889223336,
+    "corr_pred_truth": -0.2511250750846254,
+    "slope_pred_on_truth": -3.1610874030846468,
+    "per_family": {
+     "F1_step": {
+      "rms": 0.1413669474585746,
+      "median_sigma": 0.054276926000284206
+     },
+     "F2_layers": {
+      "rms": 0.845168039290557,
+      "median_sigma": 0.11299612991136351
+     },
+     "F3_pt": {
+      "rms": 0.08080094892816375,
+      "median_sigma": 0.024339212397716376
+     },
+     "F4_blocks": {
+      "rms": 0.11983088948570873,
+      "median_sigma": 0.014498700068880597
+     },
+     "F5_corr_extra": {
+      "rms": 0.10726816776015963,
+      "median_sigma": 0.4646568731186242
+     },
+     "F6_inner_flat": {
+      "rms": 0.06545754834486404,
+      "median_sigma": 0.4716157631478812
+     }
+    }
+   }
+  },
+  "ct10_part_joint_S": {
+   "p4_A": {
+    "rms_pred_minus_truth": 0.3193157857552444,
+    "median_sigma_toy": 0.06360694895476818,
+    "mean_sigma_toy": 0.0697317419104855,
+    "rms_truth": 0.014449081879132339,
+    "corr_pred_truth": -0.07951720874950545,
+    "slope_pred_on_truth": -0.6808997396252442,
+    "per_family": {
+     "F1_step": {
+      "rms": 0.08857329967855004,
+      "median_sigma": 0.02612967932485789
+     },
+     "F2_layers": {
+      "rms": 0.7347442452351601,
+      "median_sigma": 0.12932332817313302
+     },
+     "F3_pt": {
+      "rms": 0.13347616154003375,
+      "median_sigma": 0.08277986930441034
+     },
+     "F4_blocks": {
+      "rms": 0.0702681422214558,
+      "median_sigma": 0.002283020213278331
+     },
+     "F5_corr_extra": {
+      "rms": 0.16104753158377624,
+      "median_sigma": 0.04443402860512601
+     },
+     "F6_inner_flat": {
+      "rms": 0.12406162151471448,
+      "median_sigma": 0.13344052584210747
+     }
+    }
+   },
+   "p4_B": {
+    "rms_pred_minus_truth": 0.18116183471699618,
+    "median_sigma_toy": 0.025223267827936876,
+    "mean_sigma_toy": 0.04698116234471706,
+    "rms_truth": 0.014449081879132339,
+    "corr_pred_truth": 0.24104168920161206,
+    "slope_pred_on_truth": 2.552648142665013,
+    "per_family": {
+     "F1_step": {
+      "rms": 0.005233645319001416,
+      "median_sigma": 0.02557382698284044
+     },
+     "F2_layers": {
+      "rms": 0.3204234511018853,
+      "median_sigma": 0.1164193181239744
+     },
+     "F3_pt": {
+      "rms": 0.15939963937740742,
+      "median_sigma": 0.07693534674587559
+     },
+     "F4_blocks": {
+      "rms": 0.01718471338919942,
+      "median_sigma": 0.016903660472185014
+     },
+     "F5_corr_extra": {
+      "rms": 0.19404170348835073,
+      "median_sigma": 0.02118211307039366
+     },
+     "F6_inner_flat": {
+      "rms": 0.1756796544515744,
+      "median_sigma": 0.024872708673033313
+     }
+    }
+   },
+   "nom_A": {
+    "rms_pred_minus_truth": 0.369085948073061,
+    "median_sigma_toy": 0.07772061259327609,
+    "mean_sigma_toy": 0.19459234409557558,
+    "rms_truth": 0.014449081879132339,
+    "corr_pred_truth": -0.1773251334733732,
+    "slope_pred_on_truth": -3.2543579961774447,
+    "per_family": {
+     "F1_step": {
+      "rms": 0.09113405798542912,
+      "median_sigma": 0.054689760851612416
+     },
+     "F2_layers": {
+      "rms": 0.8778563617333769,
+      "median_sigma": 0.10075146433493976
+     },
+     "F3_pt": {
+      "rms": 0.08648272460343988,
+      "median_sigma": 0.036154493057810676
+     },
+     "F4_blocks": {
+      "rms": 0.10602461727323967,
+      "median_sigma": 0.013392488247639717
+     },
+     "F5_corr_extra": {
+      "rms": 0.11867868959486404,
+      "median_sigma": 0.48063168051153465
+     },
+     "F6_inner_flat": {
+      "rms": 0.07486188310858166,
+      "median_sigma": 0.48193417756991613
+     }
+    }
+   }
+  },
+  "ct100_lgbm_joint_B": {
+   "p4_A": {
+    "rms_pred_minus_truth": 0.2954632899977844,
+    "median_sigma_toy": 0.12278738843284742,
+    "mean_sigma_toy": 0.10977963995461594,
+    "rms_truth": 0.038229030590516515,
+    "corr_pred_truth": 0.16532242112529522,
+    "slope_pred_on_truth": 1.1295623625883502,
+    "per_family": {
+     "F1_step": {
+      "rms": 0.08053014229483658,
+      "median_sigma": 0.1509307325845525
+     },
+     "F2_layers": {
+      "rms": 0.7092467785938599,
+      "median_sigma": 0.11001851296948754
+     },
+     "F3_pt": {
+      "rms": 0.06172169409161166,
+      "median_sigma": 0.1355562638962073
+     },
+     "F4_blocks": {
+      "rms": 0.03258897842737385,
+      "median_sigma": 0.0036358248744025705
+     },
+     "F5_corr_extra": {
+      "rms": 0.09662459415110958,
+      "median_sigma": 0.053635179353291186
+     },
+     "F6_inner_flat": {
+      "rms": 0.008204658600445836,
+      "median_sigma": 0.20490132604975458
+     }
+    }
+   },
+   "p4_B": {
+    "rms_pred_minus_truth": 0.21698950243122916,
+    "median_sigma_toy": 0.09452488310620417,
+    "mean_sigma_toy": 0.08568672994883031,
+    "rms_truth": 0.038229030590516515,
+    "corr_pred_truth": 0.20959144833857205,
+    "slope_pred_on_truth": 0.9515024382529602,
+    "per_family": {
+     "F1_step": {
+      "rms": 0.0013166590399142364,
+      "median_sigma": 0.14967591138471545
+     },
+     "F2_layers": {
+      "rms": 0.5110914620536068,
+      "median_sigma": 0.11567055158724496
+     },
+     "F3_pt": {
+      "rms": 0.07938436709679872,
+      "median_sigma": 0.07337921462516339
+     },
+     "F4_blocks": {
+      "rms": 0.01598090596160105,
+      "median_sigma": 0.006452474401105073
+     },
+     "F5_corr_extra": {
+      "rms": 0.11935378551722339,
+      "median_sigma": 0.036633009082959814
+     },
+     "F6_inner_flat": {
+      "rms": 0.02208745356507845,
+      "median_sigma": 0.1323092186117932
+     }
+    }
+   },
+   "nom_A": {
+    "rms_pred_minus_truth": 0.3520896510765757,
+    "median_sigma_toy": 0.2544236880198284,
+    "mean_sigma_toy": 0.25086068588733473,
+    "rms_truth": 0.038229030590516515,
+    "corr_pred_truth": 0.07976937986226315,
+    "slope_pred_on_truth": 0.6521617320433627,
+    "per_family": {
+     "F1_step": {
+      "rms": 0.09353507057774137,
+      "median_sigma": 0.3137839981751127
+     },
+     "F2_layers": {
+      "rms": 0.8489604485550638,
+      "median_sigma": 0.1950633778645441
+     },
+     "F3_pt": {
+      "rms": 0.030949047716881832,
+      "median_sigma": 0.007001571014229285
+     },
+     "F4_blocks": {
+      "rms": 0.07717502384429546,
+      "median_sigma": 0.021932428228848735
+     },
+     "F5_corr_extra": {
+      "rms": 0.05724592604709408,
+      "median_sigma": 0.41995244718860525
+     },
+     "F6_inner_flat": {
+      "rms": 0.06425852335380793,
+      "median_sigma": 0.5474302928526681
+     }
+    }
+   }
+  },
+  "ct100_part_joint_B": {
+   "p4_A": {
+    "rms_pred_minus_truth": 0.2987486475502278,
+    "median_sigma_toy": 0.13247335187934148,
+    "mean_sigma_toy": 0.10527118201208518,
+    "rms_truth": 0.033171504633002655,
+    "corr_pred_truth": 0.09751375817133279,
+    "slope_pred_on_truth": 0.44646363226255326,
+    "per_family": {
+     "F1_step": {
+      "rms": 0.04620076334065222,
+      "median_sigma": 0.1422934162447458
+     },
+     "F2_layers": {
+      "rms": 0.7206639519062312,
+      "median_sigma": 0.12265328751393713
+     },
+     "F3_pt": {
+      "rms": 0.06669467423787855,
+      "median_sigma": 0.14973624752859757
+     },
+     "F4_blocks": {
+      "rms": 0.01893188490166215,
+      "median_sigma": 0.0015806042239491288
+     },
+     "F5_corr_extra": {
+      "rms": 0.09580661893305414,
+      "median_sigma": 0.03377092325886323
+     },
+     "F6_inner_flat": {
+      "rms": 0.005289640740696346,
+      "median_sigma": 0.18159261330241827
+     }
+    }
+   },
+   "p4_B": {
+    "rms_pred_minus_truth": 0.21707856243274398,
+    "median_sigma_toy": 0.1046075108783547,
+    "mean_sigma_toy": 0.08480867753189388,
+    "rms_truth": 0.033171504633002655,
+    "corr_pred_truth": 0.1642469514197483,
+    "slope_pred_on_truth": 0.5983775494992091,
+    "per_family": {
+     "F1_step": {
+      "rms": 0.005069251923631793,
+      "median_sigma": 0.1446048530606198
+     },
+     "F2_layers": {
+      "rms": 0.5134744872789125,
+      "median_sigma": 0.12824705954464463
+     },
+     "F3_pt": {
+      "rms": 0.0778668860190328,
+      "median_sigma": 0.08532561611847983
+     },
+     "F4_blocks": {
+      "rms": 0.014212488742757358,
+      "median_sigma": 0.006737925379278252
+     },
+     "F5_corr_extra": {
+      "rms": 0.11191478942110954,
+      "median_sigma": 0.020047205450111235
+     },
+     "F6_inner_flat": {
+      "rms": 0.016330962618833218,
+      "median_sigma": 0.12388940563822956
+     }
+    }
+   },
+   "nom_A": {
+    "rms_pred_minus_truth": 0.3640881434629558,
+    "median_sigma_toy": 0.25273239161458727,
+    "mean_sigma_toy": 0.2531457687053822,
+    "rms_truth": 0.033171504633002655,
+    "corr_pred_truth": 0.015873253620485965,
+    "slope_pred_on_truth": -0.17281652393062935,
+    "per_family": {
+     "F1_step": {
+      "rms": 0.05494614575499669,
+      "median_sigma": 0.29933777332433
+     },
+     "F2_layers": {
+      "rms": 0.8834979770403649,
+      "median_sigma": 0.2061270099048446
+     },
+     "F3_pt": {
+      "rms": 0.03715467579990761,
+      "median_sigma": 0.014476282608228268
+     },
+     "F4_blocks": {
+      "rms": 0.06125371404962156,
+      "median_sigma": 0.01858116081195683
+     },
+     "F5_corr_extra": {
+      "rms": 0.05787267422019804,
+      "median_sigma": 0.42526531365908926
+     },
+     "F6_inner_flat": {
+      "rms": 0.057372197569889385,
+      "median_sigma": 0.5550870719238443
+     }
+    }
+   }
+  },
+  "ct100_lgbm_joint_S": {
+   "p4_A": {
+    "rms_pred_minus_truth": 0.30109971284003034,
+    "median_sigma_toy": 0.12184724042804546,
+    "mean_sigma_toy": 0.11232485870900137,
+    "rms_truth": 0.03937967716116176,
+    "corr_pred_truth": 0.1727920380951961,
+    "slope_pred_on_truth": 1.173768964627119,
+    "per_family": {
+     "F1_step": {
+      "rms": 0.0798655885598706,
+      "median_sigma": 0.15722386371191213
+     },
+     "F2_layers": {
+      "rms": 0.7221236373574578,
+      "median_sigma": 0.10373965235690925
+     },
+     "F3_pt": {
+      "rms": 0.06748630666749855,
+      "median_sigma": 0.13995482849918164
+     },
+     "F4_blocks": {
+      "rms": 0.034851605066271364,
+      "median_sigma": 0.003171644669948587
+     },
+     "F5_corr_extra": {
+      "rms": 0.10143298121767365,
+      "median_sigma": 0.05972028561261747
+     },
+     "F6_inner_flat": {
+      "rms": 0.008214433984929922,
+      "median_sigma": 0.21013887740343914
+     }
+    }
+   },
+   "p4_B": {
+    "rms_pred_minus_truth": 0.22146577680613705,
+    "median_sigma_toy": 0.0928238239114972,
+    "mean_sigma_toy": 0.08790587649661856,
+    "rms_truth": 0.03937967716116176,
+    "corr_pred_truth": 0.22549634763251747,
+    "slope_pred_on_truth": 1.0283662782813054,
+    "per_family": {
+     "F1_step": {
+      "rms": 0.0049858094535717296,
+      "median_sigma": 0.1562676169364041
+     },
+     "F2_layers": {
+      "rms": 0.5208629662201917,
+      "median_sigma": 0.11073935531001813
+     },
+     "F3_pt": {
+      "rms": 0.08409414870964908,
+      "median_sigma": 0.07490829251297626
+     },
+     "F4_blocks": {
+      "rms": 0.014274060469372497,
+      "median_sigma": 0.006141758669319888
+     },
+     "F5_corr_extra": {
+      "rms": 0.12319133922753979,
+      "median_sigma": 0.04226524553015407
+     },
+     "F6_inner_flat": {
+      "rms": 0.022533823295477064,
+      "median_sigma": 0.1371129900208389
+     }
+    }
+   },
+   "nom_A": {
+    "rms_pred_minus_truth": 0.3571327093764666,
+    "median_sigma_toy": 0.2560706383930404,
+    "mean_sigma_toy": 0.2537959492843496,
+    "rms_truth": 0.03937967716116176,
+    "corr_pred_truth": 0.08738910707712572,
+    "slope_pred_on_truth": 0.7130772188724426,
+    "per_family": {
+     "F1_step": {
+      "rms": 0.09439443829330567,
+      "median_sigma": 0.3178600376915253
+     },
+     "F2_layers": {
+      "rms": 0.8604995211174385,
+      "median_sigma": 0.19428123909455544
+     },
+     "F3_pt": {
+      "rms": 0.03572728806890772,
+      "median_sigma": 0.003631795083830182
+     },
+     "F4_blocks": {
+      "rms": 0.0814159832672649,
+      "median_sigma": 0.020600889293572858
+     },
+     "F5_corr_extra": {
+      "rms": 0.059374816050667814,
+      "median_sigma": 0.427588558797049
+     },
+     "F6_inner_flat": {
+      "rms": 0.06680214510193191,
+      "median_sigma": 0.5588131757455651
+     }
+    }
+   }
+  },
+  "ct100_part_joint_S": {
+   "p4_A": {
+    "rms_pred_minus_truth": 0.3084124863093249,
+    "median_sigma_toy": 0.1380114350504094,
+    "mean_sigma_toy": 0.11214095618767113,
+    "rms_truth": 0.03640225009070191,
+    "corr_pred_truth": 0.09126095236759212,
+    "slope_pred_on_truth": 0.45647122507451315,
+    "per_family": {
+     "F1_step": {
+      "rms": 0.052280898019568145,
+      "median_sigma": 0.15666339685185987
+     },
+     "F2_layers": {
+      "rms": 0.7438832170092655,
+      "median_sigma": 0.12149117353644616
+     },
+     "F3_pt": {
+      "rms": 0.06380778766080467,
+      "median_sigma": 0.1545316965643726
+     },
+     "F4_blocks": {
+      "rms": 0.023343158904278273,
+      "median_sigma": 0.0030887166373001185
+     },
+     "F5_corr_extra": {
+      "rms": 0.09880756473044942,
+      "median_sigma": 0.04146474146085802
+     },
+     "F6_inner_flat": {
+      "rms": 0.015322067140299359,
+      "median_sigma": 0.19560601207519002
+     }
+    }
+   },
+   "p4_B": {
+    "rms_pred_minus_truth": 0.22717021084530215,
+    "median_sigma_toy": 0.11241137377450271,
+    "mean_sigma_toy": 0.0922312082211002,
+    "rms_truth": 0.03640225009070191,
+    "corr_pred_truth": 0.1509674919623575,
+    "slope_pred_on_truth": 0.5832486173383596,
+    "per_family": {
+     "F1_step": {
+      "rms": 0.008243557996105447,
+      "median_sigma": 0.15807516574778244
+     },
+     "F2_layers": {
+      "rms": 0.5389919067339292,
+      "median_sigma": 0.13182408133746693
+     },
+     "F3_pt": {
+      "rms": 0.07552600600797757,
+      "median_sigma": 0.09299866621153849
+     },
+     "F4_blocks": {
+      "rms": 0.01083237472224792,
+      "median_sigma": 0.006659888229606895
+     },
+     "F5_corr_extra": {
+      "rms": 0.11486378700449844,
+      "median_sigma": 0.025508034778560333
+     },
+     "F6_inner_flat": {
+      "rms": 0.006510676556815597,
+      "median_sigma": 0.1383214130216461
+     }
+    }
+   },
+   "nom_A": {
+    "rms_pred_minus_truth": 0.3736469238183366,
+    "median_sigma_toy": 0.26634389918442813,
+    "mean_sigma_toy": 0.26336993680347165,
+    "rms_truth": 0.03640225009070191,
+    "corr_pred_truth": 0.014223572783861238,
+    "slope_pred_on_truth": -0.09557418701187433,
+    "per_family": {
+     "F1_step": {
+      "rms": 0.06532961881559443,
+      "median_sigma": 0.3148769239436219
+     },
+     "F2_layers": {
+      "rms": 0.9050842172198013,
+      "median_sigma": 0.21781087442523445
+     },
+     "F3_pt": {
+      "rms": 0.03312978218058662,
+      "median_sigma": 0.012476769427392245
+     },
+     "F4_blocks": {
+      "rms": 0.07132252692099156,
+      "median_sigma": 0.01675814204848777
+     },
+     "F5_corr_extra": {
+      "rms": 0.0582367919015759,
+      "median_sigma": 0.4373962479725113
+     },
+     "F6_inner_flat": {
+      "rms": 0.06819628636331672,
+      "median_sigma": 0.5809006630035821
+     }
+    }
+   }
+  }
+ },
+ "truncation": {
+  "all_lgbm_joint_B": {
+   "0.9": {
+    "slope_down": 0.8283020477127689,
+    "slope_up": 0.9493845791322827,
+    "rms_pred_vs_truth085": 0.2948157457916775,
+    "rms_pred_vs_truth_same": 0.2948360301593121
+   },
+   "0.95": {
+    "slope_down": 0.7476717082903503,
+    "slope_up": 0.5289901620387797,
+    "rms_pred_vs_truth085": 0.29241345509066485,
+    "rms_pred_vs_truth_same": 0.2922601794838818
+   },
+   "n_up": 2,
+   "n_down": 3
+  },
+  "all_part_joint_B": {
+   "0.9": {
+    "slope_down": 0.9929650352370069,
+    "slope_up": 0.9599215950999468,
+    "rms_pred_vs_truth085": 0.29697966104202456,
+    "rms_pred_vs_truth_same": 0.29674596811562765
+   },
+   "0.95": {
+    "slope_down": 0.8002635407355648,
+    "slope_up": 0.5494188000113532,
+    "rms_pred_vs_truth085": 0.2953624096572149,
+    "rms_pred_vs_truth_same": 0.29416278207669083
+   },
+   "n_up": 2,
+   "n_down": 3
+  },
+  "all_lgbm_joint_S": {
+   "0.9": {
+    "slope_down": 0.8979180036474911,
+    "slope_up": 0.953020039241794,
+    "rms_pred_vs_truth085": 0.3018492800805594,
+    "rms_pred_vs_truth_same": 0.3015406826408474
+   },
+   "0.95": {
+    "slope_down": 0.8211814063147878,
+    "slope_up": 0.53785649990591,
+    "rms_pred_vs_truth085": 0.2990490624088241,
+    "rms_pred_vs_truth_same": 0.2986496035140519
+   },
+   "n_up": 2,
+   "n_down": 3
+  },
+  "all_part_joint_S": {
+   "0.9": {
+    "slope_down": 0.9433419341687954,
+    "slope_up": 0.9762185838749051,
+    "rms_pred_vs_truth085": 0.30677327756410233,
+    "rms_pred_vs_truth_same": 0.30614115898675587
+   },
+   "0.95": {
+    "slope_down": 0.7479453173908663,
+    "slope_up": 0.5606407685328,
+    "rms_pred_vs_truth085": 0.3061889624475248,
+    "rms_pred_vs_truth_same": 0.3053193907640173
+   },
+   "n_up": 2,
+   "n_down": 3
+  },
+  "ct10_lgbm_joint_B": {
+   "0.9": {
+    "slope_down": 0.9366335905175369,
+    "slope_up": 0.9680554377445713,
+    "rms_pred_vs_truth085": 0.3014913999325703,
+    "rms_pred_vs_truth_same": 0.30171134238119574
+   },
+   "0.95": {
+    "slope_down": 0.8459381562213947,
+    "slope_up": 0.6206222500204075,
+    "rms_pred_vs_truth085": 0.2979997035299312,
+    "rms_pred_vs_truth_same": 0.29788317891861504
+   },
+   "n_up": 2,
+   "n_down": 2
+  },
+  "ct10_part_joint_B": {
+   "0.9": {
+    "slope_down": 1.1372426277386616,
+    "slope_up": 0.9596251138036838,
+    "rms_pred_vs_truth085": 0.30280810438390093,
+    "rms_pred_vs_truth_same": 0.30287410386581526
+   },
+   "0.95": {
+    "slope_down": 0.7710492465608664,
+    "slope_up": 0.4895900732824082,
+    "rms_pred_vs_truth085": 0.30088094413963007,
+    "rms_pred_vs_truth_same": 0.30063277722970455
+   },
+   "n_up": 2,
+   "n_down": 2
+  },
+  "ct10_lgbm_joint_S": {
+   "0.9": {
+    "slope_down": 0.9770971485530342,
+    "slope_up": 0.9459999514957286,
+    "rms_pred_vs_truth085": 0.3099602992218274,
+    "rms_pred_vs_truth_same": 0.30905112893289033
+   },
+   "0.95": {
+    "slope_down": 0.8834867722380138,
+    "slope_up": 0.6956077090635334,
+    "rms_pred_vs_truth085": 0.3056248610615705,
+    "rms_pred_vs_truth_same": 0.3052611834851098
+   },
+   "n_up": 2,
+   "n_down": 2
+  },
+  "ct10_part_joint_S": {
+   "0.9": {
+    "slope_down": 1.049536872010227,
+    "slope_up": 0.9252347216973562,
+    "rms_pred_vs_truth085": 0.314752655161306,
+    "rms_pred_vs_truth_same": 0.3142553267763824
+   },
+   "0.95": {
+    "slope_down": 0.822198473667876,
+    "slope_up": 0.5161801787247975,
+    "rms_pred_vs_truth085": 0.31351704537052316,
+    "rms_pred_vs_truth_same": 0.3135728803928872
+   },
+   "n_up": 2,
+   "n_down": 2
+  },
+  "ct100_lgbm_joint_B": {
+   "0.9": {
+    "slope_down": 0.778388501304339,
+    "slope_up": 0.9479804818575602,
+    "rms_pred_vs_truth085": 0.2910853853250986,
+    "rms_pred_vs_truth_same": 0.2906286305186443
+   },
+   "0.95": {
+    "slope_down": 0.6904158198195184,
+    "slope_up": 0.5189155568779349,
+    "rms_pred_vs_truth085": 0.28967121945485447,
+    "rms_pred_vs_truth_same": 0.28874628902815713
+   },
+   "n_up": 2,
+   "n_down": 3
+  },
+  "ct100_part_joint_B": {
+   "0.9": {
+    "slope_down": 0.9383841407047459,
+    "slope_up": 0.9647586724458812,
+    "rms_pred_vs_truth085": 0.2951768123633318,
+    "rms_pred_vs_truth_same": 0.2945751549431845
+   },
+   "0.95": {
+    "slope_down": 0.8228409622130225,
+    "slope_up": 0.5731182260592558,
+    "rms_pred_vs_truth085": 0.2936389538982102,
+    "rms_pred_vs_truth_same": 0.29137808565571627
+   },
+   "n_up": 2,
+   "n_down": 3
+  },
+  "ct100_lgbm_joint_S": {
+   "0.9": {
+    "slope_down": 0.863664610222055,
+    "slope_up": 0.9373917086192688,
+    "rms_pred_vs_truth085": 0.29685833693247604,
+    "rms_pred_vs_truth_same": 0.2969957007977258
+   },
+   "0.95": {
+    "slope_down": 0.7898528135615648,
+    "slope_up": 0.5136244411585129,
+    "rms_pred_vs_truth085": 0.295387324905441,
+    "rms_pred_vs_truth_same": 0.2942778728122223
+   },
+   "n_up": 2,
+   "n_down": 3
+  },
+  "ct100_part_joint_S": {
+   "0.9": {
+    "slope_down": 0.9069363577019397,
+    "slope_up": 0.9895249785972706,
+    "rms_pred_vs_truth085": 0.3036473893063926,
+    "rms_pred_vs_truth_same": 0.30283499058043767
+   },
+   "0.95": {
+    "slope_down": 0.7210707002473207,
+    "slope_up": 0.5851577076518549,
+    "rms_pred_vs_truth085": 0.30324532097658013,
+    "rms_pred_vs_truth_same": 0.30115916131729403
+   },
+   "n_up": 2,
+   "n_down": 3
+  }
+ },
+ "points": {
+  "all_lgbm_joint_B": {
+   "family": [
+    "F1_step",
+    "F2_layers",
+    "F3_pt",
+    "F4_blocks",
+    "F5_corr_extra",
+    "F6_inner_flat"
+   ],
+   "truth": [
+    0.04433925595049841,
+    0.011226399482326867,
+    -0.035602283607669344,
+    -0.002668118949683845,
+    -0.01214117500572055,
+    -0.0138007643428144
+   ],
+   "truth090": [
+    0.04226059221290849,
+    0.010004178485855298,
+    -0.029305354266292362,
+    -0.002071469138075834,
+    -0.005247489255125479,
+    -0.011826799955728249
+   ],
+   "truth095": [
+    0.02263270343096611,
+    0.00918647772047669,
+    -0.025990166912146513,
+    -0.0023695107822840115,
+    -0.005551476736595244,
+    -0.011507328545194224
+   ],
+   "pred": [
+    0.14454920851209022,
+    -0.6932763694298579,
+    -0.12818141922744752,
+    0.05123805181914194,
+    -0.13375553423672018,
+    -0.07039983978014784
+   ],
+   "sigma_toy": [
+    0.08394374758758003,
+    0.014112113840469436,
+    0.11160696038931003,
+    0.003922489854000381,
+    0.04869554789329694,
+    0.16714056541457697
+   ],
+   "pred_nom": [
+    0.15424106211874258,
+    -0.8279462870431942,
+    -0.09108330290040981,
+    0.09194421972616873,
+    -0.09580243801550212,
+    -0.016372717274902124
+   ],
+   "half68_full": [
+    0.2566822426080858,
+    0.20681369452387877,
+    0.2900794986282521,
+    0.20530852427464916,
+    0.2238392093946816,
+    0.3693229245519024
+   ],
+   "mc_stat": 0.004079314606557951
+  },
+  "all_part_joint_B": {
+   "family": [
+    "F1_step",
+    "F2_layers",
+    "F3_pt",
+    "F4_blocks",
+    "F5_corr_extra",
+    "F6_inner_flat"
+   ],
+   "truth": [
+    0.0446701775427116,
+    0.01153407874948249,
+    -0.02865875650650036,
+    -0.0030985959882764394,
+    -0.003640587387566358,
+    -0.01370583473590652
+   ],
+   "truth090": [
+    0.0429449932118038,
+    0.010819589030100751,
+    -0.02892354633557284,
+    -0.0025132110349787864,
+    -0.00645245442855256,
+    -0.012960491525516246
+   ],
+   "truth095": [
+    0.02401179911452896,
+    0.008392908148659301,
+    -0.022292129503100857,
+    -0.0022616332670334,
+    -0.006648240003453615,
+    -0.011821324967427597
+   ],
+   "pred": [
+    0.10781688955537934,
+    -0.7035374467568023,
+    -0.12660585527985013,
+    0.03719609824114385,
+    -0.12739427397072883,
+    -0.068200249874709
+   ],
+   "sigma_toy": [
+    0.0858580655179951,
+    0.009507115414118267,
+    0.1138997746045442,
+    0.001889134949109068,
+    0.03669925371530942,
+    0.15506549176865828
+   ],
+   "pred_nom": [
+    0.11280530096525856,
+    -0.8592119112740477,
+    -0.08944911734850189,
+    0.07371909229549108,
+    -0.08843496213049931,
+    -0.018745131592357238
+   ],
+   "half68_full": [
+    0.2516855007003816,
+    0.19689420730487098,
+    0.2867995986561714,
+    0.19614860219739344,
+    0.20738505619140107,
+    0.3458739674109504
+   ],
+   "mc_stat": 0.003484773582336248
+  }
+ }
+}

@@ -1,0 +1,897 @@
+{
+ "name": "DEVIANT Stage 1A K_S0 tracking calibration interface",
+ "version": 1,
+ "created": "2026-12-16 15:55:23",
+ "status": "read-only for Stage 1B / 2 / 3; produced under configs/stage1a_rules.json (frozen before any Data/MC ratio was computed)",
+ "npz": {
+  "file": "outputs/stage1/calibration_interface.npz",
+  "sha256": "15af5ecdab0c3ea4a559a004a3cc18f7a0652eaf964a7c2ccf6b0efd6b80b701",
+  "arrays": {
+   "binned_names": [
+    59
+   ],
+   "binned_x": [
+    59
+   ],
+   "binned_cov_boot": [
+    59,
+    59
+   ],
+   "binned_cov_laplace": [
+    59,
+    59
+   ],
+   "binned_cov_stat": [
+    59,
+    59
+   ],
+   "binned_method_shift": [
+    59
+   ],
+   "binned_cov_total": [
+    59,
+    59
+   ],
+   "ptbinned_names": [
+    63
+   ],
+   "ptbinned_x": [
+    63
+   ],
+   "ptbinned_cov_boot": [
+    63,
+    63
+   ],
+   "ptbinned_cov_laplace": [
+    63,
+    63
+   ],
+   "ptbinned_cov_stat": [
+    63,
+    63
+   ],
+   "ptbinned_method_shift": [
+    63
+   ],
+   "ptbinned_cov_total": [
+    63,
+    63
+   ],
+   "ramp_names": [
+    14
+   ],
+   "ramp_x": [
+    14
+   ],
+   "ramp_cov_boot": [
+    14,
+    14
+   ],
+   "ramp_cov_laplace": [
+    14,
+    14
+   ],
+   "ramp_cov_stat": [
+    14,
+    14
+   ],
+   "ramp_method_shift": [
+    14
+   ],
+   "ramp_cov_total": [
+    14,
+    14
+   ],
+   "m_samples": [
+    200,
+    4,
+    192
+   ],
+   "m_nominal": [
+    4,
+    192
+   ],
+   "m_statvar_nominal": [
+    4,
+    192
+   ],
+   "close_pair_R": [
+    4,
+    6
+   ],
+   "close_pair_sd": [
+    4,
+    6
+   ],
+   "density_DR": [
+    4,
+    6
+   ],
+   "density_DR_err": [
+    4,
+    6
+   ],
+   "density_nmean": [
+    4,
+    6
+   ]
+  }
+ },
+ "provenance": {
+  "configs/stage1a_rules.json": "f6cb466aa050f1bf055e818a9b6a9e53021c8a971ec8d39d59777a503af4b10f",
+  "configs/ks_cuts_0b.json": "f8d43b4b3da040187956abd9dfe233817a166081e10da29c2769aace65c49670",
+  "configs/pu_reweight_rule_stage1.json": "2897c1fa0df6ac06568c680240916e8ebb01eae0aa56a1bcb8772a4189378926",
+  "configs/pu_table_stage1_lo.json": "fe239f8b090365c26c3562b3f752daa868260d3b19fc5bb664fc4b27262ece66",
+  "data/aux/golden_json/Cert_271036-284044_13TeV_Legacy2016_Collisions16_JSON.txt": "e63961f7d175746c3d1ba985d293de0a822d041094c7991c41cffa661d982e28",
+  "configs/manifests/gate0_closure.json": "1387b0e88053825da113d2503d91b0db7c9559b87e73821232d8f81bd7b56103"
+ },
+ "samples": {
+  "data": "30 DoubleMuon 2016 G/H files, golden JSON mask, all events (Z->mumu subset = cross-check)",
+  "mc": "LO DY 35670 sf_denom third (event % 3 == 0) only, generator weight x Stage 1 PU weight",
+  "ks": "frozen K_S0 cuts, legs pT > 1 GeV (pT > 0.7 GeV sample = ramp-crossing check only)",
+  "bootstrap_replicas": {
+   "main": 200,
+   "z": 100,
+   "sel07": 100
+  }
+ },
+ "cells": {
+  "gaps_cm": [
+   [
+    4.4,
+    7.3
+   ],
+   [
+    7.3,
+    10.2
+   ],
+   [
+    10.2,
+    25.5
+   ]
+  ],
+  "d0_edges_cm": {
+   "1": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0,
+    1.25,
+    1.5,
+    99.0
+   ],
+   "2": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0,
+    1.25,
+    1.6,
+    2.0,
+    99.0
+   ],
+   "3": [
+    0.0,
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.75,
+    3.5,
+    4.5,
+    6.0,
+    99.0
+   ]
+  },
+  "abs_eta_edges": [
+   0.0,
+   0.9,
+   1.6,
+   2.4
+  ],
+  "probe": "leg with the larger |d0| (|dxy| at the beam spot)",
+  "reference": "gap 1, probe |d0| < 1.25 cm: S = 1 by definition (per K_S0 pT x |eta| normalisation)"
+ },
+ "sf_model": {
+  "per_track": "S(leg) = s[gap, d0 bin, |eta| band] x (1 + beta_gap ln(pT / 2 GeV)) (binned model; parameter order = binned_names)",
+  "ramp_alternative": "S(leg) = A[gap, |eta|] x R(d0; c + delta w, w e^lns, D) / R(d0; c, w, D) x (1 + beta_gap ln(pT/2)); R = 1 - D / (1 + exp(-(d0 - c) / w))",
+  "ramp_shapes": {
+   "1": {
+    "c": 1.59,
+    "w": 0.048588984979517524,
+    "D": 0.1064
+   },
+   "2": {
+    "c": 1.59,
+    "w": 0.048588984979517524,
+    "D": 0.1064
+   },
+   "3": {
+    "c": 3.957,
+    "w": 0.20343650432407828,
+    "D": 0.1219
+   }
+  },
+  "pinned_rule": "a free s whose (gap, d0 bin, |eta| band) holds the probe of no usable cell in a fit is pinned at 1 (prior row, sd 1e-3): it is reached only through second legs and ran away (|s| ~ 1e4) in ~5% of bootstrap replicas before this rule. Not pre-registered. A pinned value is NOT a measurement.",
+  "pinned_nominal": [
+   "s[2,5,2]"
+  ],
+  "pinned_replica_counts": {
+   "s[2,4,2]": 16,
+   "s[2,5,2]": 18,
+   "s[1,6,0]": 18,
+   "s[3,8,1]": 6,
+   "s[1,5,0]": 2,
+   "s[2,6,2]": 8,
+   "s[2,0,2]": 5,
+   "s[3,8,2]": 3,
+   "s[1,5,1]": 1,
+   "s[3,0,1]": 5,
+   "s[1,6,2]": 4,
+   "s[3,7,0]": 1,
+   "s[3,7,2]": 4,
+   "s[3,8,0]": 1,
+   "s[3,6,1]": 4,
+   "s[2,6,1]": 1,
+   "s[2,7,2]": 1,
+   "s[2,4,1]": 2,
+   "s[1,6,1]": 1
+  },
+  "covariance": "cov_total = cov_stat + shift shift^T. cov_stat: bootstrap correlation matrix with per-parameter variance s^2 max(var_bootstrap, var_Laplace), s = max(1, sqrt(chi2/ndf)) (PDG-style scale). shift = sideband-yield refit minus fit-yield fit (one fully correlated method nuisance). Not pre-registered: chosen after seeing chi2/ndf > 1 and prior-dominated ramp parameters; cov_boot and cov_laplace are exported unchanged.",
+  "fits": {
+   "binned": {
+    "chi2": 105.01071461835568,
+    "ndf": 63,
+    "p_value": 0.0007095814956955454,
+    "chi2_scale_factor": 1.2910603161641596,
+    "n_laplace_dominated": 5,
+    "chi2_sideband": 96.44212392756954,
+    "ndf_sideband": 64
+   },
+   "ptbinned": {
+    "chi2": 98.90201415889416,
+    "ndf": 59,
+    "p_value": 0.0008792929877158743,
+    "chi2_scale_factor": 1.2947221032820209,
+    "n_laplace_dominated": 5,
+    "chi2_sideband": 88.56524898917104,
+    "ndf_sideband": 60
+   },
+   "ramp": {
+    "chi2": 163.07358730553244,
+    "ndf": 107,
+    "p_value": 0.0003918483873413539,
+    "chi2_scale_factor": 1.234525098087809,
+    "n_laplace_dominated": 5,
+    "chi2_sideband": 164.91620709347498,
+    "ndf_sideband": 109
+   }
+  }
+ },
+ "ln_pt_slope_nuisance": {
+  "2": {
+   "beta": -0.01995889531425907,
+   "sigma": 0.04204952160703504,
+   "sigma_bootstrap": 0.03256975764847875,
+   "sideband": 0.0023938317709606095,
+   "prescription": "carried to large |d0| as N(beta, sigma); beta_1 = 0 (absorbed by the normalisation)"
+  },
+  "3": {
+   "beta": -0.04974285883900411,
+   "sigma": 0.028710038189627356,
+   "sigma_bootstrap": 0.02223756537953789,
+   "sideband": -0.04216001037237223,
+   "prescription": "carried to large |d0| as N(beta, sigma); beta_1 = 0 (absorbed by the normalisation)"
+  }
+ },
+ "red_line": {
+  "rule": "RED if |t[>4]/t[1-2] - 1| > 0.05 in gap 2 or 3 (restricted small-|d0| fit, primary yields)",
+  "verdict": "RED",
+  "flag_gap": {
+   "2": true,
+   "3": false
+  },
+  "restricted_fit": {
+   "nominal": [
+    0.033635544368818104,
+    0.07754148853707155,
+    -0.03968745635069215
+   ],
+   "boot_sd": [
+    0.07500922510283346,
+    0.10109354537433297,
+    0.07878257345269682
+   ],
+   "mad_sd": [
+    0.08130048311666017,
+    0.0966048372434326,
+    0.06911806915207372
+   ],
+   "q16": [
+    -0.079456361455113,
+    -0.03448146402461302,
+    -0.11338721406845291
+   ],
+   "q84": [
+    0.08458275130245696,
+    0.14686930027855244,
+    0.04229245993504731
+   ]
+  },
+  "restricted_sideband": {
+   "nominal": [
+    0.022861439165366537,
+    0.034171986335341575,
+    0.03824082793512762
+   ],
+   "boot_sd": [
+    0.052661643948398396,
+    0.12978012646602693,
+    0.08254380881987235
+   ],
+   "mad_sd": [
+    0.0487698624409445,
+    0.08011093102666092,
+    0.07792210828457637
+   ],
+   "q16": [
+    -0.05064561860725355,
+    -0.06942534437382007,
+    -0.06631139825111708
+   ],
+   "q84": [
+    0.05603629938542874,
+    0.09438522654350756,
+    0.09040975147643052
+   ]
+  },
+  "allcells_fit": {
+   "nominal": [
+    0.04790773594540321,
+    0.05732548562513018,
+    -0.08380674158722057
+   ],
+   "boot_sd": [
+    0.06962003391537482,
+    0.08957101481691726,
+    0.05796062496815264
+   ],
+   "q16": [
+    -0.05944454636058967,
+    -0.05557417611352038,
+    -0.14568626522048095
+   ],
+   "q84": [
+    0.0957566297587636,
+    0.12144607864988849,
+    -0.03844291074597298
+   ]
+  },
+  "beta_equivalent": {
+   "2": -0.027668904028339558,
+   "3": -0.0689582447144941
+  },
+  "consequence_per_frozen_rule": "RED -> conclusions restricted to the 3D-covered region (data-occupied (r, |d0|, pT) cells of outputs/stage1/coverage_grids.npz, Fig 2) until the user decides otherwise",
+  "power_note": "the gap-2 ratio has a bootstrap 68% interval of about +-9% around +7.8%: the 5% test has little power",
+  "note": "ratios t[pT>4]/t[1-2 GeV] - 1 for gaps 1, 2, 3; gap 1 = closure (normalisation region)"
+ },
+ "vertex_term": {
+  "G1": 1.0,
+  "prior_relative_sd": {
+   "2": 0.034809768743845455,
+   "3": 0.026110342778293813
+  },
+  "sigma_k": {
+   "1": 0.012163058825805291,
+   "2": 0.03261564041989671,
+   "3": 0.02310432859877127
+  },
+  "note": "G2, G3 ~ N(1, sd) sampled in every bootstrap replica (already inside cov_stat); bin 2 = the user's 3.3%",
+  "remeasured_stage1": [
+   {
+    "r": [
+     4.4,
+     7.3
+    ],
+    "R_fit": 0.9913280947139893,
+    "stat_fit": 0.002056802445145206,
+    "R_sb": 0.9890968267993993,
+    "stat_sb": 0.002405089718237464,
+    "deviation": -0.008671905286010695,
+    "method_diff": 0.0022312679145900516,
+    "total_error": 0.0030346322355492,
+    "dev_over_total": 2.8576462031951215,
+    "verdict": "Pass",
+    "rule": {
+     "passed": "|d| <= 0.03 and total_error <= 0.02",
+     "stop": "|d| > 0.06 and |d| > 2 x total_error"
+    }
+   },
+   {
+    "r": [
+     7.3,
+     10.2
+    ],
+    "R_fit": 0.9745661938550202,
+    "stat_fit": 0.00407458827826646,
+    "R_sb": 0.970822170055669,
+    "stat_sb": 0.005541832853147627,
+    "deviation": -0.02543380614497981,
+    "method_diff": 0.003744023799351237,
+    "total_error": 0.005533532673391827,
+    "dev_over_total": 4.596305406721297,
+    "verdict": "Pass",
+    "rule": {
+     "passed": "|d| <= 0.03 and total_error <= 0.02",
+     "stop": "|d| > 0.06 and |d| > 2 x total_error"
+    }
+   },
+   {
+    "r": [
+     10.2,
+     25.5
+    ],
+    "R_fit": 0.9795786086169784,
+    "stat_fit": 0.004534198719002257,
+    "R_sb": 0.9795119232733336,
+    "stat_sb": 0.00507714612784967,
+    "deviation": -0.02042139138302157,
+    "method_diff": 6.668534364484557e-05,
+    "total_error": 0.004534689069656125,
+    "dev_over_total": 4.503371911355802,
+    "verdict": "Pass",
+    "rule": {
+     "passed": "|d| <= 0.03 and total_error <= 0.02",
+     "stop": "|d| > 0.06 and |d| > 2 x total_error"
+    }
+   }
+  ]
+ },
+ "double_loss": {
+  "rho": 0.34706526829341144,
+  "rho_stat": 0.46067264123093743,
+  "rho_fake_envelope": [
+   0.32801466414530256,
+   0.3661158724415199
+  ],
+  "rho_total_sd": 0.4610663812262784,
+  "prescription": "pair yields fix S1 S2 G (1 + correlated loss); the single-track SF in this file is for rho = 0; for correlated loss use ln S -> ln S x 2 / (2 - rho), rho a nuisance with this prior",
+  "rho_q16_q84": [
+   -0.0045362699207531255,
+   0.9387671543196447
+  ],
+  "physical_range_note": "rho is physical in [0, 1]; the measurement does not exclude either end at 1 sigma",
+  "per_gap": {
+   "1": {
+    "nominal": 0.6962350745990384,
+    "boot_sd": 0.6090042980569682,
+    "mad_sd": 0.6160839672677472,
+    "q16": 0.09435533536923814,
+    "q84": 1.2683694092956947
+   },
+   "2": {
+    "nominal": 0.55060680374285,
+    "boot_sd": 0.9555737873213976,
+    "mad_sd": 1.030975584314377,
+    "q16": -0.25435637269609107,
+    "q84": 1.7210088958459686
+   },
+   "3": {
+    "nominal": -0.5816577478234768,
+    "boot_sd": 0.801027100047896,
+    "mad_sd": 0.8523315520788467,
+    "q16": -1.1250628106524145,
+    "q84": 0.5307211522300265
+   },
+   "combined": {
+    "nominal": 0.34706526829341144,
+    "boot_sd": 0.46067264123093743,
+    "mad_sd": 0.44963956076340905,
+    "q16": -0.0045362699207531255,
+    "q84": 0.9387671543196447
+   }
+  }
+ },
+ "spatial_map": {
+  "cells": "per gap: signed K_S0 eta edges [-2.4,-1.6,-0.9,0,0.9,1.6,2.4] x 8 vertex-phi bins x run blocks [278820,279700,280400,283410,284045); index = (seta * 8 + sphi) * 4 + run_block",
+  "constraint": "sum_c w_c m_k(c) = 1 in every (gap, |eta| band); m = sqrt(R2 share ratio)",
+  "posterior": "m_samples in the NPZ (all bootstrap replicas, whole map); per-pair factor m^2 (both legs)",
+  "nominal_pair_factor": "max(m_nominal^2 - m_statvar_nominal, 0): noise-bias corrected, as used in the joint S-m fit (not pre-registered); cells outside the cell-use rule have no m (factor 1)",
+  "run_block_shares": [
+   0.236793395177881,
+   0.266738055448271,
+   0.29663768034828775,
+   0.19983086902556035
+  ],
+  "summary": {
+   "1": {
+    "cells": 192,
+    "m_sd_across_cells": 0.04729645876144625,
+    "median_boot_sd": 0.03777474092150622,
+    "chi2_vs_flat": 240.0391878067889,
+    "ndf": 189,
+    "p_flat": 0.007066479204102609,
+    "intrinsic_sd": 0.016336762722550278,
+    "min": 0.856378731596585,
+    "max": 1.191978266970284
+   },
+   "2": {
+    "cells": 192,
+    "m_sd_across_cells": 0.06895495391872182,
+    "median_boot_sd": 0.06932236216875334,
+    "chi2_vs_flat": 232.04939240901996,
+    "ndf": 189,
+    "p_flat": 0.017903371214289927,
+    "intrinsic_sd": 0.012030715070090634,
+    "min": 0.8056137962265628,
+    "max": 1.2162890121103556
+   },
+   "3": {
+    "cells": 192,
+    "m_sd_across_cells": 0.10155762738120143,
+    "median_boot_sd": 0.07932993242882513,
+    "chi2_vs_flat": 310.87372000956327,
+    "ndf": 189,
+    "p_flat": 5.5662763690970264e-08,
+    "intrinsic_sd": 0.06506131285474097,
+    "min": 0.747802722590478,
+    "max": 1.285336795677499
+   }
+  }
+ },
+ "close_pair": {
+  "edges_dR": [
+   0.0,
+   0.1,
+   0.15,
+   0.2,
+   0.3,
+   0.45,
+   9.0
+  ],
+  "reference": "dR >= 0.3 (the dR >= 0.45 bin is empty with legs pT > 1 GeV)",
+  "per_gap": {
+   "1": [
+    {
+     "bin": [
+      0.0,
+      0.1
+     ],
+     "R": 1.0357660771871475,
+     "sd": 0.04328517470092354,
+     "per_track_A": 1.0357660771871475,
+     "per_track_B": 1.0177259342215603,
+     "envelope": [
+      1.0177259342215603,
+      1.0357660771871475
+     ],
+     "envelope_with_stat": [
+      0.9744407595206368,
+      1.079051251888071
+     ]
+    },
+    {
+     "bin": [
+      0.1,
+      0.15
+     ],
+     "R": 0.9894537217626016,
+     "sd": 0.027943205193018315,
+     "per_track_A": 0.9894537217626016,
+     "per_track_B": 0.9947128840839459,
+     "envelope": [
+      0.9894537217626016,
+      0.9947128840839459
+     ],
+     "envelope_with_stat": [
+      0.9615105165695833,
+      1.0226560892769643
+     ]
+    },
+    {
+     "bin": [
+      0.15,
+      0.2
+     ],
+     "R": 1.0202069041910107,
+     "sd": 0.0176144144589918,
+     "per_track_A": 1.0202069041910107,
+     "per_track_B": 1.0100529214803602,
+     "envelope": [
+      1.0100529214803602,
+      1.0202069041910107
+     ],
+     "envelope_with_stat": [
+      0.9924385070213684,
+      1.0378213186500025
+     ]
+    },
+    {
+     "bin": [
+      0.2,
+      0.3
+     ],
+     "R": 1.0121899725271875,
+     "sd": 0.013915222813207189,
+     "per_track_A": 1.0121899725271875,
+     "per_track_B": 1.006076524190475,
+     "envelope": [
+      1.006076524190475,
+      1.0121899725271875
+     ],
+     "envelope_with_stat": [
+      0.9921613013772678,
+      1.0261051953403946
+     ]
+    },
+    {
+     "bin": [
+      0.3,
+      0.45
+     ],
+     "R": 1.0,
+     "sd": 0.0,
+     "per_track_A": 1.0,
+     "per_track_B": 1.0,
+     "envelope": [
+      1.0,
+      1.0
+     ],
+     "envelope_with_stat": [
+      1.0,
+      1.0
+     ]
+    }
+   ],
+   "2": [
+    {
+     "bin": [
+      0.0,
+      0.1
+     ],
+     "R": 0.9169167685924523,
+     "sd": 0.12745707126112735,
+     "per_track_A": 0.9169167685924523,
+     "per_track_B": 0.9575577103195673,
+     "envelope": [
+      0.9169167685924523,
+      0.9575577103195673
+     ],
+     "envelope_with_stat": [
+      0.7894596973313249,
+      1.0850147815806945
+     ]
+    },
+    {
+     "bin": [
+      0.1,
+      0.15
+     ],
+     "R": 0.9685928870875582,
+     "sd": 0.06394939042571651,
+     "per_track_A": 0.9685928870875582,
+     "per_track_B": 0.9841711675758228,
+     "envelope": [
+      0.9685928870875582,
+      0.9841711675758228
+     ],
+     "envelope_with_stat": [
+      0.9046434966618417,
+      1.0481205580015394
+     ]
+    },
+    {
+     "bin": [
+      0.15,
+      0.2
+     ],
+     "R": 1.0755163491915405,
+     "sd": 0.05304182464074766,
+     "per_track_A": 1.0755163491915405,
+     "per_track_B": 1.037071043464015,
+     "envelope": [
+      1.037071043464015,
+      1.0755163491915405
+     ],
+     "envelope_with_stat": [
+      0.9840292188232672,
+      1.128558173832288
+     ]
+    },
+    {
+     "bin": [
+      0.2,
+      0.3
+     ],
+     "R": 0.9914487412564637,
+     "sd": 0.03546866121459611,
+     "per_track_A": 0.9914487412564637,
+     "per_track_B": 0.9957151908334348,
+     "envelope": [
+      0.9914487412564637,
+      0.9957151908334348
+     ],
+     "envelope_with_stat": [
+      0.9559800800418675,
+      1.031183852048031
+     ]
+    },
+    {
+     "bin": [
+      0.3,
+      0.45
+     ],
+     "R": 1.0,
+     "sd": 0.0,
+     "per_track_A": 1.0,
+     "per_track_B": 1.0,
+     "envelope": [
+      1.0,
+      1.0
+     ],
+     "envelope_with_stat": [
+      1.0,
+      1.0
+     ]
+    }
+   ],
+   "3": [
+    {
+     "bin": [
+      0.0,
+      0.1
+     ],
+     "R": 0.9838288252300867,
+     "sd": 0.11576822202666248,
+     "per_track_A": 0.9838288252300867,
+     "per_track_B": 0.9918814572468259,
+     "envelope": [
+      0.9838288252300867,
+      0.9918814572468259
+     ],
+     "envelope_with_stat": [
+      0.8680606032034243,
+      1.1076496792734885
+     ]
+    },
+    {
+     "bin": [
+      0.1,
+      0.15
+     ],
+     "R": 0.9058308283818403,
+     "sd": 0.0435190690144384,
+     "per_track_A": 0.9058308283818403,
+     "per_track_B": 0.9517514530495029,
+     "envelope": [
+      0.9058308283818403,
+      0.9517514530495029
+     ],
+     "envelope_with_stat": [
+      0.8623117593674019,
+      0.9952705220639413
+     ]
+    },
+    {
+     "bin": [
+      0.15,
+      0.2
+     ],
+     "R": 1.0078752994889741,
+     "sd": 0.042076546674327815,
+     "per_track_A": 1.0078752994889741,
+     "per_track_B": 1.0039299275790985,
+     "envelope": [
+      1.0039299275790985,
+      1.0078752994889741
+     ],
+     "envelope_with_stat": [
+      0.9618533809047707,
+      1.049951846163302
+     ]
+    },
+    {
+     "bin": [
+      0.2,
+      0.3
+     ],
+     "R": 1.0068942291109124,
+     "sd": 0.03436287645978485,
+     "per_track_A": 1.0068942291109124,
+     "per_track_B": 1.0034411936485927,
+     "envelope": [
+      1.0034411936485927,
+      1.0068942291109124
+     ],
+     "envelope_with_stat": [
+      0.9690783171888079,
+      1.0412571055706972
+     ]
+    },
+    {
+     "bin": [
+      0.3,
+      0.45
+     ],
+     "R": 1.0,
+     "sd": 0.0,
+     "per_track_A": 1.0,
+     "per_track_B": 1.0,
+     "envelope": [
+      1.0,
+      1.0
+     ],
+     "envelope_with_stat": [
+      1.0,
+      1.0
+     ]
+    }
+   ]
+  },
+  "prescription": "per-track factor envelope [min(R, sqrt R), max(R, sqrt R)] (one-track vs both-track interpretation)"
+ },
+ "local_density": {
+  "edges": [
+   0.0,
+   1.0,
+   2.0,
+   3.0,
+   5.0,
+   8.0,
+   999.0
+  ],
+  "per_gap": {
+   "1": {
+    "gamma": -0.001281531805825228,
+    "gamma_sd": 0.005717964708394793,
+    "gamma_boot_sd": 0.0006549140669252241,
+    "gamma_fit_err": 0.005717964708394793,
+    "n_mean_gap": 2.1837720213306397
+   },
+   "2": {
+    "gamma": 0.0055299462662137516,
+    "gamma_sd": 0.008831548543654913,
+    "gamma_boot_sd": 0.008831548543654913,
+    "gamma_fit_err": 0.007325070554086494,
+    "n_mean_gap": 2.176735221913082
+   },
+   "3": {
+    "gamma": -0.008751538961394674,
+    "gamma_sd": 0.008068624612577471,
+    "gamma_boot_sd": 0.008068624612577471,
+    "gamma_fit_err": 0.007186608855069796,
+    "n_mean_gap": 2.2193617839243385
+   }
+  },
+  "sd_note": "gamma_sd = max(bootstrap, fit error); gap 1 overlaps the reference region, so its bootstrap spread is a near-closure",
+  "prescription": "per-track factor exp(gamma_k (n - n_mean_k) / 2) inside S_k; does not enter rho"
+ },
+ "holdout": {
+  "n_tasks": 18,
+  "pull_rms": 0.9609815077421264,
+  "cover68": 0.6666666666666666,
+  "N_eff": 12.65054491055595,
+  "N_eff_eig": 15.348208069125928,
+  "gp": {
+   "rms_gp": 1.0039636733636335,
+   "rms_ramp": 0.9575892025586322
+  }
+ },
+ "validity_region": {
+  "file": "outputs/stage1/coverage_grids.npz",
+  "sha256": "55e36197e0bc8afb33e744b0ccf5b318196de868007a0ed2b87ad5ec550a90e4",
+  "definition": "data-occupied (r, |d0|, pT) cells (>= 10 sideband-subtracted K_S0 legs, Step 0A grid); data K_S0 exist only at 4.4 <= r < 25.5 cm, so r < 4.4 cm is extrapolation by construction"
+ },
+ "not_preregistered": [
+  "binned s with no usable probe cell pinned at 1 (sf_model.pinned_rule)",
+  "spatial map: the frozen cell-use rule (Y >= 30 data and MC, rel. error < 0.5) applied to map cells; m^2 - var noise-bias correction",
+  "covariance recipe cov_stat (chi2 scale, max of bootstrap and Laplace variance)",
+  "failed yield fits -> NaN (cell dropped); replicas with a NaN holdout numerator dropped from N_eff only",
+  "close pair reference dR >= 0.3 (the dR >= 0.45 bin is empty with legs pT > 1 GeV)",
+  "prior-dominated parameters compared with the posterior pull; ramp-model beta used in the cross-checks",
+  "Z and pT > 0.7 GeV cross-checks with 100 replicas; York fit on points centred per (gap, |eta| band, run block)",
+  "spatial S-m alternation stopped after 2 iterations (pair-factor mean and sd change < 0.1%)"
+ ]
+}

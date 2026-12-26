@@ -1,0 +1,83 @@
+{
+ "name": "gate0_closure_rules",
+ "version": 1,
+ "purpose": "Judgement rules for re-judging Gate 0 items 4, 5 and 7, fixed before any closure skim exists. Step 0B records (items 4 and 7 Fail, item 5 unresolved) stay as they are; these rules produce new, separate records.",
+ "inputs": {
+  "manifest": "configs/manifests/gate0_closure.json",
+  "ks_cuts": "configs/ks_cuts_0b.json (frozen 2026-12-15 21:51:14; verified by sha256 from configs/freeze_log.json on every read)",
+  "pu_rule": "configs/pu_reweight_rule.json"
+ },
+ "ks_selection": {
+  "candidates": "self-built K_S0 (scripts/ks_build.py, unchanged method): two opposite-charge highPurity tracks, |eta| < 2.4, helix intersection, no vertex fit",
+  "leg_pt_min": 1.0,
+  "cuts": "frozen r-binned DOCA, cos2D and min leg |dxy|/sigma cuts of configs/ks_cuts_0b.json",
+  "dedup": "candidates ranked by DOCA, each track used once per event",
+  "mass_range": [0.43, 0.57],
+  "rbins_cm": [[4.4, 7.3], [7.3, 10.2], [10.2, 25.5]],
+  "z_events": "z_pass",
+  "inclusive_events": "all events of the DoubleMuon files"
+ },
+ "mass_fit": {
+  "method": "fixed_tail",
+  "model": "double Gaussian with common mean + 2nd-order Bernstein background (non-negative), binned 2 MeV in 430-570 MeV; Poisson likelihood (data), scaled-Poisson (weighted MC)",
+  "tail_template": "per r bin, a free fit (scipy, deviant.ks.fit_mass) of dy_lo_mlm third == 1 (train), all events, unweighted, legs pT > 1 GeV, frozen cuts: gives mu_MC, s1_MC, s2_MC, f_MC",
+  "fixed": "mean = mu_MC, width ratio s2/s1 and fraction f",
+  "free": "N_signal, N_background, one width scale k (0.5-2, both widths multiplied by k), Bernstein b1, b2",
+  "variant_reported_not_judged": "the same with the mean floated",
+  "no_free_tail_functions": true
+ },
+ "sideband": {
+  "m0": 0.497611,
+  "signal_half_window": 0.025,
+  "sidebands": "0.035 < |m - m0| < 0.060 GeV on both sides (total width equal to the signal window)",
+  "sideband_edges": [0.035, 0.060],
+  "background": "linear: B = sideband counts x (signal width / sideband width) = sideband counts",
+  "s_over_b": "S / B inside the +-25 MeV window (the fit S/B is inside +-2 sigma_eff; both reported, labelled)"
+ },
+ "item4": {
+  "report": "yield and S/B per r bin for (new_20, all_30) x (Z, inclusive), both methods; pT > 0.7 legs as a reported variant",
+  "need": [5000, 5000, 10000],
+  "sb_min": 3.0,
+  "stop_if_sb_below": 1.0,
+  "judged_on": "all_30, Z events, fixed-tail fit",
+  "verdict": "Pass if every bin has N_signal >= need and S/B >= 3; Stop if S/B < 1 in any bin; otherwise Fail (per bin reported)"
+ },
+ "item5": {
+  "quantity": "g = N_signal(matched to V0Producer by both daughter tracks) / N_signal(all), per r bin; ratio R = g_data / g_MC",
+  "data": "all_30, Z events",
+  "mc": "dy_lo_mlm third == 0 (sf_denom), Z events, weight = frozen PU weight (generator weight 1)",
+  "fit_method": "fixed-tail fit of the whole bin (k free, mean fixed) gives the shape; matched and unmatched subsets are fitted with that shape fixed (yields and background free)",
+  "sideband_method": "sideband_yield of the matched and of the unmatched subsets",
+  "deviation": "d = R_fit - 1",
+  "total_error": "sqrt(stat(R_fit)^2 + (R_fit - R_sideband)^2)",
+  "pass": "|d| <= 0.03 and total_error <= 0.02",
+  "stop": "|d| > 0.06 and |d| > 2 x total_error",
+  "downgrade": "otherwise",
+  "reported_not_judged": ["no PU weights", "inclusive events (MC: sf_denom all events with PU weights)", "dy_amcnlo sf_denom (Step 0B K_S0 tables) with its own PU table", "new_20 data only", "mean floated"]
+ },
+ "item7": {
+  "jet": "slimmedJets pT > 20 GeV, |eta| < 2.4",
+  "jet_pt": 20.0,
+  "jet_eta": 2.4,
+  "isolated_muon": "PF muon pT > 10 GeV, |eta| < 2.4, track relative isolation (dR < 0.3, PV0 charged pT > 0.5) < 0.25",
+  "mu_pt": 10.0,
+  "mu_eta": 2.4,
+  "mu_iso": 0.25,
+  "isolated_electron": "slimmedElectrons pT > 10 GeV, |eta| < 2.5, cutBasedElectronID-Fall17-94X-V2-loose (includes PF isolation)",
+  "ele_pt": 10.0,
+  "ele_eta": 2.5,
+  "ele_id_bit": 1,
+  "overlap_dr": 0.4,
+  "overlap_rule": "a jet within dR < 0.4 of any isolated muon or electron is removed",
+  "track_count": "n1hp",
+  "track_definition": "highPurity charged tracks (packedPFCandidates e/mu/pi, lostTracks, eleTracks) with ptTrk > 1 GeV and |dxy w.r.t. beam spot| > 0.05 cm within dR < 0.4 of the jet axis",
+  "min_tracks": 3,
+  "effective_jets": "N_eff = (sum w)^2 / sum w^2 with the generator weight (1 for dy_lo_mlm); a PU-weighted N_eff is reported too",
+  "requirement": "dy_lo_mlm (60 files), eval third (event % 3 == 2): N_eff >= 100000 -> Pass, else Fail",
+  "eval_min": 100000,
+  "working_points": "main working point eps_B = 1e-3; data validation at eps_B = 1e-2; 1e-4 not reported in the MVP",
+  "data_mc_comparison": "Z events: usable jets per Z event, data (30 files) / dy_lo_mlm (60 files, all thirds, PU-weighted) and / dy_amcnlo (24 files, sign x PU weight, electrons from the electrons-only patch), inclusive and in jet pT bins [20,40), [40,80), [80,200), [200, inf) GeV; stat errors from per-event counts",
+  "lo_vs_nlo": "dy_lo_mlm / dy_amcnlo usable jets per event for jet pT in [80, 200] GeV, in Z events (PU-weighted) and in all events, recorded for the Stage 2 (pT, eta, N_PV) reweighting",
+  "pt_bins": [20, 40, 80, 200, 1e9]
+ }
+}

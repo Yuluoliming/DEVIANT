@@ -1,0 +1,26 @@
+{
+ "name": "pu_reweight_rule",
+ "version": 1,
+ "purpose": "Pileup reweighting of DY MC to DoubleMuon data for the Gate 0 closure (items 5 and 7). Pre-registered before any closure skim exists.",
+ "variable": "ngoodpv",
+ "good_pv_definition": "offlineSlimmedPrimaryVertices with ndof > 4, |z| < 24 cm and transverse distance to the beam spot < 2 cm (column ngoodpv of the skims)",
+ "event_selection": "z_pass (Z -> mu mu: two PF muons pT > 25/15 GeV, |eta| < 2.4, track relative isolation < 0.25, opposite sign, 70 < m < 110 GeV, Mu17/Mu8 DZ trigger OR), identical in data and MC",
+ "data": "all 30 DoubleMuon files of configs/manifests/gate0_closure.json (10 Step 0B + 20 new), together",
+ "mc_samples": {
+  "dy_lo_mlm": "recid 35670, the 60 manifest files, all three thirds, generator weight (always +1)",
+  "dy_amcnlo": "recid 35668, the 24 Step 0B files, all three thirds, generator weight sign (|w| is constant)"
+ },
+ "one_table_per_mc_sample": true,
+ "min_value": 1,
+ "below_min_value": "events with ngoodpv < 1 get weight 0; their number is reported",
+ "binning": "integer bins of ngoodpv starting at min_value, merged greedily from low to high until both the data count and the MC effective count (sum w)^2/sum w^2 of the bin are >= min_count; a short last bin is merged into the previous one, and the last bin extends to infinity (flat top: one weight for the whole high-pileup tail)",
+ "min_count": 100,
+ "normalisation": "data and MC histograms each normalised to unit sum over the bins",
+ "weight": "w_bin = h_data / h_mc",
+ "cap": 5.0,
+ "cap_rule": "w_bin = min(w_bin, cap), so a single bin can never carry a large weight",
+ "renormalise": "after the cap, all bin weights are multiplied by one factor so that sum(w_gen * w_pu) = sum(w_gen) over the MC sample the table was derived on",
+ "applied_to": "every MC event used in the closure (Z-selected and inclusive, all thirds) of that sample; data unweighted",
+ "implementation": "src/deviant/pu.py (derive, apply)",
+ "no_changes_after_freeze": "any change needs a new rule file with a new name and the user's approval"
+}

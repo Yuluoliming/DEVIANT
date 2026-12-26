@@ -1,0 +1,2449 @@
+[
+ {
+  "recid": 70186,
+  "title": "WminusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8",
+  "mode": "WminusH",
+  "mS": 15,
+  "ctau_mm": 10.0,
+  "availability": "partial",
+  "availability_details": {
+   "on demand": 14,
+   "online": 1
+  },
+  "events": 24245,
+  "size": 1480290903,
+  "n_files": 15,
+  "files": [
+   {
+    "name": "06A9108B-4DE3-2948-8849-B92389FFC805.root",
+    "size": 48461675,
+    "availability": "online",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2820000/06A9108B-4DE3-2948-8849-B92389FFC805.root"
+   },
+   {
+    "name": "0E0711B8-EFB6-224F-A043-E8201B92BE2E.root",
+    "size": 226500531,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2820000/0E0711B8-EFB6-224F-A043-E8201B92BE2E.root"
+   },
+   {
+    "name": "D0A70E3B-78DD-C44B-B62A-5F603C14D0BC.root",
+    "size": 92249255,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2820000/D0A70E3B-78DD-C44B-B62A-5F603C14D0BC.root"
+   },
+   {
+    "name": "E3526573-19EC-ED4B-A76E-B11700F3D2FA.root",
+    "size": 7689190,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2820000/E3526573-19EC-ED4B-A76E-B11700F3D2FA.root"
+   },
+   {
+    "name": "E89B50A2-0B7C-0047-9BF3-4B134B279EA3.root",
+    "size": 46986120,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2820000/E89B50A2-0B7C-0047-9BF3-4B134B279EA3.root"
+   },
+   {
+    "name": "F2D6FCB3-3E5E-B642-856A-12C20A1FC5E2.root",
+    "size": 91538069,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2820000/F2D6FCB3-3E5E-B642-856A-12C20A1FC5E2.root"
+   },
+   {
+    "name": "FB2A83AB-0D99-4F4B-83D6-773655FD6262.root",
+    "size": 46434603,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2820000/FB2A83AB-0D99-4F4B-83D6-773655FD6262.root"
+   },
+   {
+    "name": "3ECF4F73-48BF-6B45-BF02-D31B891EFBE0.root",
+    "size": 182075143,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2820000/3ECF4F73-48BF-6B45-BF02-D31B891EFBE0.root"
+   },
+   {
+    "name": "7899C74D-BF2E-7644-9177-239C7C1B2FF6.root",
+    "size": 183169955,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2820000/7899C74D-BF2E-7644-9177-239C7C1B2FF6.root"
+   },
+   {
+    "name": "94E32355-4DC2-F44D-B246-44856C40859D.root",
+    "size": 47381732,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2820000/94E32355-4DC2-F44D-B246-44856C40859D.root"
+   },
+   {
+    "name": "95A25792-BA9B-6142-A03E-7C05159A0157.root",
+    "size": 92622818,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2820000/95A25792-BA9B-6142-A03E-7C05159A0157.root"
+   },
+   {
+    "name": "9E7FE63B-D427-734D-BA22-FA82FC3EDAB2.root",
+    "size": 272874559,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2820000/9E7FE63B-D427-734D-BA22-FA82FC3EDAB2.root"
+   },
+   {
+    "name": "AB9E9412-7008-8E4D-B762-844E3A4F8B58.root",
+    "size": 46815006,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2820000/AB9E9412-7008-8E4D-B762-844E3A4F8B58.root"
+   },
+   {
+    "name": "BAEAEBF6-B935-244E-AD31-794CF3738B9A.root",
+    "size": 48057637,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2820000/BAEAEBF6-B935-244E-AD31-794CF3738B9A.root"
+   },
+   {
+    "name": "C3B3ED0C-FB46-3242-985D-10686094B64E.root",
+    "size": 47434610,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2820000/C3B3ED0C-FB46-3242-985D-10686094B64E.root"
+   }
+  ]
+ },
+ {
+  "recid": 71028,
+  "title": "WplusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8",
+  "mode": "WplusH",
+  "mS": 15,
+  "ctau_mm": 10.0,
+  "availability": "partial",
+  "availability_details": {
+   "on demand": 14,
+   "online": 1
+  },
+  "events": 25000,
+  "size": 1535453460,
+  "n_files": 15,
+  "files": [
+   {
+    "name": "00CD55F9-59BF-4149-A10D-E215D35A37F7.root",
+    "size": 47390161,
+    "availability": "online",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WplusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/00CD55F9-59BF-4149-A10D-E215D35A37F7.root"
+   },
+   {
+    "name": "0E6F7CF8-F7F5-454D-9669-039DB8539CAA.root",
+    "size": 47296143,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WplusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/0E6F7CF8-F7F5-454D-9669-039DB8539CAA.root"
+   },
+   {
+    "name": "C87AAF58-ABCC-8243-8ADE-FC33A7930D91.root",
+    "size": 227039659,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WplusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/C87AAF58-ABCC-8243-8ADE-FC33A7930D91.root"
+   },
+   {
+    "name": "CC2C26A6-2748-164C-AF23-517B4053E896.root",
+    "size": 136461308,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WplusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/CC2C26A6-2748-164C-AF23-517B4053E896.root"
+   },
+   {
+    "name": "EABD076D-F7D9-3D40-B5BE-255040D4EDC8.root",
+    "size": 91891042,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WplusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/EABD076D-F7D9-3D40-B5BE-255040D4EDC8.root"
+   },
+   {
+    "name": "F7AB44FC-38E5-5642-9949-5357023B2608.root",
+    "size": 47066726,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WplusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/F7AB44FC-38E5-5642-9949-5357023B2608.root"
+   },
+   {
+    "name": "FB0F8F11-9503-D04F-ADAA-E8BB6C4AD6F5.root",
+    "size": 92129046,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WplusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/FB0F8F11-9503-D04F-ADAA-E8BB6C4AD6F5.root"
+   },
+   {
+    "name": "329E5CC9-EA60-5044-B72B-D7FF2F274606.root",
+    "size": 92486014,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WplusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/329E5CC9-EA60-5044-B72B-D7FF2F274606.root"
+   },
+   {
+    "name": "550E376E-9C88-E34E-8ADB-E5A791E77511.root",
+    "size": 47554501,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WplusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/550E376E-9C88-E34E-8ADB-E5A791E77511.root"
+   },
+   {
+    "name": "64DF2FB2-5C32-6D41-B9F8-7CE46DC9B7FC.root",
+    "size": 47273781,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WplusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/64DF2FB2-5C32-6D41-B9F8-7CE46DC9B7FC.root"
+   },
+   {
+    "name": "6BCDE0D5-E57F-7C43-A1F8-3CA7CDA8B726.root",
+    "size": 136074749,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WplusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/6BCDE0D5-E57F-7C43-A1F8-3CA7CDA8B726.root"
+   },
+   {
+    "name": "8E1BA7E9-A3FC-6345-826A-96521E4318CA.root",
+    "size": 137120928,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WplusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/8E1BA7E9-A3FC-6345-826A-96521E4318CA.root"
+   },
+   {
+    "name": "9154BE4E-FC6A-E340-9813-5285D12E16B9.root",
+    "size": 137250948,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WplusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/9154BE4E-FC6A-E340-9813-5285D12E16B9.root"
+   },
+   {
+    "name": "A300DF34-8893-734A-9AEA-C6DCAFC6AFA2.root",
+    "size": 182017076,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WplusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/A300DF34-8893-734A-9AEA-C6DCAFC6AFA2.root"
+   },
+   {
+    "name": "AA21F98F-4286-3B42-98F9-FC9D309BA457.root",
+    "size": 66401378,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WplusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/AA21F98F-4286-3B42-98F9-FC9D309BA457.root"
+   }
+  ]
+ },
+ {
+  "recid": 74153,
+  "title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8",
+  "mode": "ZH",
+  "mS": 15,
+  "ctau_mm": 10.0,
+  "availability": "partial",
+  "availability_details": {
+   "on demand": 21,
+   "online": 1
+  },
+  "events": 49999,
+  "size": 3404822812,
+  "n_files": 22,
+  "files": [
+   {
+    "name": "00B3FB91-5D33-1B42-B5CB-1938FE3CBE2F.root",
+    "size": 45387634,
+    "availability": "online",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/00B3FB91-5D33-1B42-B5CB-1938FE3CBE2F.root"
+   },
+   {
+    "name": "14D9F804-0E28-FE43-9392-3F94E4B3EBE3.root",
+    "size": 45226150,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/14D9F804-0E28-FE43-9392-3F94E4B3EBE3.root"
+   },
+   {
+    "name": "82E2035E-0D7C-9E46-853C-B63F3930FAB2.root",
+    "size": 45954923,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/82E2035E-0D7C-9E46-853C-B63F3930FAB2.root"
+   },
+   {
+    "name": "871C651E-406D-B64C-A27B-1B2572579DCC.root",
+    "size": 176667166,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/871C651E-406D-B64C-A27B-1B2572579DCC.root"
+   },
+   {
+    "name": "876A430C-D244-634F-8480-19DA26A4BEEB.root",
+    "size": 508817186,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/876A430C-D244-634F-8480-19DA26A4BEEB.root"
+   },
+   {
+    "name": "8BE86E8C-2E48-5B48-8FF1-CFC3837F48C8.root",
+    "size": 88744906,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/8BE86E8C-2E48-5B48-8FF1-CFC3837F48C8.root"
+   },
+   {
+    "name": "8F15B0DA-2557-764F-8B87-5CD2060397FE.root",
+    "size": 45303864,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/8F15B0DA-2557-764F-8B87-5CD2060397FE.root"
+   },
+   {
+    "name": "9635E6B8-2DE5-AD4F-8DC3-E6207C97966B.root",
+    "size": 174333906,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/9635E6B8-2DE5-AD4F-8DC3-E6207C97966B.root"
+   },
+   {
+    "name": "9AF54402-BFB8-1B47-9D3D-A1E77AFBE469.root",
+    "size": 735655743,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/9AF54402-BFB8-1B47-9D3D-A1E77AFBE469.root"
+   },
+   {
+    "name": "B5A56D0B-34A8-1042-888D-E71961F88F27.root",
+    "size": 88602545,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/B5A56D0B-34A8-1042-888D-E71961F88F27.root"
+   },
+   {
+    "name": "C28657FF-DEA4-814E-A408-D87C345954F4.root",
+    "size": 45786444,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/C28657FF-DEA4-814E-A408-D87C345954F4.root"
+   },
+   {
+    "name": "E43C1BB2-232B-D543-B5A7-E696352E5132.root",
+    "size": 88120831,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/E43C1BB2-232B-D543-B5A7-E696352E5132.root"
+   },
+   {
+    "name": "21150437-46BA-9F49-BF8B-A34CC61B7DD2.root",
+    "size": 45975321,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/21150437-46BA-9F49-BF8B-A34CC61B7DD2.root"
+   },
+   {
+    "name": "EC19EA65-85B4-8B45-B0FF-9FABA11850FF.root",
+    "size": 45523648,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/EC19EA65-85B4-8B45-B0FF-9FABA11850FF.root"
+   },
+   {
+    "name": "F3A04B3B-FB09-0246-AF60-7943F35C8676.root",
+    "size": 89384495,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/F3A04B3B-FB09-0246-AF60-7943F35C8676.root"
+   },
+   {
+    "name": "25A64977-96BA-6140-9833-29AA8C831221.root",
+    "size": 260833709,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/25A64977-96BA-6140-9833-29AA8C831221.root"
+   },
+   {
+    "name": "280DE253-E1DF-C74B-A7ED-0D1D878EB61B.root",
+    "size": 44985658,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/280DE253-E1DF-C74B-A7ED-0D1D878EB61B.root"
+   },
+   {
+    "name": "2F9DD5FC-8EA7-F64B-88BE-914AAA70D11D.root",
+    "size": 45418304,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/2F9DD5FC-8EA7-F64B-88BE-914AAA70D11D.root"
+   },
+   {
+    "name": "533B9A03-7923-804C-A170-5BEBE6091A2B.root",
+    "size": 218833216,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/533B9A03-7923-804C-A170-5BEBE6091A2B.root"
+   },
+   {
+    "name": "64DFCE7B-8514-2547-9CD7-DF2D861249C8.root",
+    "size": 45062843,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/64DFCE7B-8514-2547-9CD7-DF2D861249C8.root"
+   },
+   {
+    "name": "6BF7A178-7FF0-7648-81EE-E9AC1ABEED75.root",
+    "size": 260232608,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/6BF7A178-7FF0-7648-81EE-E9AC1ABEED75.root"
+   },
+   {
+    "name": "7F227CA0-B813-D241-AAAC-F71B03079459.root",
+    "size": 259971712,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/7F227CA0-B813-D241-AAAC-F71B03079459.root"
+   }
+  ]
+ },
+ {
+  "recid": 36231,
+  "title": "ggH_HToSSTobbbb_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8",
+  "mode": "ggH",
+  "mS": 15,
+  "ctau_mm": 10.0,
+  "availability": "partial",
+  "availability_details": {
+   "on demand": 28,
+   "online": 1
+  },
+  "events": 266932,
+  "size": 16383759422,
+  "n_files": 29,
+  "files": [
+   {
+    "name": "04BDC8AB-D193-C74F-A42D-8632A28578BB.root",
+    "size": 50288191,
+    "availability": "online",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/30000/04BDC8AB-D193-C74F-A42D-8632A28578BB.root"
+   },
+   {
+    "name": "14BF2ADB-4FE9-B645-BEB0-4C2F3015F18D.root",
+    "size": 1141218124,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/30000/14BF2ADB-4FE9-B645-BEB0-4C2F3015F18D.root"
+   },
+   {
+    "name": "88504A29-12EC-0D4D-9302-BDA998BE9A9A.root",
+    "size": 103121649,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/30000/88504A29-12EC-0D4D-9302-BDA998BE9A9A.root"
+   },
+   {
+    "name": "95AF78C6-7C8D-4441-A288-79A476A513E2.root",
+    "size": 245941352,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/30000/95AF78C6-7C8D-4441-A288-79A476A513E2.root"
+   },
+   {
+    "name": "BE3BCDE5-5C5D-F84F-913E-E7572D94A40B.root",
+    "size": 510285193,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/30000/BE3BCDE5-5C5D-F84F-913E-E7572D94A40B.root"
+   },
+   {
+    "name": "BF83BDDA-D4A5-D241-9741-B6FA976D4BAF.root",
+    "size": 201119293,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/30000/BF83BDDA-D4A5-D241-9741-B6FA976D4BAF.root"
+   },
+   {
+    "name": "DC68ABA7-EF3D-334B-92D0-1AEC66171D48.root",
+    "size": 199662824,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/30000/DC68ABA7-EF3D-334B-92D0-1AEC66171D48.root"
+   },
+   {
+    "name": "F20CC761-1390-3A46-8964-62AD142BAF7A.root",
+    "size": 2095481616,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/30000/F20CC761-1390-3A46-8964-62AD142BAF7A.root"
+   },
+   {
+    "name": "1743A22E-D7F8-3D45-AFC3-2FA5C97CA431.root",
+    "size": 3779222613,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/30000/1743A22E-D7F8-3D45-AFC3-2FA5C97CA431.root"
+   },
+   {
+    "name": "232657BA-DAC9-7D4B-ACD9-10489AC281DF.root",
+    "size": 661233089,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/30000/232657BA-DAC9-7D4B-ACD9-10489AC281DF.root"
+   },
+   {
+    "name": "2EC89E0F-5A7F-CA46-B8BD-0C5B5E7DF3DD.root",
+    "size": 196165710,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/30000/2EC89E0F-5A7F-CA46-B8BD-0C5B5E7DF3DD.root"
+   },
+   {
+    "name": "4B317C48-5023-344F-8B2B-DAD1C60D41A7.root",
+    "size": 50881915,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/30000/4B317C48-5023-344F-8B2B-DAD1C60D41A7.root"
+   },
+   {
+    "name": "54A1DC89-2632-F147-93F8-5D3086152CD9.root",
+    "size": 659446196,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/30000/54A1DC89-2632-F147-93F8-5D3086152CD9.root"
+   },
+   {
+    "name": "69FDD5DF-44C4-8C41-969B-DF5CC6A30310.root",
+    "size": 495592584,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/30000/69FDD5DF-44C4-8C41-969B-DF5CC6A30310.root"
+   },
+   {
+    "name": "6A70739E-90AD-D54E-8542-FA22B1F2CCD4.root",
+    "size": 203563774,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/30000/6A70739E-90AD-D54E-8542-FA22B1F2CCD4.root"
+   },
+   {
+    "name": "7A361948-A065-E54F-AC34-331F72379B15.root",
+    "size": 1349085140,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/30000/7A361948-A065-E54F-AC34-331F72379B15.root"
+   },
+   {
+    "name": "17576E56-BA3D-2A41-9E3B-FBBCC670F5E3.root",
+    "size": 342936101,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/17576E56-BA3D-2A41-9E3B-FBBCC670F5E3.root"
+   },
+   {
+    "name": "1F59C0B9-BEC7-5B44-B5C2-BDDE7642BBCE.root",
+    "size": 898919059,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/1F59C0B9-BEC7-5B44-B5C2-BDDE7642BBCE.root"
+   },
+   {
+    "name": "C3E8D5ED-4F5D-9D40-B449-90E6336E1A15.root",
+    "size": 53679441,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/C3E8D5ED-4F5D-9D40-B449-90E6336E1A15.root"
+   },
+   {
+    "name": "F5C24357-7D13-AF4B-97AD-4819D067E9FA.root",
+    "size": 588435777,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/F5C24357-7D13-AF4B-97AD-4819D067E9FA.root"
+   },
+   {
+    "name": "3468711B-868D-B84F-8AB1-872880858162.root",
+    "size": 1592687436,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/3468711B-868D-B84F-8AB1-872880858162.root"
+   },
+   {
+    "name": "4F87281B-79FE-454B-8426-D1E3A9E3C015.root",
+    "size": 303996421,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/4F87281B-79FE-454B-8426-D1E3A9E3C015.root"
+   },
+   {
+    "name": "5AE91DF0-6B5C-484D-BA9D-61C3EDABD795.root",
+    "size": 100183474,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/5AE91DF0-6B5C-484D-BA9D-61C3EDABD795.root"
+   },
+   {
+    "name": "72F1F5C3-374E-B644-A401-F3ED8A8C4720.root",
+    "size": 53281278,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/72F1F5C3-374E-B644-A401-F3ED8A8C4720.root"
+   },
+   {
+    "name": "7AEDB079-D965-E44C-ACB4-CFE047F7CB7E.root",
+    "size": 302661567,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/7AEDB079-D965-E44C-ACB4-CFE047F7CB7E.root"
+   },
+   {
+    "name": "86FE79BB-B268-5E44-AFEB-57C52E4C6086.root",
+    "size": 52797077,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/86FE79BB-B268-5E44-AFEB-57C52E4C6086.root"
+   },
+   {
+    "name": "BDA1399D-1301-BA49-8C83-B2A3C865B78B.root",
+    "size": 52253724,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/BDA1399D-1301-BA49-8C83-B2A3C865B78B.root"
+   },
+   {
+    "name": "BF7A92F1-65B1-D347-B5B1-438B8B39684C.root",
+    "size": 53288553,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/BF7A92F1-65B1-D347-B5B1-438B8B39684C.root"
+   },
+   {
+    "name": "A191514E-3F09-5A47-AE51-E975A312D07B.root",
+    "size": 46330251,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/410000/A191514E-3F09-5A47-AE51-E975A312D07B.root"
+   }
+  ]
+ },
+ {
+  "recid": 36640,
+  "title": "ggZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8",
+  "mode": "ggZH",
+  "mS": 15,
+  "ctau_mm": 10.0,
+  "availability": "partial",
+  "availability_details": {
+   "on demand": 6,
+   "online": 1
+  },
+  "events": 25000,
+  "size": 1895761397,
+  "n_files": 7,
+  "files": [
+   {
+    "name": "1709446D-976B-4A48-BF25-E186FAAF6B45.root",
+    "size": 131486305,
+    "availability": "online",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/1709446D-976B-4A48-BF25-E186FAAF6B45.root"
+   },
+   {
+    "name": "7839E722-41E0-A041-B572-CB3D422E9945.root",
+    "size": 67234483,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/7839E722-41E0-A041-B572-CB3D422E9945.root"
+   },
+   {
+    "name": "79326954-9C6B-A842-8CA0-51DAB94299A6.root",
+    "size": 1489941578,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/79326954-9C6B-A842-8CA0-51DAB94299A6.root"
+   },
+   {
+    "name": "9330694D-5C16-804B-B370-017BE036A0E0.root",
+    "size": 67892171,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/9330694D-5C16-804B-B370-017BE036A0E0.root"
+   },
+   {
+    "name": "C1EB7E66-9AF0-6440-A00B-0D113CA95591.root",
+    "size": 67246421,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/C1EB7E66-9AF0-6440-A00B-0D113CA95591.root"
+   },
+   {
+    "name": "E42F1C36-D140-1A44-802B-D5BD3E4399B2.root",
+    "size": 67286243,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/E42F1C36-D140-1A44-802B-D5BD3E4399B2.root"
+   },
+   {
+    "name": "FC2216EA-8341-F24D-AC1D-13508F8C4FFF.root",
+    "size": 4674196,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/FC2216EA-8341-F24D-AC1D-13508F8C4FFF.root"
+   }
+  ]
+ },
+ {
+  "recid": 70184,
+  "title": "WminusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8",
+  "mode": "WminusH",
+  "mS": 15,
+  "ctau_mm": 100.0,
+  "availability": "partial",
+  "availability_details": {
+   "on demand": 14,
+   "online": 1
+  },
+  "events": 25000,
+  "size": 1469415491,
+  "n_files": 15,
+  "files": [
+   {
+    "name": "043E71C5-6B94-9E4E-A325-5CF8CAC14214.root",
+    "size": 45743568,
+    "availability": "online",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/043E71C5-6B94-9E4E-A325-5CF8CAC14214.root"
+   },
+   {
+    "name": "137FC439-80BE-FE4B-A945-745EF65840F8.root",
+    "size": 45935969,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/137FC439-80BE-FE4B-A945-745EF65840F8.root"
+   },
+   {
+    "name": "A10934A9-4B03-1142-8F53-FF9F135DB68D.root",
+    "size": 172540176,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/A10934A9-4B03-1142-8F53-FF9F135DB68D.root"
+   },
+   {
+    "name": "C2C6F0EF-DA52-954B-AA0C-0112CDA0B2B7.root",
+    "size": 45377906,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/C2C6F0EF-DA52-954B-AA0C-0112CDA0B2B7.root"
+   },
+   {
+    "name": "C4C9383D-ACC9-AC4D-B691-7BDA3A982948.root",
+    "size": 88606642,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/C4C9383D-ACC9-AC4D-B691-7BDA3A982948.root"
+   },
+   {
+    "name": "CF8284F4-AE23-C34C-828E-F2C7A6EAD22A.root",
+    "size": 45642240,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/CF8284F4-AE23-C34C-828E-F2C7A6EAD22A.root"
+   },
+   {
+    "name": "D32E5AE1-A08E-4746-99B7-D13CE871CF5D.root",
+    "size": 44665118,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/D32E5AE1-A08E-4746-99B7-D13CE871CF5D.root"
+   },
+   {
+    "name": "2A7B2F82-0A84-2344-A6B5-986B4ED7B69C.root",
+    "size": 45499644,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/2A7B2F82-0A84-2344-A6B5-986B4ED7B69C.root"
+   },
+   {
+    "name": "3DE30B3B-8271-6948-B36D-9D9244DE42BD.root",
+    "size": 174249443,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/3DE30B3B-8271-6948-B36D-9D9244DE42BD.root"
+   },
+   {
+    "name": "3FB273D1-B84B-DF4A-B73B-A4EB5EE161DD.root",
+    "size": 89412576,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/3FB273D1-B84B-DF4A-B73B-A4EB5EE161DD.root"
+   },
+   {
+    "name": "40693B57-CD4D-1E49-8979-3F03A36DA2EC.root",
+    "size": 518458803,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/40693B57-CD4D-1E49-8979-3F03A36DA2EC.root"
+   },
+   {
+    "name": "5301D1DB-F7F0-6944-889D-1FACDA562C11.root",
+    "size": 45422363,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/5301D1DB-F7F0-6944-889D-1FACDA562C11.root"
+   },
+   {
+    "name": "6E9E5818-1AC0-B64E-8E15-CDE78E4EF252.root",
+    "size": 16712304,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/6E9E5818-1AC0-B64E-8E15-CDE78E4EF252.root"
+   },
+   {
+    "name": "77A26A55-C1B3-8746-AE1B-A1B0A57E532B.root",
+    "size": 45545556,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/77A26A55-C1B3-8746-AE1B-A1B0A57E532B.root"
+   },
+   {
+    "name": "829F593C-FD01-8E48-83B0-66FD5441E6E7.root",
+    "size": 45603183,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/829F593C-FD01-8E48-83B0-66FD5441E6E7.root"
+   }
+  ]
+ },
+ {
+  "recid": 74151,
+  "title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8",
+  "mode": "ZH",
+  "mS": 15,
+  "ctau_mm": 100.0,
+  "availability": "partial",
+  "availability_details": {
+   "on demand": 13,
+   "online": 1
+  },
+  "events": 50000,
+  "size": 3292797705,
+  "n_files": 14,
+  "files": [
+   {
+    "name": "0D640AFB-BDAE-D348-80D9-0F6EFD0E5E9E.root",
+    "size": 45362536,
+    "availability": "online",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/30000/0D640AFB-BDAE-D348-80D9-0F6EFD0E5E9E.root"
+   },
+   {
+    "name": "2BFF03F4-92E6-FE41-A706-1E9EC999C18D.root",
+    "size": 87837332,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/30000/2BFF03F4-92E6-FE41-A706-1E9EC999C18D.root"
+   },
+   {
+    "name": "D15B68D2-C9CF-3E43-AA99-D94D16FE8362.root",
+    "size": 181601691,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/30000/D15B68D2-C9CF-3E43-AA99-D94D16FE8362.root"
+   },
+   {
+    "name": "EA472822-9AE4-B341-9615-D18120FACBAC.root",
+    "size": 88446737,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/30000/EA472822-9AE4-B341-9615-D18120FACBAC.root"
+   },
+   {
+    "name": "FA632C5A-AC63-B748-944F-05662756373C.root",
+    "size": 44794225,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/30000/FA632C5A-AC63-B748-944F-05662756373C.root"
+   },
+   {
+    "name": "FC86D6FA-83D7-DA44-B0E1-B4615ADCD736.root",
+    "size": 301633739,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/30000/FC86D6FA-83D7-DA44-B0E1-B4615ADCD736.root"
+   },
+   {
+    "name": "5D5C29D4-8543-9743-B0EF-46EC607C96AE.root",
+    "size": 87986302,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/30000/5D5C29D4-8543-9743-B0EF-46EC607C96AE.root"
+   },
+   {
+    "name": "74817693-5D2D-1046-823D-A493050A4115.root",
+    "size": 131195728,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/30000/74817693-5D2D-1046-823D-A493050A4115.root"
+   },
+   {
+    "name": "768BD583-5808-B34D-AFAD-EFE9DE1194D4.root",
+    "size": 2054000395,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/30000/768BD583-5808-B34D-AFAD-EFE9DE1194D4.root"
+   },
+   {
+    "name": "7FEA2752-AE84-994E-827A-0971F40336A7.root",
+    "size": 45224904,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/30000/7FEA2752-AE84-994E-827A-0971F40336A7.root"
+   },
+   {
+    "name": "8444AEF7-D3DA-C24E-AC5F-DA023CABA890.root",
+    "size": 87931863,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/30000/8444AEF7-D3DA-C24E-AC5F-DA023CABA890.root"
+   },
+   {
+    "name": "8F2B7641-6170-EE41-AE6D-D647FAF40637.root",
+    "size": 45844031,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/30000/8F2B7641-6170-EE41-AE6D-D647FAF40637.root"
+   },
+   {
+    "name": "93C19C76-86D3-294B-B728-99BDA0E01A91.root",
+    "size": 45212422,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/30000/93C19C76-86D3-294B-B728-99BDA0E01A91.root"
+   },
+   {
+    "name": "CD885EC2-ADEA-E84B-ADF1-3244CF2F254D.root",
+    "size": 45725800,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/30000/CD885EC2-ADEA-E84B-ADF1-3244CF2F254D.root"
+   }
+  ]
+ },
+ {
+  "recid": 36229,
+  "title": "ggH_HToSSTobbbb_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8",
+  "mode": "ggH",
+  "mS": 15,
+  "ctau_mm": 100.0,
+  "availability": "partial",
+  "availability_details": {
+   "on demand": 24,
+   "online": 1
+  },
+  "events": 256193,
+  "size": 15043990093,
+  "n_files": 25,
+  "files": [
+   {
+    "name": "087C0678-4B8F-5443-BB8A-D85D6756644D.root",
+    "size": 422655069,
+    "availability": "online",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/087C0678-4B8F-5443-BB8A-D85D6756644D.root"
+   },
+   {
+    "name": "10774D93-3F07-1446-9A22-AA595EFA184F.root",
+    "size": 185410474,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/10774D93-3F07-1446-9A22-AA595EFA184F.root"
+   },
+   {
+    "name": "5C08F717-F19C-244A-9B6A-9C7DA3FE801E.root",
+    "size": 46194338,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/5C08F717-F19C-244A-9B6A-9C7DA3FE801E.root"
+   },
+   {
+    "name": "60C72498-8EEE-3E4F-85A8-15267D6F1A6B.root",
+    "size": 92105590,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/60C72498-8EEE-3E4F-85A8-15267D6F1A6B.root"
+   },
+   {
+    "name": "6CA9C1FC-1A7C-0942-8357-FE4D2B965705.root",
+    "size": 92675340,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/6CA9C1FC-1A7C-0942-8357-FE4D2B965705.root"
+   },
+   {
+    "name": "7CD88E4D-4B52-8F46-866E-13753CDA8D01.root",
+    "size": 94153665,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/7CD88E4D-4B52-8F46-866E-13753CDA8D01.root"
+   },
+   {
+    "name": "88A0762E-496A-C645-A537-A5A1FCD2B153.root",
+    "size": 94946676,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/88A0762E-496A-C645-A537-A5A1FCD2B153.root"
+   },
+   {
+    "name": "893F45BC-F9A9-C049-B9F3-903FCF18DACA.root",
+    "size": 792239208,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/893F45BC-F9A9-C049-B9F3-903FCF18DACA.root"
+   },
+   {
+    "name": "894233BF-07D2-C342-A3DA-BFA1D50E3FE6.root",
+    "size": 698027768,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/894233BF-07D2-C342-A3DA-BFA1D50E3FE6.root"
+   },
+   {
+    "name": "8C3FDEAF-7653-9E4B-B997-44FFF5556028.root",
+    "size": 506950418,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/8C3FDEAF-7653-9E4B-B997-44FFF5556028.root"
+   },
+   {
+    "name": "8FBB52DC-F17D-5846-BC79-60E59861BF3F.root",
+    "size": 1212547483,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/8FBB52DC-F17D-5846-BC79-60E59861BF3F.root"
+   },
+   {
+    "name": "912AE3A9-AFA4-8145-B532-A85CD9156D68.root",
+    "size": 692418902,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/912AE3A9-AFA4-8145-B532-A85CD9156D68.root"
+   },
+   {
+    "name": "13076A76-A9CB-CF45-B1DC-59828CF51FE8.root",
+    "size": 96507589,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/13076A76-A9CB-CF45-B1DC-59828CF51FE8.root"
+   },
+   {
+    "name": "9B0AD290-136C-AD45-ADB1-6CEEEEDA834C.root",
+    "size": 47927110,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/9B0AD290-136C-AD45-ADB1-6CEEEEDA834C.root"
+   },
+   {
+    "name": "AC94D054-C669-8F47-9319-3A22F408DDB6.root",
+    "size": 2739114286,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/AC94D054-C669-8F47-9319-3A22F408DDB6.root"
+   },
+   {
+    "name": "D6F4639B-D42E-A24C-930C-E3D06D526229.root",
+    "size": 96998062,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/D6F4639B-D42E-A24C-930C-E3D06D526229.root"
+   },
+   {
+    "name": "F2DB1CCB-A8FB-DC40-8A73-928AA697F3A4.root",
+    "size": 820321753,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/F2DB1CCB-A8FB-DC40-8A73-928AA697F3A4.root"
+   },
+   {
+    "name": "FE5FE219-73E8-C241-A0DE-3882C4A7345D.root",
+    "size": 285785268,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/FE5FE219-73E8-C241-A0DE-3882C4A7345D.root"
+   },
+   {
+    "name": "4BF9F21A-EABB-E544-8711-392DCF9ADB03.root",
+    "size": 552425005,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/4BF9F21A-EABB-E544-8711-392DCF9ADB03.root"
+   },
+   {
+    "name": "4D4773C1-A0D4-1F48-BE11-20636FECB554.root",
+    "size": 598815617,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/4D4773C1-A0D4-1F48-BE11-20636FECB554.root"
+   },
+   {
+    "name": "4DCEA957-D74C-714E-B6A3-AC8635EDA253.root",
+    "size": 2077877184,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/4DCEA957-D74C-714E-B6A3-AC8635EDA253.root"
+   },
+   {
+    "name": "4E7A7D44-34B1-394B-B052-D36E83279076.root",
+    "size": 180306624,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/4E7A7D44-34B1-394B-B052-D36E83279076.root"
+   },
+   {
+    "name": "511C1C0D-1504-8941-B64B-94C0DC710A39.root",
+    "size": 273721075,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/511C1C0D-1504-8941-B64B-94C0DC710A39.root"
+   },
+   {
+    "name": "52684405-D7C2-1B49-8441-4122B13A42BD.root",
+    "size": 2248042906,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/52684405-D7C2-1B49-8441-4122B13A42BD.root"
+   },
+   {
+    "name": "56F724E7-F331-CB48-A609-DFB68CEFEA72.root",
+    "size": 95822683,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2550000/56F724E7-F331-CB48-A609-DFB68CEFEA72.root"
+   }
+  ]
+ },
+ {
+  "recid": 36638,
+  "title": "ggZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8",
+  "mode": "ggZH",
+  "mS": 15,
+  "ctau_mm": 100.0,
+  "availability": "partial",
+  "availability_details": {
+   "on demand": 5,
+   "online": 1
+  },
+  "events": 25000,
+  "size": 1824941364,
+  "n_files": 6,
+  "files": [
+   {
+    "name": "397DBCB9-F0B7-724A-BAB2-A7C58AC92CDC.root",
+    "size": 63361113,
+    "availability": "online",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/397DBCB9-F0B7-724A-BAB2-A7C58AC92CDC.root"
+   },
+   {
+    "name": "51F5A137-6693-A142-93A2-90A5C45F2CD8.root",
+    "size": 31931119,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/51F5A137-6693-A142-93A2-90A5C45F2CD8.root"
+   },
+   {
+    "name": "634DB69D-BF56-E245-8C58-48F80518B7D5.root",
+    "size": 63916147,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/634DB69D-BF56-E245-8C58-48F80518B7D5.root"
+   },
+   {
+    "name": "6BB6F262-F300-B04A-AEDB-227F492A5B3F.root",
+    "size": 63962894,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/6BB6F262-F300-B04A-AEDB-227F492A5B3F.root"
+   },
+   {
+    "name": "B40F05C5-3F5A-C548-8D6B-47E2F6A76A9D.root",
+    "size": 1538480544,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/B40F05C5-3F5A-C548-8D6B-47E2F6A76A9D.root"
+   },
+   {
+    "name": "CEFFE284-0340-444D-AC4C-811E808D9FAD.root",
+    "size": 63289547,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggZH_HToSSTobbbb_ZToLL_MH-125_MS-15_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/CEFFE284-0340-444D-AC4C-811E808D9FAD.root"
+   }
+  ]
+ },
+ {
+  "recid": 70206,
+  "title": "WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8",
+  "mode": "WminusH",
+  "mS": 40,
+  "ctau_mm": 10.0,
+  "availability": "partial",
+  "availability_details": {
+   "on demand": 15,
+   "online": 1
+  },
+  "events": 24998,
+  "size": 1531080279,
+  "n_files": 16,
+  "files": [
+   {
+    "name": "07F52ECD-460A-2548-9B82-2AA88EFD9DDD.root",
+    "size": 137238176,
+    "availability": "online",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/07F52ECD-460A-2548-9B82-2AA88EFD9DDD.root"
+   },
+   {
+    "name": "3542EFB2-7D0A-EA4C-B8BE-99A0CEF44547.root",
+    "size": 46824293,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/3542EFB2-7D0A-EA4C-B8BE-99A0CEF44547.root"
+   },
+   {
+    "name": "D0F6504D-5A26-7140-A430-0A3C79C94C2F.root",
+    "size": 182622293,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/D0F6504D-5A26-7140-A430-0A3C79C94C2F.root"
+   },
+   {
+    "name": "D1F5118D-036F-0946-827B-7C214BDB5A7A.root",
+    "size": 47162974,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/D1F5118D-036F-0946-827B-7C214BDB5A7A.root"
+   },
+   {
+    "name": "D277BFBC-43E1-224D-A15D-575902A64BDA.root",
+    "size": 15390836,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/D277BFBC-43E1-224D-A15D-575902A64BDA.root"
+   },
+   {
+    "name": "D2C35E21-2309-0D48-BE0B-B92F7DE86FE6.root",
+    "size": 450640618,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/D2C35E21-2309-0D48-BE0B-B92F7DE86FE6.root"
+   },
+   {
+    "name": "EC48C50B-6B99-BA40-91FB-BD997E756C43.root",
+    "size": 91918106,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/EC48C50B-6B99-BA40-91FB-BD997E756C43.root"
+   },
+   {
+    "name": "EEE5DE35-FA52-194E-9D32-8F5A24F28482.root",
+    "size": 92110214,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/EEE5DE35-FA52-194E-9D32-8F5A24F28482.root"
+   },
+   {
+    "name": "6E7CB176-4E02-0448-84DC-BC21EF74F235.root",
+    "size": 47080651,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/6E7CB176-4E02-0448-84DC-BC21EF74F235.root"
+   },
+   {
+    "name": "7839337C-AB23-8145-B065-F63FCF27ECCE.root",
+    "size": 47206315,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/7839337C-AB23-8145-B065-F63FCF27ECCE.root"
+   },
+   {
+    "name": "7C2F4E46-5D3B-8142-B38A-ED90AA10A92B.root",
+    "size": 47293180,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/7C2F4E46-5D3B-8142-B38A-ED90AA10A92B.root"
+   },
+   {
+    "name": "7D88DBFE-38C9-394A-92EB-AB29943E18FD.root",
+    "size": 47328645,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/7D88DBFE-38C9-394A-92EB-AB29943E18FD.root"
+   },
+   {
+    "name": "A0A239D6-5D8B-924F-ABAE-126B7EFFBDA7.root",
+    "size": 92074333,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/A0A239D6-5D8B-924F-ABAE-126B7EFFBDA7.root"
+   },
+   {
+    "name": "B1D9B5AF-F795-734A-A4D5-5B06F8903570.root",
+    "size": 92200867,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/B1D9B5AF-F795-734A-A4D5-5B06F8903570.root"
+   },
+   {
+    "name": "BF8E3862-45DD-384C-9912-FD28AB3845E2.root",
+    "size": 46941730,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/BF8E3862-45DD-384C-9912-FD28AB3845E2.root"
+   },
+   {
+    "name": "CE470A69-05F0-A046-A0AB-9614DCA32D60.root",
+    "size": 47047048,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/CE470A69-05F0-A046-A0AB-9614DCA32D60.root"
+   }
+  ]
+ },
+ {
+  "recid": 71052,
+  "title": "WplusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8",
+  "mode": "WplusH",
+  "mS": 40,
+  "ctau_mm": 10.0,
+  "availability": "partial",
+  "availability_details": {
+   "on demand": 14,
+   "online": 1
+  },
+  "events": 24191,
+  "size": 1493258646,
+  "n_files": 15,
+  "files": [
+   {
+    "name": "0BDD6AA0-A988-AE4B-AD4E-8DDB0E372E27.root",
+    "size": 245574937,
+    "availability": "online",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WplusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/0BDD6AA0-A988-AE4B-AD4E-8DDB0E372E27.root"
+   },
+   {
+    "name": "11A0DE56-C3C3-4A49-B66C-F4EB9AEABB85.root",
+    "size": 197126175,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WplusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/11A0DE56-C3C3-4A49-B66C-F4EB9AEABB85.root"
+   },
+   {
+    "name": "9B02C285-3411-4445-8F1E-E9EB7D1A4ED8.root",
+    "size": 50746996,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WplusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/9B02C285-3411-4445-8F1E-E9EB7D1A4ED8.root"
+   },
+   {
+    "name": "9BFE0FC8-BEF1-3146-A489-7FA06D96A2F7.root",
+    "size": 51953452,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WplusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/9BFE0FC8-BEF1-3146-A489-7FA06D96A2F7.root"
+   },
+   {
+    "name": "B552A22C-3408-2043-8803-5DFB98549DA3.root",
+    "size": 50985383,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WplusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/B552A22C-3408-2043-8803-5DFB98549DA3.root"
+   },
+   {
+    "name": "CC4EE082-E976-4044-B537-1F3DF55A4E17.root",
+    "size": 47854227,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WplusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/CC4EE082-E976-4044-B537-1F3DF55A4E17.root"
+   },
+   {
+    "name": "EEA64DED-7754-B545-82BD-CF3BA26D9C78.root",
+    "size": 147931723,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WplusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/EEA64DED-7754-B545-82BD-CF3BA26D9C78.root"
+   },
+   {
+    "name": "1F448FF6-D298-144A-B7EA-B9CEB9AF4301.root",
+    "size": 50234923,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WplusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/1F448FF6-D298-144A-B7EA-B9CEB9AF4301.root"
+   },
+   {
+    "name": "25898C6E-E0E2-4E49-A357-239C7821DC0A.root",
+    "size": 51478755,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WplusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/25898C6E-E0E2-4E49-A357-239C7821DC0A.root"
+   },
+   {
+    "name": "3668598B-340C-394B-822F-4FFE5BAF77FC.root",
+    "size": 51290468,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WplusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/3668598B-340C-394B-822F-4FFE5BAF77FC.root"
+   },
+   {
+    "name": "3C4F1231-9B6A-384C-9734-CF3B53888311.root",
+    "size": 100325375,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WplusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/3C4F1231-9B6A-384C-9734-CF3B53888311.root"
+   },
+   {
+    "name": "42AA1B4D-1EC5-A545-8CB1-2F9D39395675.root",
+    "size": 100039755,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WplusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/42AA1B4D-1EC5-A545-8CB1-2F9D39395675.root"
+   },
+   {
+    "name": "4E512669-CF63-DA42-998D-FDEC3A74D626.root",
+    "size": 148107643,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WplusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/4E512669-CF63-DA42-998D-FDEC3A74D626.root"
+   },
+   {
+    "name": "54C93A14-CC9A-464C-A097-4A863A893300.root",
+    "size": 148798849,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WplusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/54C93A14-CC9A-464C-A097-4A863A893300.root"
+   },
+   {
+    "name": "871771A8-D1BB-5E45-AB94-C404AD7F0302.root",
+    "size": 50809985,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WplusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/871771A8-D1BB-5E45-AB94-C404AD7F0302.root"
+   }
+  ]
+ },
+ {
+  "recid": 74177,
+  "title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8",
+  "mode": "ZH",
+  "mS": 40,
+  "ctau_mm": 10.0,
+  "availability": "requested",
+  "availability_details": {
+   "on demand": 22,
+   "online": 1
+  },
+  "events": 49999,
+  "size": 3423111314,
+  "n_files": 23,
+  "files": [
+   {
+    "name": "07462B7B-9082-2C48-AFA3-E9576B169581.root",
+    "size": 245065156,
+    "availability": "online",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/07462B7B-9082-2C48-AFA3-E9576B169581.root"
+   },
+   {
+    "name": "31E78D97-59B1-B045-9B07-6BBC7165E7BD.root",
+    "size": 50401675,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/31E78D97-59B1-B045-9B07-6BBC7165E7BD.root"
+   },
+   {
+    "name": "BA45FA5F-41F3-9142-8A96-181D39C7C609.root",
+    "size": 51735716,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/BA45FA5F-41F3-9142-8A96-181D39C7C609.root"
+   },
+   {
+    "name": "C3A9A00E-21EC-6E42-97D4-5253CD18656C.root",
+    "size": 98607230,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/C3A9A00E-21EC-6E42-97D4-5253CD18656C.root"
+   },
+   {
+    "name": "D0182CFF-1BB8-2046-84EB-37769BC9562D.root",
+    "size": 98533625,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/D0182CFF-1BB8-2046-84EB-37769BC9562D.root"
+   },
+   {
+    "name": "DBBB4DED-12E3-014D-8407-29A87C5690AC.root",
+    "size": 195791656,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/DBBB4DED-12E3-014D-8407-29A87C5690AC.root"
+   },
+   {
+    "name": "F9DDF849-9A3C-CE41-9C7F-D0E00A1ACF6E.root",
+    "size": 244240422,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/F9DDF849-9A3C-CE41-9C7F-D0E00A1ACF6E.root"
+   },
+   {
+    "name": "FAB9BB71-33A9-2842-BD75-5C5E36CB8F59.root",
+    "size": 77123208,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/FAB9BB71-33A9-2842-BD75-5C5E36CB8F59.root"
+   },
+   {
+    "name": "57FB8259-66B9-5C4B-BD2C-1CE6171089CA.root",
+    "size": 50148521,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/57FB8259-66B9-5C4B-BD2C-1CE6171089CA.root"
+   },
+   {
+    "name": "7B6BB188-6076-794D-8A90-7DB529A18038.root",
+    "size": 51266509,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/7B6BB188-6076-794D-8A90-7DB529A18038.root"
+   },
+   {
+    "name": "7C662FA1-F40B-1145-B93B-275DC79DD1FE.root",
+    "size": 51099442,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/7C662FA1-F40B-1145-B93B-275DC79DD1FE.root"
+   },
+   {
+    "name": "903248AE-CBF0-EB45-ABAD-C0CDC259BC0A.root",
+    "size": 50779738,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/903248AE-CBF0-EB45-ABAD-C0CDC259BC0A.root"
+   },
+   {
+    "name": "903E694D-9526-5F40-AB3E-96580F068786.root",
+    "size": 195528584,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/903E694D-9526-5F40-AB3E-96580F068786.root"
+   },
+   {
+    "name": "9961DAF7-2F4E-584E-8D1A-0FD5A5BC9C5A.root",
+    "size": 98902696,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/9961DAF7-2F4E-584E-8D1A-0FD5A5BC9C5A.root"
+   },
+   {
+    "name": "9CCECD61-E208-A44B-AC01-76847DC5F8D9.root",
+    "size": 50886357,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/9CCECD61-E208-A44B-AC01-76847DC5F8D9.root"
+   },
+   {
+    "name": "AB1FCF3C-EFA3-864D-B041-D13ACEEB3DE2.root",
+    "size": 197513845,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2530000/AB1FCF3C-EFA3-864D-B041-D13ACEEB3DE2.root"
+   },
+   {
+    "name": "06016FA1-8653-864B-AE49-3150D06AC78F.root",
+    "size": 971837617,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/06016FA1-8653-864B-AE49-3150D06AC78F.root"
+   },
+   {
+    "name": "6919137F-F27D-654F-AA0D-07F1F8DE3CD8.root",
+    "size": 147093703,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/6919137F-F27D-654F-AA0D-07F1F8DE3CD8.root"
+   },
+   {
+    "name": "8F31A8CE-B189-184C-891C-E9E54255ADFD.root",
+    "size": 51234822,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/8F31A8CE-B189-184C-891C-E9E54255ADFD.root"
+   },
+   {
+    "name": "A56866F5-8BE2-ED4D-B89A-E2A30686D0B2.root",
+    "size": 244607206,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/A56866F5-8BE2-ED4D-B89A-E2A30686D0B2.root"
+   },
+   {
+    "name": "A8D86746-C105-5C47-A289-A2F45821CAD9.root",
+    "size": 99198840,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/A8D86746-C105-5C47-A289-A2F45821CAD9.root"
+   },
+   {
+    "name": "D303C92E-AA3A-D546-A9BA-C2AD93D5E78C.root",
+    "size": 50585437,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/D303C92E-AA3A-D546-A9BA-C2AD93D5E78C.root"
+   },
+   {
+    "name": "E62D8577-10A2-914F-8557-DC6F0F861920.root",
+    "size": 50929309,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/E62D8577-10A2-914F-8557-DC6F0F861920.root"
+   }
+  ]
+ },
+ {
+  "recid": 36239,
+  "title": "ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8",
+  "mode": "ggH",
+  "mS": 40,
+  "ctau_mm": 10.0,
+  "availability": "requested",
+  "availability_details": {
+   "on demand": 40,
+   "online": 1
+  },
+  "events": 268402,
+  "size": 17121701647,
+  "n_files": 41,
+  "files": [
+   {
+    "name": "02176AFD-E95C-C04B-8C04-A44A712AF6F7.root",
+    "size": 503421057,
+    "availability": "online",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/02176AFD-E95C-C04B-8C04-A44A712AF6F7.root"
+   },
+   {
+    "name": "041AEE86-FFAC-3042-9452-D7AF66BD5B1F.root",
+    "size": 387966998,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/041AEE86-FFAC-3042-9452-D7AF66BD5B1F.root"
+   },
+   {
+    "name": "46EBA01F-E255-8F42-9CA5-02250966E267.root",
+    "size": 54717459,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/46EBA01F-E255-8F42-9CA5-02250966E267.root"
+   },
+   {
+    "name": "503EA561-62E6-344E-8F18-F11E686782F2.root",
+    "size": 105067877,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/503EA561-62E6-344E-8F18-F11E686782F2.root"
+   },
+   {
+    "name": "5387F872-3EB7-D249-9B95-CA9D2520C7CB.root",
+    "size": 102141356,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/5387F872-3EB7-D249-9B95-CA9D2520C7CB.root"
+   },
+   {
+    "name": "5B32B0BC-1107-1246-AA1D-892CE5010B3E.root",
+    "size": 155326775,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/5B32B0BC-1107-1246-AA1D-892CE5010B3E.root"
+   },
+   {
+    "name": "5EF9CF45-C863-2F42-8C7A-9CDB738B2CE0.root",
+    "size": 49500186,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/5EF9CF45-C863-2F42-8C7A-9CDB738B2CE0.root"
+   },
+   {
+    "name": "5F78D132-2382-B745-9246-95C27AEE7FAE.root",
+    "size": 101668154,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/5F78D132-2382-B745-9246-95C27AEE7FAE.root"
+   },
+   {
+    "name": "67D82E98-6011-854A-9599-74F9AC0D255B.root",
+    "size": 249810901,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/67D82E98-6011-854A-9599-74F9AC0D255B.root"
+   },
+   {
+    "name": "71999E9D-36EE-4F48-AA76-47EEB808D10A.root",
+    "size": 52633837,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/71999E9D-36EE-4F48-AA76-47EEB808D10A.root"
+   },
+   {
+    "name": "723C83D0-976D-194E-BF60-BBDC58A2EE5E.root",
+    "size": 200349668,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/723C83D0-976D-194E-BF60-BBDC58A2EE5E.root"
+   },
+   {
+    "name": "787CE217-D87B-0841-B86A-DB586EC842E6.root",
+    "size": 53787564,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/787CE217-D87B-0841-B86A-DB586EC842E6.root"
+   },
+   {
+    "name": "05FA35D5-0B9A-9E41-94C1-0DFBBBD7B68B.root",
+    "size": 202688643,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/05FA35D5-0B9A-9E41-94C1-0DFBBBD7B68B.root"
+   },
+   {
+    "name": "8691B085-A586-674F-B2D4-326B5BCC0C9B.root",
+    "size": 337226247,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/8691B085-A586-674F-B2D4-326B5BCC0C9B.root"
+   },
+   {
+    "name": "99F35ADD-27B7-F04F-9D84-0C24612431CD.root",
+    "size": 52735244,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/99F35ADD-27B7-F04F-9D84-0C24612431CD.root"
+   },
+   {
+    "name": "A07052B7-0A80-154C-8910-0804488F8E5A.root",
+    "size": 98998700,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/A07052B7-0A80-154C-8910-0804488F8E5A.root"
+   },
+   {
+    "name": "ABAAD87A-7E22-F445-8985-2CE88A55EA66.root",
+    "size": 393059477,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/ABAAD87A-7E22-F445-8985-2CE88A55EA66.root"
+   },
+   {
+    "name": "ABAD9A55-C459-E040-8F3C-C6D9F1760B66.root",
+    "size": 205131285,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/ABAD9A55-C459-E040-8F3C-C6D9F1760B66.root"
+   },
+   {
+    "name": "BA03A0FC-3D4A-0F41-BE92-530B07AFEADB.root",
+    "size": 104936585,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/BA03A0FC-3D4A-0F41-BE92-530B07AFEADB.root"
+   },
+   {
+    "name": "BBF6DAB4-49BA-4C49-B21F-B5AD5255E596.root",
+    "size": 645805171,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/BBF6DAB4-49BA-4C49-B21F-B5AD5255E596.root"
+   },
+   {
+    "name": "BCDEBACA-0F39-7547-B394-9A443CFA9A19.root",
+    "size": 51847652,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/BCDEBACA-0F39-7547-B394-9A443CFA9A19.root"
+   },
+   {
+    "name": "C37632A0-2CB5-894E-999C-10B92FC2D535.root",
+    "size": 54198757,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/C37632A0-2CB5-894E-999C-10B92FC2D535.root"
+   },
+   {
+    "name": "C68F85FD-52BC-B34C-9D19-518D3A20343C.root",
+    "size": 794998188,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/C68F85FD-52BC-B34C-9D19-518D3A20343C.root"
+   },
+   {
+    "name": "0A1F621E-3A33-4D4B-9574-EE29C9E23222.root",
+    "size": 2123051058,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/0A1F621E-3A33-4D4B-9574-EE29C9E23222.root"
+   },
+   {
+    "name": "C9B9B2C1-7702-F549-BC08-9C3ADDE0478C.root",
+    "size": 48984520,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/C9B9B2C1-7702-F549-BC08-9C3ADDE0478C.root"
+   },
+   {
+    "name": "D192C1FE-2A0C-CA41-B725-90FC2F786452.root",
+    "size": 101825036,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/D192C1FE-2A0C-CA41-B725-90FC2F786452.root"
+   },
+   {
+    "name": "D881EE68-F462-4849-833D-635462EF3239.root",
+    "size": 53593482,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/D881EE68-F462-4849-833D-635462EF3239.root"
+   },
+   {
+    "name": "DDB3B3BE-F994-D442-BFB4-7A6AD763EDFC.root",
+    "size": 991804483,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/DDB3B3BE-F994-D442-BFB4-7A6AD763EDFC.root"
+   },
+   {
+    "name": "DEF78F99-A8C0-8543-A4AA-5D7B1B0CA7FE.root",
+    "size": 248759244,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/DEF78F99-A8C0-8543-A4AA-5D7B1B0CA7FE.root"
+   },
+   {
+    "name": "E7873642-AF38-7C49-98CF-829FC2A4993F.root",
+    "size": 2259010431,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/E7873642-AF38-7C49-98CF-829FC2A4993F.root"
+   },
+   {
+    "name": "F003B92D-CA17-2E4C-B914-504CDE7F0EAF.root",
+    "size": 394546141,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/F003B92D-CA17-2E4C-B914-504CDE7F0EAF.root"
+   },
+   {
+    "name": "F4D0A54E-492F-CE45-922E-726A60A37244.root",
+    "size": 200589670,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/F4D0A54E-492F-CE45-922E-726A60A37244.root"
+   },
+   {
+    "name": "F9642470-B6CB-E24F-B245-A702DA670F76.root",
+    "size": 102149146,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/F9642470-B6CB-E24F-B245-A702DA670F76.root"
+   },
+   {
+    "name": "F9AFB108-462C-154A-954A-BFD60CA7586E.root",
+    "size": 54976517,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/F9AFB108-462C-154A-954A-BFD60CA7586E.root"
+   },
+   {
+    "name": "0A553434-FD14-1D4C-823D-F625E4C6A96C.root",
+    "size": 1974272169,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/0A553434-FD14-1D4C-823D-F625E4C6A96C.root"
+   },
+   {
+    "name": "10D3E2B0-EDC2-F04F-8113-393F288DAC28.root",
+    "size": 205407254,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/10D3E2B0-EDC2-F04F-8113-393F288DAC28.root"
+   },
+   {
+    "name": "2BF26127-389F-0B42-867C-803AF26BEB78.root",
+    "size": 935204450,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/2BF26127-389F-0B42-867C-803AF26BEB78.root"
+   },
+   {
+    "name": "2C9FBB36-51B5-534A-9381-A6B81921D83F.root",
+    "size": 50527575,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/2C9FBB36-51B5-534A-9381-A6B81921D83F.root"
+   },
+   {
+    "name": "2F4AF728-7738-2944-AC64-5C643C53E76A.root",
+    "size": 705693522,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/2F4AF728-7738-2944-AC64-5C643C53E76A.root"
+   },
+   {
+    "name": "46E61ACB-B213-6A4A-8AAE-B4D4936E8E1B.root",
+    "size": 1529337164,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/46E61ACB-B213-6A4A-8AAE-B4D4936E8E1B.root"
+   },
+   {
+    "name": "D709B742-43EC-1243-9199-9134835BBD61.root",
+    "size": 183952004,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/410000/D709B742-43EC-1243-9199-9134835BBD61.root"
+   }
+  ]
+ },
+ {
+  "recid": 36664,
+  "title": "ggZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8",
+  "mode": "ggZH",
+  "mS": 40,
+  "ctau_mm": 10.0,
+  "availability": "partial",
+  "availability_details": {
+   "on demand": 18,
+   "online": 1
+  },
+  "events": 25000,
+  "size": 1944633522,
+  "n_files": 19,
+  "files": [
+   {
+    "name": "37E3AA1F-7762-614A-AA99-14B40B6BDD04.root",
+    "size": 134399802,
+    "availability": "online",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2820000/37E3AA1F-7762-614A-AA99-14B40B6BDD04.root"
+   },
+   {
+    "name": "077095D5-8EEE-1349-ACF3-DF58E4EE114F.root",
+    "size": 134221552,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/077095D5-8EEE-1349-ACF3-DF58E4EE114F.root"
+   },
+   {
+    "name": "0A7AAFA2-6320-0643-8EE6-08E8411FF110.root",
+    "size": 68729878,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/0A7AAFA2-6320-0643-8EE6-08E8411FF110.root"
+   },
+   {
+    "name": "81798BD9-0FE3-6845-AD4E-7694097EA29D.root",
+    "size": 68061503,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/81798BD9-0FE3-6845-AD4E-7694097EA29D.root"
+   },
+   {
+    "name": "83EF0C95-261A-7148-B4DD-AF914DFB24F0.root",
+    "size": 68956532,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/83EF0C95-261A-7148-B4DD-AF914DFB24F0.root"
+   },
+   {
+    "name": "96C73894-169D-1D45-BC6B-5C28C0A09BC2.root",
+    "size": 133871145,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/96C73894-169D-1D45-BC6B-5C28C0A09BC2.root"
+   },
+   {
+    "name": "B5550773-17BD-C342-A6EE-6562A578C56E.root",
+    "size": 134088330,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/B5550773-17BD-C342-A6EE-6562A578C56E.root"
+   },
+   {
+    "name": "BE1AE09F-DCB3-6740-84A0-E97B7DD0D97C.root",
+    "size": 67507629,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/BE1AE09F-DCB3-6740-84A0-E97B7DD0D97C.root"
+   },
+   {
+    "name": "D73E7AA9-95EA-9E48-BC79-9A5163D55F66.root",
+    "size": 68465131,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/D73E7AA9-95EA-9E48-BC79-9A5163D55F66.root"
+   },
+   {
+    "name": "E62AEDC1-7DF5-4C4F-9404-34D8C666FFA8.root",
+    "size": 67840639,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/E62AEDC1-7DF5-4C4F-9404-34D8C666FFA8.root"
+   },
+   {
+    "name": "E9211A08-6EAB-1847-A8A6-F3598F634AD7.root",
+    "size": 68528487,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/E9211A08-6EAB-1847-A8A6-F3598F634AD7.root"
+   },
+   {
+    "name": "17216AD4-5E29-0A41-9203-488F4EEBB0F9.root",
+    "size": 121731218,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/17216AD4-5E29-0A41-9203-488F4EEBB0F9.root"
+   },
+   {
+    "name": "180E14B1-7DED-3141-BD5A-CC1CE6983E45.root",
+    "size": 266708539,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/180E14B1-7DED-3141-BD5A-CC1CE6983E45.root"
+   },
+   {
+    "name": "227AE363-2794-3145-BA54-5783F6334439.root",
+    "size": 68577455,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/227AE363-2794-3145-BA54-5783F6334439.root"
+   },
+   {
+    "name": "2B16CA02-7CEB-B84F-9EFC-169677EB0FAA.root",
+    "size": 67950015,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/2B16CA02-7CEB-B84F-9EFC-169677EB0FAA.root"
+   },
+   {
+    "name": "2D9FF8C1-6504-104A-89AA-122D7E25FA71.root",
+    "size": 68211609,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/2D9FF8C1-6504-104A-89AA-122D7E25FA71.root"
+   },
+   {
+    "name": "366D325C-8294-224B-BFF9-A7A88C73460B.root",
+    "size": 134028637,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/366D325C-8294-224B-BFF9-A7A88C73460B.root"
+   },
+   {
+    "name": "6EB6842F-58AA-4746-86E8-52EB28CA61FE.root",
+    "size": 134550395,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/6EB6842F-58AA-4746-86E8-52EB28CA61FE.root"
+   },
+   {
+    "name": "72EB2915-6ED5-C64D-B2DF-86E6C7FEE71E.root",
+    "size": 68205026,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-10_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/72EB2915-6ED5-C64D-B2DF-86E6C7FEE71E.root"
+   }
+  ]
+ },
+ {
+  "recid": 70204,
+  "title": "WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8",
+  "mode": "WminusH",
+  "mS": 40,
+  "ctau_mm": 100.0,
+  "availability": "partial",
+  "availability_details": {
+   "on demand": 14,
+   "online": 1
+  },
+  "events": 24998,
+  "size": 1483447458,
+  "n_files": 15,
+  "files": [
+   {
+    "name": "1C618555-A297-B04F-9E01-1917F9A39651.root",
+    "size": 393248525,
+    "availability": "online",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/1C618555-A297-B04F-9E01-1917F9A39651.root"
+   },
+   {
+    "name": "224B7DE3-390D-A844-BB4B-F77B37D278BA.root",
+    "size": 13093074,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/224B7DE3-390D-A844-BB4B-F77B37D278BA.root"
+   },
+   {
+    "name": "CEE3C109-ABE5-D344-94CA-874995EA6C4E.root",
+    "size": 133671276,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/CEE3C109-ABE5-D344-94CA-874995EA6C4E.root"
+   },
+   {
+    "name": "E7F13D55-DF5F-034C-8CE3-1CC76D10950D.root",
+    "size": 46261259,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/E7F13D55-DF5F-034C-8CE3-1CC76D10950D.root"
+   },
+   {
+    "name": "F0DB012F-8A92-1948-A83C-C354FD945407.root",
+    "size": 45974953,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/F0DB012F-8A92-1948-A83C-C354FD945407.root"
+   },
+   {
+    "name": "F904D442-1759-634C-A5B5-D7B68D361BD1.root",
+    "size": 46104414,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/F904D442-1759-634C-A5B5-D7B68D361BD1.root"
+   },
+   {
+    "name": "F905C926-BE8B-A542-BC49-A311C646CF08.root",
+    "size": 132637427,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/F905C926-BE8B-A542-BC49-A311C646CF08.root"
+   },
+   {
+    "name": "389A48F6-05DE-784C-8B41-9108FD838CBC.root",
+    "size": 90048245,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/389A48F6-05DE-784C-8B41-9108FD838CBC.root"
+   },
+   {
+    "name": "3F9AF45B-44E2-2C48-B226-A049EC6719A3.root",
+    "size": 90297493,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/3F9AF45B-44E2-2C48-B226-A049EC6719A3.root"
+   },
+   {
+    "name": "49B09A7B-D8C2-4F46-BEB7-86B7E066E6A8.root",
+    "size": 45866546,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/49B09A7B-D8C2-4F46-BEB7-86B7E066E6A8.root"
+   },
+   {
+    "name": "5F418A06-D966-5C48-8DC8-1A5A75BBA91D.root",
+    "size": 219767907,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/5F418A06-D966-5C48-8DC8-1A5A75BBA91D.root"
+   },
+   {
+    "name": "6936D4B9-6E64-A148-9CFF-0B7B82DED37A.root",
+    "size": 45807817,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/6936D4B9-6E64-A148-9CFF-0B7B82DED37A.root"
+   },
+   {
+    "name": "6D55AAF5-54BE-9747-AC93-49234D2D79AA.root",
+    "size": 45421100,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/6D55AAF5-54BE-9747-AC93-49234D2D79AA.root"
+   },
+   {
+    "name": "88F14E8D-1EF9-9341-9004-4B306CDFA1CA.root",
+    "size": 89308092,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/88F14E8D-1EF9-9341-9004-4B306CDFA1CA.root"
+   },
+   {
+    "name": "A495FDD7-4651-A042-BF12-AE6AA4DF7907.root",
+    "size": 45939330,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WminusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/A495FDD7-4651-A042-BF12-AE6AA4DF7907.root"
+   }
+  ]
+ },
+ {
+  "recid": 71050,
+  "title": "WplusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8",
+  "mode": "WplusH",
+  "mS": 40,
+  "ctau_mm": 100.0,
+  "availability": "partial",
+  "availability_details": {
+   "on demand": 5,
+   "online": 1
+  },
+  "events": 24997,
+  "size": 1476020751,
+  "n_files": 6,
+  "files": [
+   {
+    "name": "2D3E2DC8-61D0-334F-911B-8E9B0E972A62.root",
+    "size": 46475429,
+    "availability": "online",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WplusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2820000/2D3E2DC8-61D0-334F-911B-8E9B0E972A62.root"
+   },
+   {
+    "name": "39F9E5DA-262F-5742-84CD-0CC11714CDC7.root",
+    "size": 46531189,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WplusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2820000/39F9E5DA-262F-5742-84CD-0CC11714CDC7.root"
+   },
+   {
+    "name": "428F81C8-9919-4540-86A7-82DB3B30DBED.root",
+    "size": 186483291,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WplusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2820000/428F81C8-9919-4540-86A7-82DB3B30DBED.root"
+   },
+   {
+    "name": "87DAECE2-90ED-824A-9E1B-C975275E6641.root",
+    "size": 661296087,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WplusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2820000/87DAECE2-90ED-824A-9E1B-C975275E6641.root"
+   },
+   {
+    "name": "D5ABCCEE-D6E5-3E41-8AFE-FB42F6799FF8.root",
+    "size": 135183740,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WplusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2820000/D5ABCCEE-D6E5-3E41-8AFE-FB42F6799FF8.root"
+   },
+   {
+    "name": "F67FA009-F30F-1943-A8B8-583637447BEB.root",
+    "size": 400051015,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/WplusH_HToSSTobbbb_WToLNu_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/2820000/F67FA009-F30F-1943-A8B8-583637447BEB.root"
+   }
+  ]
+ },
+ {
+  "recid": 74175,
+  "title": "ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8",
+  "mode": "ZH",
+  "mS": 40,
+  "ctau_mm": 100.0,
+  "availability": "requested",
+  "availability_details": {
+   "on demand": 25,
+   "online": 1
+  },
+  "events": 50000,
+  "size": 3346122939,
+  "n_files": 26,
+  "files": [
+   {
+    "name": "00104A90-FA13-7D49-9993-1AA112E5B389.root",
+    "size": 45881733,
+    "availability": "online",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/50000/00104A90-FA13-7D49-9993-1AA112E5B389.root"
+   },
+   {
+    "name": "00E6852A-DF8F-4744-B8ED-C2C4506FB3E9.root",
+    "size": 45480715,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/50000/00E6852A-DF8F-4744-B8ED-C2C4506FB3E9.root"
+   },
+   {
+    "name": "5617A53B-637B-2049-8C39-D9F1C4953E5E.root",
+    "size": 45628600,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/50000/5617A53B-637B-2049-8C39-D9F1C4953E5E.root"
+   },
+   {
+    "name": "5DFA9FEF-DA8F-EE4B-B9C2-713A86F9E3E4.root",
+    "size": 132768523,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/50000/5DFA9FEF-DA8F-EE4B-B9C2-713A86F9E3E4.root"
+   },
+   {
+    "name": "7648A329-3E76-1D47-A1AD-D1C41B685380.root",
+    "size": 132918804,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/50000/7648A329-3E76-1D47-A1AD-D1C41B685380.root"
+   },
+   {
+    "name": "7AA0465D-4F3F-8049-92D5-882221F6D6D2.root",
+    "size": 46201354,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/50000/7AA0465D-4F3F-8049-92D5-882221F6D6D2.root"
+   },
+   {
+    "name": "8C4DC6C2-6A92-1647-A5DD-91842A324553.root",
+    "size": 45965268,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/50000/8C4DC6C2-6A92-1647-A5DD-91842A324553.root"
+   },
+   {
+    "name": "8ECB25F1-F980-D844-8FC5-844F72E18FEB.root",
+    "size": 46489657,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/50000/8ECB25F1-F980-D844-8FC5-844F72E18FEB.root"
+   },
+   {
+    "name": "90352967-30C1-1340-8CB8-820C810B86F0.root",
+    "size": 241549996,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/50000/90352967-30C1-1340-8CB8-820C810B86F0.root"
+   },
+   {
+    "name": "9EA8C8AB-3D2B-B249-9E04-E51519CEAA84.root",
+    "size": 45538486,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/50000/9EA8C8AB-3D2B-B249-9E04-E51519CEAA84.root"
+   },
+   {
+    "name": "A3611EC4-44FD-3544-8B0A-03D5519E4811.root",
+    "size": 46335041,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/50000/A3611EC4-44FD-3544-8B0A-03D5519E4811.root"
+   },
+   {
+    "name": "BEAEEBE0-5DB7-B24E-839B-0E7E6B32E75C.root",
+    "size": 219668058,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/50000/BEAEEBE0-5DB7-B24E-839B-0E7E6B32E75C.root"
+   },
+   {
+    "name": "07B9FA72-C5DB-8643-AE91-3EA687030515.root",
+    "size": 89523006,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/50000/07B9FA72-C5DB-8643-AE91-3EA687030515.root"
+   },
+   {
+    "name": "D30EF20A-D33A-264D-9479-8F5E7E8C9676.root",
+    "size": 46374595,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/50000/D30EF20A-D33A-264D-9479-8F5E7E8C9676.root"
+   },
+   {
+    "name": "D857EAF0-5B76-6B4D-912C-37F2651F9049.root",
+    "size": 45872788,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/50000/D857EAF0-5B76-6B4D-912C-37F2651F9049.root"
+   },
+   {
+    "name": "E3439FDD-FD07-F44A-A6F0-57D573F21A78.root",
+    "size": 46431808,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/50000/E3439FDD-FD07-F44A-A6F0-57D573F21A78.root"
+   },
+   {
+    "name": "E510DFCF-BC53-2D4E-8C54-87D439108F9F.root",
+    "size": 89736154,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/50000/E510DFCF-BC53-2D4E-8C54-87D439108F9F.root"
+   },
+   {
+    "name": "F2819A69-ADB3-F04E-83B9-7BEB3CBC6EBE.root",
+    "size": 175267201,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/50000/F2819A69-ADB3-F04E-83B9-7BEB3CBC6EBE.root"
+   },
+   {
+    "name": "FD4306DF-7166-2A45-A8C4-825023C6DBB4.root",
+    "size": 436815239,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/50000/FD4306DF-7166-2A45-A8C4-825023C6DBB4.root"
+   },
+   {
+    "name": "0DB2F6C2-5B29-D743-8894-AE8211ED345E.root",
+    "size": 133336882,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/50000/0DB2F6C2-5B29-D743-8894-AE8211ED345E.root"
+   },
+   {
+    "name": "12268006-C0EE-E24B-84B8-C8B71CCEA5D6.root",
+    "size": 46077279,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/50000/12268006-C0EE-E24B-84B8-C8B71CCEA5D6.root"
+   },
+   {
+    "name": "16A0983C-0B78-A348-9E90-F552957F3800.root",
+    "size": 175388734,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/50000/16A0983C-0B78-A348-9E90-F552957F3800.root"
+   },
+   {
+    "name": "1A81106B-7FDA-4E4A-ABBF-DAA0B8CF8822.root",
+    "size": 89360513,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/50000/1A81106B-7FDA-4E4A-ABBF-DAA0B8CF8822.root"
+   },
+   {
+    "name": "22730CE5-A667-EE40-8FF0-72295143D08F.root",
+    "size": 45953749,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/50000/22730CE5-A667-EE40-8FF0-72295143D08F.root"
+   },
+   {
+    "name": "320EA456-19D7-FA4F-9A66-9093CA7BF1CB.root",
+    "size": 785696135,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/50000/320EA456-19D7-FA4F-9A66-9093CA7BF1CB.root"
+   },
+   {
+    "name": "3C0AADEF-F21A-8E46-9981-59668A5045AB.root",
+    "size": 45862621,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/50000/3C0AADEF-F21A-8E46-9981-59668A5045AB.root"
+   }
+  ]
+ },
+ {
+  "recid": 36237,
+  "title": "ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8",
+  "mode": "ggH",
+  "mS": 40,
+  "ctau_mm": 100.0,
+  "availability": "requested",
+  "availability_details": {
+   "on demand": 38,
+   "online": 1
+  },
+  "events": 269264,
+  "size": 16512011236,
+  "n_files": 39,
+  "files": [
+   {
+    "name": "09525AAB-C225-7346-A04D-84562509B674.root",
+    "size": 978186086,
+    "availability": "online",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/09525AAB-C225-7346-A04D-84562509B674.root"
+   },
+   {
+    "name": "0B153422-02A2-644E-8517-7A36D4DD4E71.root",
+    "size": 352860402,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/0B153422-02A2-644E-8517-7A36D4DD4E71.root"
+   },
+   {
+    "name": "3FBAB045-358E-3241-9419-979425F89E95.root",
+    "size": 517333194,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/3FBAB045-358E-3241-9419-979425F89E95.root"
+   },
+   {
+    "name": "49402CB0-5F8E-5A42-AB11-23C914882003.root",
+    "size": 54134797,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/49402CB0-5F8E-5A42-AB11-23C914882003.root"
+   },
+   {
+    "name": "4E43010E-756B-FC45-A698-822EA0E2CEDC.root",
+    "size": 163017701,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/4E43010E-756B-FC45-A698-822EA0E2CEDC.root"
+   },
+   {
+    "name": "4FBC184B-55A7-A14A-A12A-DFF7DD4271AB.root",
+    "size": 156301283,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/4FBC184B-55A7-A14A-A12A-DFF7DD4271AB.root"
+   },
+   {
+    "name": "5689F8EA-5168-B04A-85E7-A4C8E74F6546.root",
+    "size": 53178405,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/5689F8EA-5168-B04A-85E7-A4C8E74F6546.root"
+   },
+   {
+    "name": "58385989-9E59-0240-B980-2EA07DA64460.root",
+    "size": 151741520,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/58385989-9E59-0240-B980-2EA07DA64460.root"
+   },
+   {
+    "name": "68AF874E-3220-F644-B1CB-9EAA47C13386.root",
+    "size": 101851694,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/68AF874E-3220-F644-B1CB-9EAA47C13386.root"
+   },
+   {
+    "name": "6C23105F-6D5E-3D40-A390-19E21BE6507F.root",
+    "size": 160567563,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/6C23105F-6D5E-3D40-A390-19E21BE6507F.root"
+   },
+   {
+    "name": "79638E5A-9569-0642-BBF6-35DCCC5B1289.root",
+    "size": 360379589,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/79638E5A-9569-0642-BBF6-35DCCC5B1289.root"
+   },
+   {
+    "name": "7989E686-5A0D-CB41-81F2-F38CB46F70A7.root",
+    "size": 56187121,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/7989E686-5A0D-CB41-81F2-F38CB46F70A7.root"
+   },
+   {
+    "name": "0B311779-595B-0B4A-951C-A0E8F15F5B3D.root",
+    "size": 52721006,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/0B311779-595B-0B4A-951C-A0E8F15F5B3D.root"
+   },
+   {
+    "name": "7DA69800-9B85-2645-A571-49881BB7AED8.root",
+    "size": 2063606236,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/7DA69800-9B85-2645-A571-49881BB7AED8.root"
+   },
+   {
+    "name": "824B81D8-9708-B546-AD03-4D08C53FFD13.root",
+    "size": 1142703008,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/824B81D8-9708-B546-AD03-4D08C53FFD13.root"
+   },
+   {
+    "name": "8449174F-178C-F04B-82DC-A07B60D0C344.root",
+    "size": 213592927,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/8449174F-178C-F04B-82DC-A07B60D0C344.root"
+   },
+   {
+    "name": "8895FDE9-B5F9-E843-90BC-12198F04C4D4.root",
+    "size": 1124476651,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/8895FDE9-B5F9-E843-90BC-12198F04C4D4.root"
+   },
+   {
+    "name": "9289A723-15C2-FE46-AC88-C47C830A4EB2.root",
+    "size": 156349238,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/9289A723-15C2-FE46-AC88-C47C830A4EB2.root"
+   },
+   {
+    "name": "996075EF-2B5E-3C47-9BAB-BD4DD120931B.root",
+    "size": 306884815,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/996075EF-2B5E-3C47-9BAB-BD4DD120931B.root"
+   },
+   {
+    "name": "9E743598-F3E9-3C45-8866-5FF1EB66EB61.root",
+    "size": 51286537,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/9E743598-F3E9-3C45-8866-5FF1EB66EB61.root"
+   },
+   {
+    "name": "A3A44937-7FAC-3843-BE13-B75DF8E32B7D.root",
+    "size": 103755165,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/A3A44937-7FAC-3843-BE13-B75DF8E32B7D.root"
+   },
+   {
+    "name": "A3E9B4FF-E9D8-6449-AF1D-E05879D61363.root",
+    "size": 309221817,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/A3E9B4FF-E9D8-6449-AF1D-E05879D61363.root"
+   },
+   {
+    "name": "AE7C27AA-4BE7-D84B-B360-EDC309ACBD89.root",
+    "size": 2251791327,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/AE7C27AA-4BE7-D84B-B360-EDC309ACBD89.root"
+   },
+   {
+    "name": "0EF39E8C-CF05-BE46-B159-05EAAFB8B343.root",
+    "size": 205104487,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/0EF39E8C-CF05-BE46-B159-05EAAFB8B343.root"
+   },
+   {
+    "name": "B77B8621-AA76-BF4C-8E95-4A4B9354E533.root",
+    "size": 152500744,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/B77B8621-AA76-BF4C-8E95-4A4B9354E533.root"
+   },
+   {
+    "name": "C1C279DF-CB9F-1340-90DC-87621829FB04.root",
+    "size": 105701662,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/C1C279DF-CB9F-1340-90DC-87621829FB04.root"
+   },
+   {
+    "name": "C51C3761-9F66-F14B-9839-79F3F09E72A8.root",
+    "size": 619537515,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/C51C3761-9F66-F14B-9839-79F3F09E72A8.root"
+   },
+   {
+    "name": "D0C48BD9-2F01-754C-9019-B52E4C64AF93.root",
+    "size": 1148527711,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/D0C48BD9-2F01-754C-9019-B52E4C64AF93.root"
+   },
+   {
+    "name": "D4064C1D-D512-A042-8B13-6869554045FC.root",
+    "size": 157815272,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/D4064C1D-D512-A042-8B13-6869554045FC.root"
+   },
+   {
+    "name": "EF1F3945-949E-F34B-BCB4-A012E0979E1D.root",
+    "size": 53228151,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/EF1F3945-949E-F34B-BCB4-A012E0979E1D.root"
+   },
+   {
+    "name": "F97B10CA-DD0A-2548-A757-03E27FA8ECE9.root",
+    "size": 49484456,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/F97B10CA-DD0A-2548-A757-03E27FA8ECE9.root"
+   },
+   {
+    "name": "FC02D332-BB6B-0748-BAAE-05EC71F761BD.root",
+    "size": 155079637,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/FC02D332-BB6B-0748-BAAE-05EC71F761BD.root"
+   },
+   {
+    "name": "1AD754AA-3EF1-8A4C-945B-2170FC3242BA.root",
+    "size": 310840918,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/1AD754AA-3EF1-8A4C-945B-2170FC3242BA.root"
+   },
+   {
+    "name": "1C73E12C-6C7E-B741-BED0-4C484EA30547.root",
+    "size": 53533354,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/1C73E12C-6C7E-B741-BED0-4C484EA30547.root"
+   },
+   {
+    "name": "280CE161-D37F-924C-B5F6-2CDC494C70A7.root",
+    "size": 1015090073,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/280CE161-D37F-924C-B5F6-2CDC494C70A7.root"
+   },
+   {
+    "name": "29AD1EE3-163A-7D43-84FE-610BD3268E93.root",
+    "size": 362989004,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/29AD1EE3-163A-7D43-84FE-610BD3268E93.root"
+   },
+   {
+    "name": "2DA7E230-6C90-BE40-AC76-59F406B91288.root",
+    "size": 309734449,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/2DA7E230-6C90-BE40-AC76-59F406B91288.root"
+   },
+   {
+    "name": "34343D4B-9342-5744-8497-0DE888E33770.root",
+    "size": 723181437,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/40000/34343D4B-9342-5744-8497-0DE888E33770.root"
+   },
+   {
+    "name": "3B23ACED-41D0-924A-BA4B-367DD4EB046B.root",
+    "size": 207534284,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggH_HToSSTobbbb_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/410000/3B23ACED-41D0-924A-BA4B-367DD4EB046B.root"
+   }
+  ]
+ },
+ {
+  "recid": 36662,
+  "title": "ggZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8",
+  "mode": "ggZH",
+  "mS": 40,
+  "ctau_mm": 100.0,
+  "availability": "partial",
+  "availability_details": {
+   "on demand": 5,
+   "online": 1
+  },
+  "events": 24153,
+  "size": 1792590003,
+  "n_files": 6,
+  "files": [
+   {
+    "name": "50CD6894-1BE9-5C4A-8BB4-6B14D2BCF62B.root",
+    "size": 65505321,
+    "availability": "online",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/50CD6894-1BE9-5C4A-8BB4-6B14D2BCF62B.root"
+   },
+   {
+    "name": "74C60573-E455-AB47-8A97-9C2F08959FB4.root",
+    "size": 63884028,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/74C60573-E455-AB47-8A97-9C2F08959FB4.root"
+   },
+   {
+    "name": "8AEF4C34-7F9C-2F49-8555-97E775987580.root",
+    "size": 34051827,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/8AEF4C34-7F9C-2F49-8555-97E775987580.root"
+   },
+   {
+    "name": "DEC4B378-DAAF-3B41-A9EA-1483C1174CEB.root",
+    "size": 64847032,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/DEC4B378-DAAF-3B41-A9EA-1483C1174CEB.root"
+   },
+   {
+    "name": "EFE2999F-297A-A443-9CA1-E0B63AF3909F.root",
+    "size": 64843052,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/EFE2999F-297A-A443-9CA1-E0B63AF3909F.root"
+   },
+   {
+    "name": "F3FBE84F-E0EA-2248-A8D2-A35FD1E72A17.root",
+    "size": 1499458743,
+    "availability": "on demand",
+    "url": "https://opendata.cern.ch/eos/opendata/cms/mc/RunIISummer20UL16MiniAODv2/ggZH_HToSSTobbbb_ZToLL_MH-125_MS-40_ctauS-100_TuneCP5_13TeV-powheg-pythia8/MINIAODSIM/106X_mcRun2_asymptotic_v17-v2/70000/F3FBE84F-E0EA-2248-A8D2-A35FD1E72A17.root"
+   }
+  ]
+ }
+]

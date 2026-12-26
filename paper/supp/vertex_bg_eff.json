@@ -1,0 +1,49 @@
+{
+ "name": "explicit >= 5-track vertex: background efficiency on the LO evaluation third",
+ "status": "read-only evaluation made in the paper-writing phase (Phase 2), following configs/stage2b_rules.json task2_loss_comparison.explicit_vertex; not part of the frozen Stage 2B/2C outputs",
+ "created": "2026-12-22T11:52:37",
+ "vertex_cuts": {
+  "pt": 1.0,
+  "sig": 4.0,
+  "doca": 0.05,
+  "rxy": 0.4,
+  "nmin": 5
+ },
+ "sample": "lo_eval (LO DY 35670, third 2)",
+ "weights": "PU x kinematic (the weights that define the eps_B = 1e-3 thresholds)",
+ "n_jets": 131244,
+ "n_tracks": 889818,
+ "sum_w": 188984.5670478325,
+ "n_eff_jets": 119826.22832441871,
+ "frozen_inputs_sha256": {
+  "configs/stage2b_rules.json": "85610dde706d335ae96b38a2edb6c2f36fa50212fc40b2be7a26ec375860f537",
+  "scripts/stage2b/ds2b.py": "8619bd5cd9ac630ff6b65aef85b2e8e3386994c29bb3a8abad86a5a12ac2ac8e",
+  "scripts/stage1/s1b_data.py": "92b5ea4c70749189b7c0ea089e25f3d7b6315a18345af3c63833f180c1345d68",
+  "src/deviant/s1b.py": "457875b12176c46d2b6d43453028c40ff0b8675d1619850c0f5d4b052b99498c",
+  "src/deviant/s2b.py": "d0eacfd1962913fa604e5c790d63e44e29e1bb26fae094cf77182de45b935265",
+  "src/deviant/copula.py": "b0111888b2c581a78211116862fb51a766d055b4fded4d94516af2555f7b9cbe"
+ },
+ "baselines": {
+  "a": {
+   "definition": "0.95 'base' pre-drop on every track (the rule)",
+   "eps_B": 0.004174663403806267,
+   "eps_B_err": 0.0001787201951178542,
+   "n_raw_pass": 600,
+   "eps_B_pu_only": 0.00412723280920269,
+   "eps_B_pu_only_err": 0.00017507114260491538,
+   "eps_B_raw": 0.004571637560574198,
+   "kept_track_fraction": 0.9495694625193017
+  },
+  "b": {
+   "definition": "no pre-drop",
+   "eps_B": 0.0049843334734678895,
+   "eps_B_err": 0.0001955846687472878,
+   "n_raw_pass": 711,
+   "eps_B_pu_only": 0.004926253216016037,
+   "eps_B_pu_only_err": 0.00019150945071795986,
+   "eps_B_raw": 0.0054173905092804245,
+   "kept_track_fraction": 1.0
+  }
+ },
+ "seconds": 4.365515947341919
+}

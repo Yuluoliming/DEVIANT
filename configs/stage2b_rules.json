@@ -1,0 +1,133 @@
+{
+ "name": "stage2b_rules",
+ "version": 1,
+ "purpose": "Stage 2B: joint mS = 15 + 40 GeV training (main result), 0.85 pre-drop shifts and the complete v2.1 error budget with the 5-region three-column table, classifier vs explicit >= 5-track vertex under correlated track loss, real-data muon sub-cone extra-track injection, >= 200 out-of-model toys (coverage audit, N_sig scaling), publication figures. Written and frozen before any Stage 2B training, scoring, injection or toy.",
+ "disclosure": {
+  "written_after": "all Stage 2A v2 and v2.1 results (interface, closures, downstream numbers with the Stage 1B frozen taggers) were seen; the Stage 1 final review had seen all three LO DY thirds and had run a joint mS 15 + 40 test (2 ParT seeds) (ParT 57 / 44.6%, LightGBM 54.1 / 40.8% at eps_B = 1e-3) and a same-vertex >= 5-track loss test (3.06 vs 0.98 per 1% loss); these numbers are known to the author of these rules",
+  "toy_families": "the five out-of-model truth families below were designed by the author after seeing the v2.1 closure (slope extrapolation dominates); no toy was run before freezing",
+  "references_checked": "arXiv:2409.10806 (CMS, 13.6 TeV, 34.7 fb-1): signal region observes 3 events vs 3.34 +- 1.28 predicted; 'GNN modeling' signal-yield uncertainty 4-14% (Table in section 'Systematic uncertainties'); arXiv:2402.15804 (CMS, 13 TeV, 137 fb-1): signal vertices have >= 5 tracks, vertex tracks pT > 1 GeV and |dxy / sigma| > 4 (Kalman-fit vertices; our explicit vertex below is a simplified DOCA-clique analogue, not a reproduction)"
+ },
+ "user_decisions_2026_12_17_stage2b": {
+  "accepted": "Stage 2A v2.1 accepted; outputs/stage2/calibration_interface_v2p1.{json,npz} is the only read-only calibration input for everything after it",
+  "working_points": "primary eps_B = 1e-3 and eps_S = 50%; never eps_B = 1e-4; real-data check at eps_B = 1e-2",
+  "central": "nominal l = ln(pT / 2 GeV) is the central choice; saturated l = ln(min(pT, 4 GeV) / 2 GeV) is a complete parallel main variant",
+  "baseline": "all relative shifts on the 0.85 pre-drop baseline without retraining; nominal performance reported separately and labelled",
+  "finite_sample": "tests involving an inverse sample covariance use the full-rank 'Laplace correlation x max(var_boot, var_Laplace)' covariance or a Hotelling F reference, never a naive chi2 relying on n_rep >= n_param + 10",
+  "samples": "signal: online samples only (4 tape records still requested); event-hash train / val / eval split; LO DY: tagger training third 1 only, tagger evaluation third 2 only, third 0 (sf_denom) never read by tagger code",
+  "figures": "E:/DEVIANT/.agents/skills/hep-plotting/SKILL.md: CMS Open Data label (never 'CMS' / 'CMS Preliminary'), Petroff palettes, bbox_inches='tight', vector .pdf + 300 dpi .png in outputs/paper_figs/",
+  "pause": "after outputs/stage2/stage2b_report.md and outputs/stage2/stage2b_summary.json; Stage 2 package then goes to external review"
+ },
+ "read_only_inputs": {
+  "interface_json": {
+   "file": "outputs/stage2/calibration_interface_v2p1.json",
+   "sha256": "039df1ab846530253fa8983955207108cea29cd647291ed0998d14c8f4ea0201"
+  },
+  "interface_npz": {
+   "file": "outputs/stage2/calibration_interface_v2p1.npz",
+   "sha256": "d18bbb2679278f3afaa119b84eca43697a61f0a9b67a19270dce416744584a6e"
+  },
+  "check": "sha256 of both verified at every load (src/deviant/s2b.py); v1, v2 and v2.1 frozen files are never written",
+  "geometry": "cells (gaps, |d0| edges, |eta| bands), run-block shares, close-pair dR edges and the validity region (coverage grid, its sha256 in the interface JSON) are taken from the v2.1 interface JSON; the per-track geometry code is deviant.shift.Tracks (Stage 1B) fed with these v2.1 values",
+  "closure_replicas": "outputs/stage2/replicas_v2p1/null_000.pkl and swap_000.pkl (Stage 2A v2.1 b = 0 closure fits, frozen output of the accepted stage): used only for (a) the closure-bias |b| of the new taggers (item 7) and (b) the toy response baseline theta_null (task 5); sha256 recorded in outputs/stage2b/inputs_sha256.json",
+  "stage1b_models": "models/stage1b/*.txt|*.pt (frozen single-mass models), comparison only",
+  "k_s0_tables": "data/stage2/ks_mc01.parquet (LO thirds 0 and 1 only, as Stage 2A; used only by the toy calibration, exactly as the frozen Stage 2A closures) and data/stage1/ks_data.parquet (task 6 diagnostic only)"
+ },
+ "samples": {
+  "background": "LO DY 35670: train = third 1 (85% fit / 15% val by the Stage 1B hash), eval = third 2; third 0 is never read by tagger, injection or toy-downstream code (s1b.load asserts)",
+  "signal": "online mS = 40 (10 files) and mS = 15 (9 files), Stage 1B frozen jet definition and event-hash split train 60% / val 15% / eval 25% (hash(recid, run, lumi, event)); mS = 15 now has its own train / val / eval use",
+  "data": "30 DoubleMuon files, golden JSON, Z -> mu mu events (z_pass), usable jets (Stage 1B)",
+  "nlo": "aMC@NLO DY 35668 (Stage 1B jets), evaluation-only cross-check"
+ },
+ "task1_joint_training": {
+  "training_set": "background: LO third-1 'train' jets (PU x kinematic weights); signal: mS = 40 'train' + mS = 15 'train' jets (PU weights), each mass sample scaled to the same total weight (sample balance), signal total = background total; validation: the same construction on the 'val' splits",
+  "pre_drop": "every MC training / validation track passes the Stage 1B 0.95 baseline pre-drop (hash 'base') exactly as Stage 1B; models are NOT retrained for 0.85",
+  "models": "LightGBM (the Stage 1B 52 hand-made features incl. 3D DOCA aggregates, identical hyperparameters, early stopping on val) and ParT + 3D DOCA (Stage 1B architecture and schedule: 30 epochs, AdamW 1e-3, cosine, batch 256, bf16 autocast training, best val epoch kept, fp32 inference); seeds 11, 12, 13, 14, 15",
+  "output": "models/stage2b/lgbm_joint_seed<s>.txt, models/stage2b/part_joint_seed<s>.pt (sha256 in outputs/stage2b/train_joint.json)",
+  "nominal_performance": "per mass (mS = 40 eval split, mS = 15 eval split) and per model family (joint, Stage 1B single-mass frozen): eps_S at eps_B = 1e-3 (threshold from the LO eval third, PU x kinematic weights) and eps_B at eps_S = 50% (threshold from that mass's nominal signal eval jets); two labelled baselines: (a) the Stage 1B nominal definition (0.95 pre-drop on MC, signal via the 'Vi' copula with a = 0.95), (b) no pre-drop at all; mean and sd over 5 seeds, plus per-seed statistical errors",
+  "low_count_rule": "if fewer than 20 weighted-background jets (raw count) pass a threshold, the eps_B value is not quoted as a measurement: the report gives the 95% CL Poisson upper limit and the flag 'statistics insufficient'; eps_B = 1e-4 is never quoted",
+  "data_validation": "eps_B = 1e-2: threshold from LO eval-third Z events (PU x kinematic, no pre-drop); background rate in golden data Z events; Data / MC vs LO PU x kinematic (primary), LO PU-only and aMC@NLO; errors: statistical (data binomial, MC weighted) and seed sd reported separately and combined only in a clearly labelled total",
+  "continuity": "the Stage 1B all-splits mS = 15 numbers are quoted unchanged; the comparison table uses the mS = 15 eval split for both model families"
+ },
+ "copula": {
+  "definition": "rule-literal (fixed single-track loss): keep track i iff (B_g ? U('Vg', g) : U('Vi', track_i)) < a_i, B_g = [U('B', g) < rho], a_i = min(1, 0.85 s_i); the marginal survival of every track is a_i at every rho (no ln s -> ln s 2 / (2 - rho) exponent; rho* and 2 / (2 - rho) are removed everywhere)",
+  "reference": "eps_ref(rho) = same hashes, same rho, a = 0.85 (s = 1): coupled; relative shift Delta / eps_ref",
+  "groupings": "(a) jet x gap x map cell for matched tracks, unmatched tracks singletons (Stage 1B group keys); (b) whole jet (all tracks of a jet one group)",
+  "thresholds": "held fixed at their nominal values (the eps_B = 1e-3 and eps_S = 50% thresholds of task 1, baseline (a)); background never shifted"
+ },
+ "task2_loss_comparison": {
+  "loss": "flat 1% per-track loss: s_i = 0.99 for every track of the jet (matched and unmatched), literal copula at rho in {0, 0.2, 0.35, 0.5, 0.7, 1.0}, both groupings; 'independent 1%' = rho 0; 'whole jet together 1%' = grouping (b) at rho = 1",
+  "taggers": "joint LightGBM, joint ParT (mS 15 + 40), Stage 1B LightGBM, Stage 1B ParT (single mass mS 40), all evaluated on both masses, each at its own eps_B = 1e-3 and per-mass eps_S = 50% thresholds (5 seeds: mean, sd); explicit >= 5-track vertex",
+  "explicit_vertex": "candidate tracks among the first 56 ranks: highPurity, pT > 1 GeV, |dxy_bs| / sigma_dxy > 4 (finite sigma); two candidates are compatible iff their 3D DOCA (frozen pair geometry) < 0.05 cm and their crossing radius R_ij >= 0.4 cm; the jet has a vertex iff its compatibility graph contains a clique of >= 5 candidates (exact maximum clique, Bron-Kerbosch); its eps_S per mass and eps_B on the LO eval third (baseline (a)) are reported; it is a fixed-cut selection (single working point)",
+  "masses": "mS = 40 and mS = 15 eval jets",
+  "output": "table Delta eps / eps per 1% loss: independent vs whole-jet, plus the continuous rho curves for both groupings"
+ },
+ "task3_budget": {
+  "taggers": "joint LightGBM and joint ParT, 5 seeds (seed mean; seed sd reported), mS = 40 and mS = 15 eval jets, eps_B = 1e-3 and eps_S = 50% thresholds, nominal and saturated variants in parallel",
+  "per_track_factor": "deviant.iface2.per_track_s with the v2.1 interface: s = s_binned[gap, |d0| bin, |eta| band] x (1 + beta_gap l) x shrunk map m*[gap, cell] x density f_gap(n); unmatched tracks (1 + beta_1 l); keep at a = min(1, 0.85 s), rho = 0",
+  "items": {
+   "1_central": "signed Delta of the full v2.1 interface (variant's own beta, map, density), rho = 0",
+   "2_beta": "signed contribution Delta(full) - Delta(beta_1 = beta_2 = beta_3 = 0) and the beta-block sd from 100 draws of (beta_1, beta_2, beta_3) from their marginal joint cov_total (s fixed); beta_1 labelled 'added after the Stage 1 review'",
+   "3_r_lt_4p4": "absolute tracking efficiency for r < 4.4 cm and unmatched tracks: eps_abs = +-0.023 (CMS 1811.10021 order), half the difference of the +- evaluations",
+   "4_parameters": "100 draws of the 60-vector (beta_1, binned) from the variant's joint cov_total (statistics + sideband method shift, two MC thirds) -> sd; also the s-block-only sd (beta fixed) and the all-but-beta_1 sd (for the v1-like budget); map statistics: sd over 50 shrunk-map samples (m_samples_shrunk[0:50])",
+   "5_density": "sd over 50 density bootstrap replicas (DR_boot[0:50], gamma_reps) (+) half difference of +- sparse_sd applied to tracks with n >= 12",
+   "6_correlation": "rho envelope: the exact-P(both) refit grid binned_rho{rho}_x of the interface with the literal copula at that rho (grouping (a)), envelope = max over rho of |Delta(rho) - Delta(0)| (nominal grid used for both variants, stated); close pair: per-track R2(dR) factor of the nearest other matched track in the same jet and gap (v2.1 dR edges), interpretation A (softer track gets R) and B (both get sqrt R), envelope = max |Delta_A - Delta_0|, |Delta_B - Delta_0|",
+   "7_closure_bias": "|b| = |(Delta_null + Delta_swap) / 2| recomputed for the joint taggers with the v2.1 b = 0 null and swap closure fits (full recipe, same variant)",
+   "8_extra_tracks": "signed Delta of task 4 (symmetrised as +-|Delta| in the total)",
+   "total": "quadrature sum of: item 4 (60-vector joint sd, which already contains beta; item 2's beta-block sd is reported as a breakdown line only), map statistics, 3, 5, 6 (rho and close pair), 7, 8"
+  },
+  "regions": {
+   "definition": "the frozen Stage 2A 5-region split (configs/stage2a_rules.json 'regions'; deviant.calib2.region_of with the coverage grid) of the signal eval tracks: R1u unmatched, R1 r < 4.4, R2 |d0| covered / pT not, R3 |d0| beyond, R4 r >= 25.5, R5 inside 3D",
+   "column_tracks": "share of matched tracks (jet-weighted), R1u as a sub-row of all tracks",
+   "column_shift": "Delta_k = Delta(central s applied to region-k tracks only, others s = 1); share = Delta_k / Delta(all); the sum of shares is reported (non-additivity)",
+   "column_sensitivity": "sensitivity_k = |Delta eps| for a flat 1% independent loss (s = 0.99, rho = 0) of region-k tracks only; share = sensitivity_k / sum over the six rows (R1u, R1-R5)",
+   "taggers": "joint LightGBM and ParT, mS = 40 and 15, eps_B = 1e-3 (primary) and eps_S = 50%"
+  }
+ },
+ "task4_extra_tracks": {
+  "events": "golden-JSON DoubleMuon Z -> mu mu events (closure skims data_G, data_H; z_pass) and LO DY third 1 (train third) Z events (PU weights); third 0 and 2 not used",
+  "muons": "the two Z-candidate muons: opposite charge, pT > 25 / 15 GeV, |eta| < 2.4, relative isolation < 0.25 (skim Z selection), pair mass closest to the event z_mass; cones dR < 0.4 around each muon; cones with another muon or electron inside dR < 0.4, or with a jet (pT > 20 GeV) axis within dR < 0.4, are not used; the two cones must not overlap (dR(mu, mu) > 0.8)",
+  "tracks": "skim tracks (pT > 0.7 GeV, |dxy_bs| > 0.01 cm) in the cone, the muon's own candidate excluded (src 0 and idx == muon idx, or pid +-13 within dR < 0.005); classes: 'displaced highPurity' = highPurity, pT > 1 GeV, |dxy_bs| > 0.05 cm (the n1hp definition); 'other' = the rest",
+  "rates": "tracks per cone, per class, in ngoodpv bins [0, 12), [12, 17), [17, 22), [22, inf); data / MC ratio per bin and overall (check of the ~1.3-1.4x expectation)",
+  "injection": "every eval jet (LO third 2 background, mS = 40 and mS = 15 signal) gets K_c ~ Poisson(lambda_c) tracks per class, lambda_c = max(0, rate_data - rate_MC) in the jet event's ngoodpv bin, drawn uniformly from the data cone pool of that class and bin; each injected track is rotated with the cone: eta = eta_jet + (eta - eta_mu), phi = phi_jet + (phi - phi_mu), its reference point rotated by the same dphi about the source beam spot and moved to the target beam spot, vz shifted by (target PV z - source PV z), all track quality / covariance quantities kept; new ranks by |dxy| / sigma, new pairs with the frozen pair geometry; injected tracks are unmatched (s = 1) and pass the same independent 0.85 baseline as MC tracks; randomness by hash; 5 independent injection salts (spread reported)",
+  "observable": "Delta eps_S / eps_S (signal, fixed thresholds) and Delta eps_B / eps_B (background at the eps_B = 1e-3 threshold; also at the eps_S = 50% threshold), joint LightGBM and ParT (and Stage 1B models for reference)"
+ },
+ "task5_toys": {
+  "n": "200 = 5 families x 40, seeds np.random.default_rng(20261218 + 1000 f + i)",
+  "truth": "S_true is never drawn from cov_total or from the interface model; it is a function of (r, |d0|, pT, eta, vertex phi), clipped to [0.5, 1 / 0.85] (clipped fractions recorded); K_S0 legs use the reco vertex radius, leg |dxy_bs|, leg pT, leg eta and vertex phi; signal tracks the truth production radius, truth |d0|, reco pT, reco eta and truth vertex phi; unmatched signal tracks r = 0, reco |dxy|, track phi",
+  "families": {
+   "F1_step": "with prob 1/2 a step in r: S = 1 + delta [r >= r0], r0 ~ U(5, 22) cm; else a step in |d0|: S = 1 + delta [|d0| >= d0], d0 ~ U(0.3, 3.0) cm; delta = +-U(0.04, 0.12), random sign",
+   "F2_layers": "S = 1 + sum_k delta_k [r in band_k], bands [2.9, 4.4), [6.4, 7.6), [9.6, 11.2), [15.0, 17.0), [20.5, 23.5) cm, delta_k ~ U(-0.10, +0.08) i.i.d. (non-monotonic in r; the first band lies below the K_S0 radius range 4.4-25.5 cm and is invisible to the calibration)",
+   "F3_pt": "l = ln(pT / 2): with prob 1/2 a saturation at a random pT: S = 1 + a_g ln(min(pT, p0) / 2), p0 ~ U(2.5, 12) GeV, a = +-U(0.03, 0.10), a_g = a c_g with c_1 ~ U(0.3, 1), c_2, c_3 ~ U(0.5, 1.5) (gap by r: < 7.3, < 10.2, else; r = 0 -> gap 1); else a bend: S = 1 + a l + c l^2, a ~ U(-0.06, 0.06), c ~ U(-0.025, 0.025); applied to every track",
+   "F4_blocks": "2-5 blocks (uniform); block: vertex phi in [phi0, phi0 + pi / 4), eta in [eta0, eta0 + 0.8), r in [r0, r0 + U(3, 10)), phi0 ~ U(0, 2 pi), eta0 ~ U(-2.4, 1.6), r0 ~ U(4.4, 20); S x= (1 - U(0.05, 0.15)) inside each block",
+   "F5_corr_extra": "S = 1 - delta for r >= 7.3 cm, delta ~ U(0.02, 0.08); correlated truth loss rho_true ~ U(0.3, 1.0): K_S0 pair weight rho min(S_a, S_b) + (1 - rho) S_a S_b, signal literal copula at rho_true (grouping (a)); plus the task-4 extra-track Delta added to the truth (additive)"
+  },
+  "calibration": "per toy a reduced copy of scripts/stage2/calibrate_v2p1.py replica(b = 0, 'null') importing its functions unchanged (scripts/stage2b/toy_calib.py): pseudo-data = LO third 1 with weights x the toy pair weight, templates = LO third 0, run blocks / parity as the null closure; parent k, 27-bin normalisation, isotropy beta_1 (nominal, saturated), binned fits (nominal, saturated, and a v1-like nominal fit with beta_1 = 0 in F and in the model), spatial maps with the within-replica shrinkage (nominal, saturated, 2 iterations), close-pair / density yields (drnd, drnd_sat); skipped: sideband refits, rho grid, red line, holdout tasks. The toy interface is assembled with closure_inject_v2p1.params (as for the v2.1 closure downstream)",
+  "prediction": "paired response: s_pred(track) = s(theta_toy) / s(theta_null) x s(theta_real + eps, m_b, DR_b) / s(theta_real); theta_null = the same toy code at S_true = 1 (checked against the frozen v2.1 null_000 fit), theta_real = the v2.1 interface; eps ~ N(0, joint cov_total of the variant), one draw per toy (statistical noise at the real-data level), m_b / DR_b = shrunk-map sample and density bootstrap replica b = toy index mod 200; the truth is never drawn from cov_total",
+  "truth_shift": "Delta_true = Delta(S_true) on the signal eval jets (0.85 baseline, literal copula, rho = 0 except F5), + task-4 extra-track Delta for F5",
+  "budgets": {
+   "i_none": "no calibration: Delta_pred = 0; sigma = the Monte Carlo statistical error of Delta on the eval jets (jet bootstrap, 'raw MC, no systematic'); also reported: coverage of the v2.1 nominal sigma centred at 0 (does the central value matter?)",
+   "ii_v1_like": "Delta_pred from the beta_1 = 0 fit, sigma_v1 = quadrature of the all-but-beta_1 parameter sd, map, density, rho / close-pair envelopes and |b| (no beta_1, no r < 4.4 term): an emulation of the v1 budget, not the v1 code",
+   "iii_v21_nominal": "Delta_pred nominal, sigma = task-3 total (nominal)",
+   "iv_v21_saturated": "Delta_pred saturated, sigma = task-3 total (saturated)"
+  },
+  "metrics": "pull = (Delta_pred - Delta_true) / sigma; coverage68 = P(|pull| < 1), coverage95 = P(|pull| < 1.96) with binomial errors; tails P(pull > 1), P(pull < -1), P(pull > 1.96), P(pull < -1.96); per family and overall; primary: mS = 40, eps_B = 1e-3, both joint taggers (seed-mean Delta); also mS = 15 and eps_S = 50%",
+  "baseline_0p95": "the v2.1 nominal prediction and the truth are also evaluated with the 0.95 baseline (a = min(1, 0.95 s)); the 0.95 prediction is compared with the 0.85 truth (the physical shift, unclipped up to s = 1 / 0.85) to show the one-sided truncation, tail asymmetry reported",
+  "scaling": "sigma_stat(N_sig) = 1 / sqrt(N_sig); curves vs N_sig in [1, 1e4]: |bias| / sigma_stat for (a) no calibration (|central Delta|), (b) after calibration (toy RMS of Delta_pred - Delta_true), (c) the v2.1 total sigma; 68% coverage of a stat-only interval with that bias, P(|Z + b sqrt(N)| < 1), and of the stat (+) syst interval using the empirical toy residuals; marked: N ~ 3 (arXiv:2409.10806 signal region: 3 observed events) and an HL-LHC-like range N = 1e2-1e4 (illustrative); the 4-14% 'GNN modeling' band of arXiv:2409.10806 is shown next to the v2.1 total"
+ },
+ "task6_kbound": {
+  "what": "diagnostic only: the real-data v2.1 b = 0 fit (replica code path without holdout tasks) rerun with k_bounds = (0.5, 3.0) in the parent fits of deviant.kpar21 (_fit) only (cell-level fits unchanged), so only parents at the 2.0 bound can move; report the parents that move, beta_1, beta_2, beta_3, the change of the binned s vector in units of its sd, and the central Delta of the joint taggers; the frozen v2.1 interface is not changed",
+  "output": "outputs/stage2b/diag_kbound3.json"
+ },
+ "figures": {
+  "skill": ".agents/skills/hep-plotting/SKILL.md (read before plotting)",
+  "fig3": "outputs/paper_figs/fig3_v2_tagger_shift_budget.{pdf,png}: rho scan + classifier vs explicit >= 5-track vertex; v2.1 budget incl. beta_1, r < 4.4, 5 regions, density, extra tracks, nominal vs saturated; Z -> mu mu data / MC at eps_B = 1e-2 (stat and seed sd)",
+  "fig4": "outputs/paper_figs/fig4_v2_toy_coverage_scaling.{pdf,png}: toy coverage (4 budgets, tails) and the N_sig scaling with the 2409.10806 marks",
+  "fig1_fig2": "fig1_v2p1 and fig2_v2 re-exported in the same style (same numbers) to outputs/paper_figs/"
+ },
+ "outputs": {
+  "dir": "outputs/stage2b/ (json), data/stage2b/ (scores, injected tables, toy fits), models/stage2b/",
+  "report": "outputs/stage2/stage2b_report.md",
+  "summary": "outputs/stage2/stage2b_summary.json",
+  "tests": "tests/test_stage2b.py"
+ }
+}

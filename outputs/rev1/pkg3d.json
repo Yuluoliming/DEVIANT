@@ -1,0 +1,43 @@
+{
+ "file": "data_G/013C4457",
+ "n_events": 15000,
+ "cuts": "gap-1 DOCA<0.137, cos2d>0.99989, sig1,2>2.5, hp, pT>1",
+ "bins": {
+  "0.5-1.5": {
+   "n_cand": 508,
+   "n_window": 270,
+   "n_sideband_est_bkg": 37.5,
+   "sig_est": 232.5,
+   "s_over_b": 6.2,
+   "sigma_eff_MeV": 5.911552488940844,
+   "fit_mu_MeV": 497.7827857978135
+  },
+  "1.5-3.0": {
+   "n_cand": 596,
+   "n_window": 422,
+   "n_sideband_est_bkg": 30.0,
+   "sig_est": 392.0,
+   "s_over_b": 13.066666666666666,
+   "sigma_eff_MeV": 5.104579623488812,
+   "fit_mu_MeV": 497.42636135143886
+  },
+  "3.0-4.4": {
+   "n_cand": 421,
+   "n_window": 332,
+   "n_sideband_est_bkg": 14.0,
+   "sig_est": 318.0,
+   "s_over_b": 22.714285714285715,
+   "sigma_eff_MeV": 6.286743863105643,
+   "fit_mu_MeV": 497.3554638302933
+  },
+  "4.4-7.3": {
+   "n_cand": 547,
+   "n_window": 475,
+   "n_sideband_est_bkg": 14.0,
+   "sig_est": 461.0,
+   "s_over_b": 32.92857142857143,
+   "sigma_eff_MeV": 6.6505074563026385,
+   "fit_mu_MeV": 497.87342560547273
+  }
+ }
+}

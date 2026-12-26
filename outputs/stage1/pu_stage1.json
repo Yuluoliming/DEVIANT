@@ -1,0 +1,34 @@
+{
+ "created": "2026-12-16 10:54:18",
+ "rule": "configs\\pu_reweight_rule_stage1.json",
+ "table": "configs\\pu_table_stage1_lo.json",
+ "sha256": {
+  "rule": "2897c1fa0df6ac06568c680240916e8ebb01eae0aa56a1bcb8772a4189378926",
+  "table": "fe239f8b090365c26c3562b3f752daa868260d3b19fc5bb664fc4b27262ece66",
+  "golden": "e63961f7d175746c3d1ba985d293de0a822d041094c7991c41cffa661d982e28"
+ },
+ "comparison": {
+  "bins_new": 35,
+  "bins_old": 38,
+  "max_weight_new": 2.134326149298957,
+  "max_weight_old": 2.3130727566591,
+  "capped_bins_new": 0,
+  "per_event_ratio_new_over_old": {
+   "mean": 1.0051414456854295,
+   "p01": 0.9507335505665635,
+   "p99": 1.033795180322479
+  },
+  "mc_mean_ngoodpv_reweighted_new": 17.343374402850955,
+  "mc_mean_ngoodpv_reweighted_old": 17.43882998023463,
+  "data_mean_ngoodpv_masked": 17.341123236624966,
+  "mc_mean_ngoodpv_raw": 15.790364858485264,
+  "neff_after_new": 205878.24798524083,
+  "neff_before": 222415.0
+ },
+ "events": {
+  "data_masked": 3208259,
+  "data_z": 394485,
+  "mc_sf_denom": 1775557,
+  "mc_z": 222415
+ }
+}

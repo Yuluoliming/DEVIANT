@@ -1,0 +1,83 @@
+{
+ "name": "stage1a_rules",
+ "version": 1,
+ "purpose": "Stage 1A K_S0 calibration (Fig 1), holdout extrapolation tasks and calibration interface. Written and frozen before any Stage 1 data/MC ratio was computed (only per-cell signal counts were looked at, to choose the |d0| binning).",
+ "user_decisions_2026_12_16": {
+  "1": "Gate 0 closure verdicts accepted; Stage 1 unlocked, run as 1A (golden JSON, Fig 1, Fig 2, calibration interface; no classifier) then pause",
+  "2": "item 5 bin 2 (7.3-10.2 cm): systematic = measured sqrt(d^2 + sigma_tot^2) = 3.3%; the literal Downgrade record (|d| = 2.5%, sigma_tot = 2.13%) is kept; no '4% placeholder' / 'preliminary' label",
+  "3": "golden JSON Cert_271036-284044_13TeV_Legacy2016_Collisions16_JSON.txt applied from Stage 1 on, as an event mask on the existing skims",
+  "4": "Stage 2 reweighting targets jet multiplicity and kinematics (pT, eta, N_PV); the per-jet usable fraction ratio 1.04-1.08 is the track-property Data/MC systematic reference"
+ },
+ "inputs": {
+  "data": "30 DoubleMuon files of configs/manifests/gate0_closure.json, golden JSON mask (src/deviant/lumimask.py), ALL events; z_pass subset = unbiased cross-check",
+  "mc": "LO DY 35670, 60 files, sf_denom third only (event % 3 == 0); weight = generator weight (+1) x PU weight from configs/pu_table_stage1_lo.json",
+  "ks": "scripts/stage1/prepare_ks.py: frozen configs/ks_cuts_0b.json cuts, closure select() (DOCA-ranked dedup); main sample legs pT > 1 GeV (sel10); legs pT > 0.7 GeV (sel07) only for the ramp-crossing check"
+ },
+ "pair_assignment": "each K_S0 pair is assigned once, to the cell of its probe leg = the leg with the larger |d0| (|dxy| at the beam spot); gap from the decay radius r",
+ "gaps_cm": [[4.4, 7.3], [7.3, 10.2], [10.2, 25.5]],
+ "d0_edges_cm": {"1": [0, 0.25, 0.5, 0.75, 1.0, 1.25, 1.5, 99], "2": [0, 0.25, 0.5, 0.75, 1.0, 1.25, 1.6, 2.0, 99], "3": [0, 0.5, 1.0, 1.5, 2.0, 2.75, 3.5, 4.5, 6.0, 99]},
+ "abs_eta_edges": [0, 0.9, 1.6, 2.4],
+ "probe_pt_edges": {"sel10": [1.0, 2.0, 4.0, 1e9], "sel07": [0.7, 1.0, 2.0, 4.0, 1e9]},
+ "reference": {
+  "region": "gap 1 (4.4-7.3 cm), probe |d0| < 1.25 cm (the gap-1 holdout boundary, so the gap-1 test region is never used for normalisation)",
+  "normalisation": "per (K_S0 pT, K_S0 |eta|) bin: N = Y_data(reference) / Y_MC(reference) (fixed-tail fit yields); every MC pair is weighted by N of its K_S0 bin; SFs are relative to the reference (S = 1 there by definition)",
+  "ks_pt_edges": [0, 2.5, 3.5, 5.0, 7.5, 1e9],
+  "ks_abs_eta_edges": [0, 0.9, 1.6, 2.4],
+  "odd_even": "holdout tasks: normalisation from odd-event data only; even-event predictions scaled by N_events(even) / N_events(odd) after the golden mask"
+ },
+ "yields": {
+  "primary": "fixed-tail fit (deviant.ks.fit_mass_scaled): double Gaussian with tail shape from a free fit of the MC sf_denom sel10 sample of the same gap (all events, PU-weighted), one width scale k free in [0.5, 2]; no free tail function",
+  "k_rule": "k floats if the cell's sideband signal estimate is >= 400 (data) or the PU-weighted MC sideband estimate is >= 400; otherwise k is fixed at the k of the parent (sample, gap, probe-pT bin) fit and only N_s, N_b, b1, b2 float (deviant.ks.fit_mass with the shape fixed)",
+  "cross_check": "model-free sideband subtraction (+-25 MeV window, 35-60 MeV sidebands, as frozen in configs/closure_rules.json); every SF fit is repeated with these yields",
+  "mc_composition": "MC pair weights inside a cell (for the forward folding of the two legs): +1 in the +-25 MeV window, -1 in the sidebands, times PU weight times N",
+  "cell_use": "a cell enters a fit if Y_data >= 30, Y_MC >= 30 and the relative error of the ratio is < 0.5"
+ },
+ "sf_models": {
+  "pair_model": "R2(cell) = < S(leg1) S(leg2) >_cell x G_gap, averaged over the cell's MC signal pairs (forward folding; the second leg's own |d0|, |eta|, pT are used)",
+  "binned": "S(leg) = s[gap, d0 bin, eta band] x (1 + beta_gap ln(pT / 2 GeV)); s fixed to 1 in the reference (gap 1, d0 < 1.25) and beta_1 = 0 (absorbed by the per-K-pT normalisation)",
+  "pt_binned_variant": "S(leg) = s[gap, d0 bin, eta band] x t[gap, probe-pT bin] with t[gap, 2-4 GeV] = 1; used for the 5% red line",
+  "ramp": "S(leg) = A[gap, eta band] x R(d0; c + delta*w, s*w, D) / R(d0; c, w, D) x (1 + beta_gap ln(pT / 2 GeV)), R = 1 - D / (1 + exp(-(d0 - c) / w)), shape from Step 0A signal MC (legs pT > 1 fits): r < 10.2 cm c = 1.590 cm, w = 0.2135/4.394 cm, D = 0.1064 (gaps 1, 2); 10.2-25.5 cm c = 3.957 cm, w = 0.8939/4.394 cm, D = 0.1219 (gap 3); delta (in units of w) and ln s float; A[1, eta] = 1",
+  "full_fit_priors": "delta ~ N(0, 3), ln s ~ N(0, 1) (weak; used for the all-event fits and for the leave-one-gap-out prior derivation)",
+  "vertex_term": "G_1 = 1; G_2, G_3 = 1 with Gaussian priors of width sqrt(sigma_k^2 + sigma_1^2), sigma_k = sqrt(d_k^2 + sigma_tot,k^2) from the Gate 0 closure item 5 (k = 1, 2, 3: 1.22%, 3.26%, 2.31%; bin 2 = the user's 3.3%); G is degenerate with the gap-level SF and is propagated by sampling it in every bootstrap replica",
+  "double_loss_degeneracy": "pair yields only fix S1 S2 G (1 + correlated loss); the single-track SF is quoted for independent loss (rho = 0) and the interface carries rho as a nuisance with prior = the measured rho: ln S -> ln S x 2 / (2 - rho)",
+  "pt_slope_nuisance": "beta_gap (measured; dominated by small-|d0| cells where pT > 4 GeV legs exist) is carried to large |d0| as a nuisance N(beta, sigma_beta)"
+ },
+ "red_line": "small-|d0| cells (probe |d0| < 0.5 cm in gaps 1-2, < 1.0 cm in gap 3): if |t[pT > 4] / t[1-2 GeV] - 1| > 0.05 in gap 2 or 3 (gap 1 is the normalisation region and is reported as a closure only), flag RED and the conclusions shrink to the 3D-covered region; also reported: the same with the continuous beta",
+ "holdout_tasks": {
+  "definition": "gap x |d0| holdout boundary B x |eta| band; calibrate on probe |d0| < B (odd events), test on B <= probe |d0| < B_next (even events)",
+  "boundaries": {"1": [[1.25, 99]], "2": [[1.25, 2.0], [2.0, 99]], "3": [[1.5, 3.5], [3.5, 6.0], [6.0, 99]]},
+  "n_tasks": 18,
+  "model": "ramp model fitted per (gap, B) jointly over the three eta bands (A per band; delta, ln s, beta shared), cells with d0 < B of that gap only, odd events",
+  "ramp_prior": "leave-one-gap-out: for gap k, delta and ln s priors are N(0, sigma) with sigma^2 = mean over the other two gaps of (x_j^2 + sigma_j^2), x_j the all-|d0| odd-event fit of gap j (in units of w for delta); the tested gap is never used",
+  "pull": "(Y_even - P_even) / sqrt(sigma_Y,even^2 + sigma_P^2) on the test region summed over its cells; sigma_P = Laplace posterior (calibration data + priors) + MC test-cell statistics + normalisation; per-cell pulls also reported",
+  "summary": "pull distribution, RMS, 68% coverage; N_eff,tasks = N^2 / sum_ij C_ij and (sum lambda)^2 / sum lambda^2 from the bootstrap correlation matrix C of the 18 numerators Y_even - P_even",
+  "gp_comparison": "per (gap, B, eta band): GP (sklearn, constant x RBF + white, hyperparameters by marginal likelihood) on ln R2 of the calibration d0 bins (odd) vs bin centre, predicting the test region; compared with the ramp model on the same tasks (pull RMS, 68% coverage), separately for the tasks whose test region contains the MC ramp centre"
+ },
+ "spatial_map": {
+  "cells": "per gap: signed K_S0 eta [-2.4, -1.6, -0.9, 0, 0.9, 1.6, 2.4] x vertex azimuth (8 bins) x run block [278820, 279700, 280400, 283410, 284045)",
+  "run_normalisation": "MC (which has no runs) is shared out over run blocks by the data reference-region yield of each block (so m(run) is relative to the gap-1 reference behaviour of that block)",
+  "constraint": "sum_c w_c m_k(c) = 1 within every (gap, |eta| band), w_c = predicted MC signal share; this removes the |eta| and gap levels that S_k already carries",
+  "joint_fit": "one joint fit of S and m: Poisson(total) x multinomial(shares) factorisation; S from the cell totals with predictions x sum_c w_bc m_c^2, m from the within-band shares with predictions x the S-model composition of each cell; alternated to convergence",
+  "posterior": "full map from bootstrap replicas (B = 200), stored whole (not compressed to a scalar variance)",
+  "m_from_R2": "m = sqrt(R2_share)"
+ },
+ "rho": {
+  "R1": "single displaced-track occupancy: highPurity tracks pT > 1 GeV, |eta| < 2.4, 0.1 < |dxy| < 10 cm per event, cells (signed eta at the PCA, phi at the PCA, run block) as the spatial map, shares within (|eta| band, run block)",
+  "fakes": "fake fraction f from the chi2/ndf plateau: fakes assumed flat in the stored integer chi2n, f = (mean count per unit in chi2n 8-12) x (chi2n range 0-12 + 1) / N, envelope f and 0 (no subtraction) and 2f; slope corrected 2 - rho = b (1 - f)",
+  "fit": "ln R2_k(c) = (2 - rho) ln R1(c) + const per (gap, |eta| band, run block), York total least squares with errors on both axes; per gap and combined; errors from bootstrap"
+ },
+ "close_pair": {
+  "variable": "dR of the two legs at the decay vertex (from the pi pi mass and the leg momenta)",
+  "edges": [0, 0.1, 0.15, 0.2, 0.3, 0.45, 9],
+  "reference": "dR >= 0.3",
+  "quantity": "R2(dR) / R2(dR >= 0.3) per gap",
+  "envelope": "(A) extra loss acts on one track: per-track factor = R; (B) on both: per-track factor = sqrt(R); the envelope of the two per-track factors is exported"
+ },
+ "local_density": {
+  "variable": "number of stored tracks (pT > 0.7 GeV, |dxy| > 100 um, legs excluded) within dR < 0.4 of the K_S0 direction",
+  "edges": [0, 1, 2, 3, 5, 8, 999],
+  "quantity": "double ratio DR_k(n) = R2_k(n) / R2_ref(n) (reference region), slope gamma_k of ln DR vs n per gap; enters S_k as a per-track factor exp(gamma_k (n - n_mean) / 2); does not enter rho"
+ },
+ "bootstrap": {"replicas": 200, "weights": "Poisson(1) per event, seeded by hash(sample, file, ev, replica); data and MC resampled independently", "G_prior_sampling": true},
+ "outputs": {"interface": "outputs/stage1/calibration_interface.json + calibration_interface.npz (sha256 recorded and frozen)", "report": "outputs/stage1/stage1a_report.md", "fig1": "outputs/mvp/fig1_ks_calibration_holdout.png", "fig2": "outputs/mvp/fig2_3d_coverage_map.png"}
+}

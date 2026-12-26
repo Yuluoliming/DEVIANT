@@ -1,0 +1,119 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[top=0.56in,bottom=0.56in,left=0.66in,right=0.66in]{geometry}
+\usepackage{xeCJK}
+\setCJKmainfont[BoldFont=Microsoft YaHei Bold]{Microsoft YaHei}
+\setmainfont{Calibri}
+\usepackage{amsmath,amssymb}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{titlesec}
+\usepackage{parskip}
+\usepackage[colorlinks=true,linkcolor=NavyBlue,urlcolor=NavyBlue]{hyperref}
+
+\definecolor{NavyBlue}{RGB}{20,62,115}
+\definecolor{SlateGray}{RGB}{75,85,99}
+\definecolor{BoxBg}{RGB}{244,247,251}
+\definecolor{BorderBlue}{RGB}{180,200,228}
+
+\titleformat{\section}{\large\bfseries\color{NavyBlue}}{}{0em}{}[\vspace{-4pt}\rule{\linewidth}{0.6pt}]
+\titleformat{\subsection}{\normalsize\bfseries\color{NavyBlue!85!black}}{}{0em}{}
+\titlespacing*{\section}{0pt}{8pt}{4pt}
+\titlespacing*{\subsection}{0pt}{5pt}{1.5pt}
+
+\setlist[itemize]{leftmargin=1.4em, itemsep=1.5pt, topsep=2pt, parsep=0pt}
+\setlist[enumerate]{leftmargin=1.5em, itemsep=2pt, topsep=2pt, parsep=0pt}
+\setlength{\parskip}{3pt}
+\linespread{1.06}
+
+\pagestyle{plain}
+
+\begin{document}
+
+% Header Block
+\vspace*{-8pt}
+\begin{center}
+  {\Large\bfseries\color{NavyBlue} 真实 LHC 对撞数据上深度点云模型的标定外推与关联特征缺失稳健性}\\[3pt]
+  {\small\color{SlateGray} Research Proposal \quad$\cdot$\quad 统计推断、机器学习与实验高能物理交叉课题}
+\end{center}
+\vspace{-2pt}
+
+\noindent\fcolorbox{BorderBlue}{BoxBg}{%
+  \parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+    \small
+    \textbf{目标投稿：} NeurIPS ML4PS（ML for Physical Sciences）\& JHEP / Physical Review D\\
+    \textbf{时间线：} 2026 年 12 月 -- 2027 年 8 月 \quad（\textbf{首期 3 张图 MVP 节点：} 2027 年 1 月 31 日）\\
+    \textbf{数据与算力：} CERN 公开真实 LHC 对撞数据 + GEANT4 全模拟（CMS 2016 Open Data，已封装为干净的 Python Parquet 表格与点云数组）+ 本地 RTX 4080 + 每月约 20 小时 A100 GPU。
+  }%
+}
+
+\section{I. Introduction（立项背景与核心问题）}
+
+\subsection{1. 我们在聊什么？（What are we talking about?）}
+在 CERN 大型强子对撞机（LHC）上，寻找超越标准模型的新物理最火的前沿之一是探测\textbf{长寿命粒子（Long-Lived Particles, LLPs）}——它们产生后会先飞行数毫米到数十厘米，再衰变成一束带电粒子喷注（``位移喷注''，Displaced Jets）。为了把极其稀有的位移信号从海量本底中捞出来，实验组正越来越多地用\textbf{深度点云神经网络}（如直接吃变长径迹集合的 Particle Transformer）取代传统手工阈值筛选。
+
+本项目切入的是把这些深度模型部署到\textbf{真实对撞机数据}上时最核心的 \textbf{Statistics + ML 可靠性问题}：\emph{当训练用的物理模拟器与真实探测器存在细微偏差，且真实世界里用于标定（Calibration）的数据几乎覆盖不到目标特征空间时，高容量深度点云模型的表现和置信区间到底还靠不靠谱？}
+
+\subsection{2. 为什么这很重要？（Why is it important?）}
+在严肃的科学发现中，\textbf{没有校准不确定度的高准确率（AUC）毫无意义}。哪怕深度分类器的效率或误报率只偏了几个百分点，实验组要么会捏造假发现，要么会给出严重假自信（欠覆盖，Under-covering）的置信区间。跳出物理本身，这也是现代 ML 与统计学里一个极硬核的通用开放问题：\textbf{在严重协变量/支撑域偏移（Covariate / Support Shift）与关联特征缺失（Correlated Input Corruption）下的不确定度量化与频繁主义覆盖率（Frequentist Coverage）}——而且不是在玩具数据集上，而是在\textbf{真实的 CERN 科学数据}上做实证。
+
+\subsection{3. 核心障碍与痛点是什么？（What is the major challenge / obstacle?）}
+深度模型用 GEANT4 模拟器训练，而模拟器与真实探测器总有偏差（Sim-to-Real Gap）。实验上靠真实数据里已知的``标准烛光''（即 $K_S^0 \to \pi^+\pi^-$ 衰变）测量 Data/MC 效率比（Scale Factor, SF）来做校准。但我们在预检真实数据时发现了三个被现有流程忽略的硬障碍：
+\begin{enumerate}
+  \item \textbf{严峻的三维支撑缺口（隐藏的 Covariate Shift）：} 受两体衰变运动学上限约束，$K_S^0$ 子径迹严格满足 $p_T \cdot |d_0| \le (0.206 + 0.0057\,r)\,r\;[\text{GeV}\cdot\text{cm}]$。在二维投影 $(r, |d_0|)$ 里，标定数据看似盖住了约 43\% 的重 LLP（$m_S = 40\text{ GeV}$）信号径迹；但在真实\textbf{三维特征空间 $(r, |d_0|, p_T)$} 里，它其实\textbf{只盖住了约 19\%}！其余\textbf{约 80\% 的信号都在静默依赖支撑域外的 $p_T$ 外推}。
+  \item \textbf{非平滑的探测器效率斜坡（Non-Smooth Efficiency Ramps）：} 真实寻迹算法是分步迭代执行的，在特定碰撞参数区间（如 $|d_0| \approx 1.64\text{ cm}$ 附近）会产生约 20\% 的局域下降斜坡。现成的平滑外推模型（如标准高斯过程 / SNGP）跨过斜坡时会系统性欠覆盖。
+  \item \textbf{独立缺失 vs.\ 关联缺失（模型冗余陷阱）：} 现有分析常假设每条径迹的效率误差\emph{彼此独立}地传递。关联丢失虽然会\emph{减小}``必须全中''类硬切割的偏差，但我们的先导压力测试表明，对于\textbf{靠多径迹冗余获益的深度点云 Tagger}，同喷注内空间\textbf{关联的径迹丢失}会把效率偏差放大 \textbf{2--5 倍}，直接抵消掉深度模型的冗余稳健性。
+\end{enumerate}
+
+\subsection{4. 前人做过什么，缺了什么？（What's been done before?）}
+点云 Transformer（如 Particle Transformer / ParT）与 GNN 在 LHC 喷注识别上已刷新 SOTA，近期 ATLAS/CMS 的位移新物理搜索也开始引入 ML 分类器（报告标称径迹系统误差低于 10\%）；2024--2026 年的 HEP-ML 研究亦提示高容量网络在传统验证区包络内可能暗藏更大的系统误差漏洞。\textbf{尚未解决的空白：} 前人工作或聚焦瞬发喷注、或停留在简化玩具模拟、或默认单径迹误差独立传递，尚未在真实对撞数据上定量评估\textbf{三维 $(r, |d_0|, p_T)$ 运动学支撑缺口}与\textbf{数据驱动的关联径迹丢失}对深度点云模型的实际冲击。
+
+\subsection{5. 我们的方法是什么？（What is our approach?）}
+我们提出一个清晰、可证伪的\textbf{双向科学问题}（无论真实数据测出的关联强还是弱，两边都是高价值可发表结论）：
+
+\vspace{2pt}
+\noindent\hspace{1.2em}\parbox{\dimexpr\linewidth-2.4em\relax}{\color{NavyBlue!85!black}\itshape
+在真实 CMS 数据标定出的三维 $p_T$ 外推、非平滑效率斜坡与同喷注关联径迹丢失下，高容量点云模型（\texttt{ParT + 3D 几何注意力}）靠多径迹冗余换来的系统误差稳健性，相比强表格基线（含手工几何特征的 \texttt{LightGBM}）究竟能撑多远？}\\[3pt]
+若真实数据关联\textbf{弱}，我们给出深度 Tagger 安全沿用 $K_S^0$ 标定的严格有效范围与临界信号量上限；若关联或 $p_T$ 外推斜率\textbf{强}，我们证明现行独立传递低估了误差，并给出恢复覆盖率的统计--ML 修正处方。
+
+\newpage
+\section{II. Background \& What Will Be Done（具体背景与执行内容）}
+
+\subsection{1. 数据底座（真实对撞数据 + 同探测器全模拟）}
+项目全部基于公开的 \textbf{CMS 2016 Open Data}（真实质子对撞数据 + 同探测器 GEANT4 全模拟）：
+\begin{itemize}
+  \item \textbf{真实对撞数据（标定控制区）：} 无偏双缪子触发的 $Z \to \mu^+\mu^-$ 事例（\texttt{DoubleMuon}），直接从底层重建径迹自建 $K_S^0 \to \pi^+\pi^-$ 配对（避开预选二级顶点自带的筛选偏置），按格测量 Data/MC 效率比、顶点重建因子与空间起伏。
+  \item \textbf{GEANT4 全模拟（ML 基准与覆盖率试金石）：} 位移希格斯衰变信号（$H \to SS \to 4b$，对照 $m_S = 40\text{ GeV}$ 与 $15\text{ GeV}$）对抗真实 Drell--Yan 喷注本底。本底按事件号严格切成\textbf{互不重叠的三份}（SF 分母 / 模型训练 / 最终检验），彻底杜绝数据泄露。
+  \item \textbf{极简工程管道：} 原始 CERN 数据流式边读边筛为紧凑的 \textbf{Parquet / HDF5}（表格特征 + 变长径迹点云），所有统计建模与深度学习均在标准 \textbf{Python（\texttt{PyTorch}、\texttt{LightGBM}、\texttt{SciPy}/\texttt{NumPy}）}中完成。
+\end{itemize}
+
+\subsection{2. 三大核心研究模块（DS / 统计 / ML 核心发力点）}
+\begin{enumerate}
+  \item \textbf{分层空间--斜坡联合标定与关联缺失建模（Statistics / UQ）：}\\
+  构建按探测层分格的效率函数 $S_k(|d_0|, |\eta|, p_T)$（含\textbf{中心与宽度可浮动的斜坡} + \textbf{$\ln p_T$ 外推斜率}），并与空间起伏图 $m_k(\eta, \phi, \text{run})$ 做\textbf{一次联合拟合}（约束加权均值 $\sum_c w_c m_k(c) = 1$ 以杜绝双重计入）。用 \textbf{Bernoulli-Copula 关联丢弃模型} 精确刻画同喷注内关联径迹丢失（保证单条边缘存活率恒为 $a_i$、同格两径迹丢失相关系数精确为 $\rho$）：
+  \[
+    a_i = 0.95 \cdot S_k(|d_0|, |\eta|, p_T)\, m_k(c), \quad
+    B_{jkc} \sim \mathrm{Bernoulli}(\rho), \quad V_{jkc}, V_i \sim U(0,1), \quad
+    \text{保留 } i \iff \big(B_{jkc} ? V_{jkc} : V_i\big) < a_i,
+  \]
+  直接由真实数据中成对产额比 $R_2$ 对单径迹占有率比 $R_1$ 的标度斜率（$\mathrm{d}\ln R_2/\mathrm{d}\ln R_1 = 2 - \rho$）反推 $\rho$。在 \textbf{36 个结构化留出外推任务}（层间隙 $\times$ $|d_0|$ 留出边界 $\times$ $|\eta|$ 区间，奇数事件定标、偶数事件检验）上验证真实数据外推残差，并可选对比标准平滑 \textbf{SNGP / GP} 在斜坡处的欠覆盖失效。
+
+  \item \textbf{分布偏移下的公平 ML 架构基准（Deep Learning）：}\\
+  严格对比 \textbf{\texttt{LightGBM}}（同样喂入喷注汇总特征 + 手工聚合的成对 3D 最近距离 DOCA 特征，确保比的是\textbf{点云架构容量}而非输入不对等）与轻量级 \textbf{Particle Transformer（\texttt{ParT}）+ 显式成对 3D DOCA 几何注意力偏置}，每档至少 \textbf{5 个随机种子}。预注册主指标：同时报告固定误报率（$\epsilon_B \in \{10^{-3}, 10^{-4}\}$）与固定召回率（$\epsilon_S = 50\%$），不拿 AUC 当主指标，全面打靶：（a）径迹独立丢、（b）同喷注关联丢、（c）背景侧失准（由数据控制区自由拟合）。
+
+  \item \textbf{频繁主义覆盖率压力测试与亮度外推律（Statistical Inference）：}\\
+  模块 1 到模块 3 只保留\textbf{唯一接口}（分格 SF 表 + 协方差 + 关联丢失先验），下游做分箱模板 Profile Likelihood 推断（可选拓展对比 \textbf{Hybrid Neural SBI / Latent Categories}），并通过 $\ge 200$ 次\textbf{模型外真值注入（Out-of-Model Toys）} 审计频繁主义覆盖率。\textbf{核心收官图：} 定量画出``偏差 / 统计误差''以及\textbf{名义 68\% 置信区间跌破 60\% 实际覆盖率所需的临界信号事例数 $N_{\mathrm{sig}}$}。
+\end{enumerate}
+
+\subsection{3. 核心验证节点与最终产出（Key Milestones \& Deliverables）}
+\begin{itemize}
+  \item \textbf{Phase 0（2026 年 12 月底 —— 数据与物理链路验货）：} 跑通在线 CMS 信号与真实 \texttt{DoubleMuon} 流式提取、3.8\,T 螺旋线外推真值匹配与自建 $K_S^0$ 质量拟合，确认各半径层径迹效率、$S/B$ 与背景有效统计量达标。
+  \item \textbf{Phase 1（2027 年 1 月 31 日 —— 首期 3 张图 MVP）：}
+    （1）真实 CMS 2016 自建 $K_S^0$ 分格 SF、斜坡拟合、顶点项 $g(r)$ 与沿 $|d_0|$ 留出检验图；
+    （2）重/轻 LLP（$m_S = 40$ 对照 $15\text{ GeV}$）的三维 $(r, |d_0|, p_T)$ $K_S^0$ 支撑覆盖图；
+    （3）\texttt{LightGBM} vs.\ \texttt{ParT + 3D DOCA} 在独立丢失、关联丢失与 $p_T$ 外推下的信号效率偏差对比图。
+  \item \textbf{Phase 2（2027 年 2 月 -- 5 月 —— 完整基准与覆盖率审计）：} 完成 5 种子完整对比、背景自由拟合控制区、36 项外推留出检验与 $\ge 200$ 次模型外 Toy 覆盖率审计，产出临界信号量 $N_{\mathrm{sig}}$ 收官图（并择优补齐平滑 SNGP 与 Latent Categories 消融）。
+  \item \textbf{Phase 3（2027 年 6 月 -- 8 月 —— 论文撰写与开源）：} 冻结全部实验结果，完成投稿（NeurIPS ML4PS \& JHEP / PRD）并开源轻量 Parquet 基准数据集与复现代码。
+\end{itemize}
+
+\end{document}

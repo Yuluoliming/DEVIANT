@@ -1,0 +1,97 @@
+{
+ "name": "stage2c_rules",
+ "version": 1,
+ "purpose": "Stage 2C (Paper-Freeze revision): enlarged LO DY 35670 K_S0 template MC, calibration interface v2p2 with a bounded pT extrapolation as main model, a per-point refitted saturation scan and an absolute-scale nuisance on every track; downstream results with the frozen joint 5-seed taggers (no retraining) split by c tau, with the r < 4.4 cm slope assumption explicit, asymmetric bootstrap intervals and three pre-drop baselines; T2 with many hash salts; T5 out-of-model toys redone without the circular noise; final paper figures.",
+ "disclosure": {
+  "written_after": "all Stage 2A v2 / v2.1 and Stage 2B results and the external Stage 2 review were seen. The review measured, with project code plus its own scratch K_S0 table of the LO eval third: beta_1 = 0.133 / 0.082 / 0.060 / 0.091 for template thirds {0,1} / {0,2} / {1,2} / {0,1,2}, m40 nominal shift +8.7 / +4.1 / +2.0 / +5.6% (saturated +2.9 / -0.6 / -0.8 / +0.8%), the pre-drop base dependence, 200-replica bootstrap intervals, the c tau split and the 16-24 salt T2 numbers. All of these two-of-three template numbers were seen before this file was written.",
+  "bounded_main_model": "Making the bounded extrapolation l = ln(min(pT, 4 GeV) / 2 GeV) the main model is a physics choice made AFTER the external review (and after seeing that the unbounded nominal shift is driven by beta_1 template statistics). Physics reasons: the K_S0 reference-region legs that measure the slope have 9.7% of their pT above 4 GeV and 3.1% above 8 GeV, the MC efficiency reaches its plateau above 3-4 GeV, and S <= 1 / eps_MC ~ 1.2 bounds any efficiency ratio. The unbounded nominal model is kept as a stress-test variant only; the Stage 2B statement that 'nominal under-covers' is withdrawn (it was a construction artefact of the Stage 2B toys).",
+  "absolute_scale": "the +-2.3% absolute tracking-efficiency nuisance follows the order of the CMS results arXiv:1811.10021 / CMS-DP-2018-050; the paper text will be checked against the originals by the author; the transfer from prompt tracks to the K_S0 reference region is NOT measured here. Stage 2A/2B applied it only to r < 4.4 cm and unmatched tracks; this was a bug (every S at r >= 4.4 cm is defined relative to the reference region), fixed here: it applies to every track.",
+  "template_sensitivity": "the four template-set numbers are recomputed with project code (data/stage2c/ks_mc2.parquet built by the frozen prepare_ks recipe from the existing Gate 0 K_S0 candidate files, third 2 only, K_S0 candidates only); they were already known from the review when this file was written.",
+  "toys": "the sixth truth family F6 and the new toy noise / interval construction were designed after the review pointed at the circularity of the Stage 2B toys; no Stage 2C toy was run before freezing.",
+  "references": "arXiv:2409.10806 (CMS, 13.6 TeV, 34.7 fb-1): signal region 3 observed vs 3.34 +- 1.28 expected background; its 'GNN modeling' signal-yield uncertainty of 4-14% comes from data vs QCD-multijet score differences and is used only as an order-of-magnitude reference, never as a like-for-like comparison."
+ },
+ "user_decisions_2026_12_17_stage2c": {
+  "no_retraining": "the frozen joint 5-seed LightGBM and ParT + 3D DOCA models of Stage 2B (models/stage2b/*_joint_seed1{1..5}) and the Stage 2B task-1 thresholds (outputs/stage2b/eval_joint.json) are used unchanged",
+  "new_data": "only the frozen manifest configs/manifests/stage2c_dy_ks_extra.json (180 new online LO DY 35670 files) is read, through the K_S0-only reader; nothing else is downloaded",
+  "eval_third": "the LO eval third (event % 3 == 2) of the 60 Gate 0 files is never read as jets by Stage 2C code except the frozen Stage 2B eval-jet tables for the background efficiency (as Stage 2B); its K_S0 candidates enter only the template-sensitivity table",
+  "recipe_unchanged": "9-bin K_S0 pT x 3 |eta| normalisation, parent k per (gap, |eta| band, probe pT bin), empirical-Bayes shrunk spatial maps, exact P(both) pair factor, high-density K_S0 recipe, frozen K_S0 cuts (configs/ks_cuts_0b.json): all as v2.1 (calibrate_v2p1.py functions imported unchanged)",
+  "pause": "after outputs/stage2/stage2c_report.md, outputs/stage2/stage2c_summary.json and outputs/paper_figs_v3/; the package then goes to external Paper-Freeze review"
+ },
+ "manifest": {
+  "file": "configs/manifests/stage2c_dy_ks_extra.json",
+  "rule": "180 files = spread(online files of a fresh portal query minus the 60 Gate 0 files, sorted by name); the query answer is stored in outputs/stage2c/catalog_35670_query.json (933 files, all online, same names and sizes as configs/catalog_35670.json)",
+  "reader": "deviant.skim_ks2c (K_S0-only: EventAuxiliary, beam spot, PV positions and ndof, the 14 Step 0B packedPFCandidates split leaves without packed covariance, lostTracks, eleTracks, slimmedKshortVertices, generator weight). Exactness checked before freezing on 8000 events of an already-read Gate 0 file: every column of the K_S0 candidate tables and of the event table identical to the frozen chain (outputs/stage2c/validate_ks_reader.json)",
+  "streaming": "6 processes x 8 keep-alive connections per file, at most 16 HTTP transfers in flight over all processes; output data/stage2c/ks_skims/<name8>/ (events, ks_all, ks_sel10, stats.json with sha256 and integrity checks); raw MiniAOD never written",
+  "use": "all events of the 180 files (every event % 3) are K_S0 template events; generator weight x the frozen Stage 1 PU table (configs/pu_table_stage1_lo.json, configs/pu_reweight_rule_stage1.json)"
+ },
+ "templates": {
+  "sensitivity_table": {
+   "what": "full v2.1-recipe b = 0 calibration of golden DoubleMuon data with templates = LO DY 60-file thirds {0,1}, {0,2}, {1,2}, {0,1,2}; beta_1 (nominal and 4 GeV bounded) with its fit error, chi2, and the downstream central shift (joint LightGBM and ParT, 5 seeds, mS = 40 and 15, eps_B = 1e-3, base 0.85, nominal and bounded 4 GeV)",
+   "purpose": "show that the Stage 2A/2B +8.7% headline is a template-statistics fluctuation"
+  },
+  "main": "templates = 60-file thirds {0,1} (data/stage2/ks_mc01.parquet, unchanged) + all events of the 180 new files (data/stage2c/ks_mc_new.parquet, frozen prepare_ks recipe, legs pT > 1 GeV); the 60-file third 2 never enters the main calibration",
+  "target": "report sigma(beta_1) and its split into data and template statistics (bootstrap with data-only and MC-only Poisson weights, 50 replicas each); goal: template part <= data part"
+ },
+ "calibration_v2p2": {
+  "code": "scripts/stage2c/calibrate_v2p2.py: imports scripts/stage2/calibrate_v2p1.py and replaces only (a) the template table, (b) the variant list, (c) the closure sample definitions",
+  "variants": {
+   "bounded_p": "l_p = ln(min(pT, p) / 2 GeV) for p in {3, 4, 5, 6, 8} GeV; for every p a complete own refit exactly like the v2.1 saturated variant: own isotropy beta_1, own F_ref, own binned fit, own joint spatial map (2 iterations), own close-pair and density ratios, own sideband refit (b = 0)",
+   "main": "p = 4 GeV ('bounded'), the main model",
+   "stress": "unbounded l = ln(pT / 2 GeV) ('nominal' of v2.1), stress-test variant only"
+  },
+  "replicas": "main: b = 0..200 (b = 0 nominal fit; b >= 1 Poisson(1) weights on data events and on template events, gap normalisation nuisances, exactly as v2.1) for p = 4 and the unbounded stress variant; p in {3, 5, 6, 8}: b = 0..50. b = 0 also: rho grid {0, 0.2, 0.35, 0.5, 0.7, 1} refits (p = 4 and unbounded), holdout tasks (literal and bootstrap) for model (p = 4), model_nom (unbounded), const, none",
+  "beta1_split": "b = 201..250: data-only Poisson weights; b = 251..300: template-only Poisson weights (p = 4 and unbounded); sigma_data and sigma_template of beta_1",
+  "closure": {
+   "samples": "P = 60-file thirds {0,1}; Q = 40 new files chosen by the spread rule among the 180 (sorted by name); R = the other 140 new files",
+   "null": "pseudo-data = P (weighted, truth S = 1), templates = Q + R",
+   "swap": "pseudo-data = Q, templates = P + R (template and pseudo-data sizes as in null within ~5%)",
+   "replicas": "b = 0..40 each, variants p = 4 and unbounded",
+   "use": "Fig 1b symmetric MC-MC closure; budget item closure_bias |b| = |(Delta_null + Delta_swap) / 2| with its replica error"
+  },
+  "abs_scale": "eps_abs = +-0.023 on EVERY track (matched at any r and unmatched), fully correlated; item = half the difference of the +- evaluations",
+  "interface": "outputs/stage2/calibration_interface_v2p2.{json,npz}, frozen at export; v1, v2, v2.1 interfaces untouched. Contents as v2.1 plus every bounded_p variant, the 200 replica parameter vectors (beta, binned, maps, density) of p = 4 and unbounded, the template-set table and the beta_1 split; per-track factor deviant.iface2c.per_track_s (p, slope switch, eps_abs on every track)"
+ },
+ "downstream": {
+  "taggers": "joint LightGBM and joint ParT (5 seeds, seed mean; seed sd reported), Stage 2B thresholds (eps_B = 1e-3 primary, eps_S = 50% secondary) held fixed, background never shifted",
+  "shift": "Stage 2B coupled evaluator (literal copula, rho = 0 unless stated, grouping (a), keep iff U < min(1, base x s), reference s = 1 with the same hashes)",
+  "headline": "the Data/MC efficiency ratio R = eps_S(calibrated) / eps_S(MC) = 1 + Delta with its asymmetric 68% calibration envelope; the statement is whether R is compatible with 1, not a correction",
+  "views": "signal eval jets of mS = 40 and mS = 15: all, c tau = 10 mm, c tau = 100 mm; each with the raw sample mixture and with production modes equally weighted (every (mode, c tau) cell of the view carries the same total weight)",
+  "slope_switch": "A: beta_1 l applied to every track (r < 4.4 cm matched and unmatched included, as v2.1); B: the slope applied only to matched tracks with truth r >= 4.4 cm (r < 4.4 cm matched keep their gap-1 binned factor, unmatched get 1; both keep eps_abs). Both reported side by side for every core number; A is the reference column, B - A is listed as the explicit 'r < 4.4 cm slope assumption' line and NOT added in quadrature",
+  "intervals": "the 200 main replicas (b = 1..200) propagated directly (each replica's own beta, binned vector, maps and density): 16 / 50 / 84% quantiles -> asymmetric statistical (+ template) interval around the b = 0 value; Gaussian +-sigma of cov_total no longer used for headline intervals",
+  "items_outside_bootstrap": "abs scale (every track), rho envelope (b = 0 rho grid refits, literal copula at that rho), close pair, high-density sparse term, sideband method shift (b = 0 sideband refit minus fit-yield fit), closure bias |b| (v2p2 null / swap), extra tracks |Delta| (task 4), saturation-point envelope max_p |Delta(p) - Delta(4)| over p in {3, 5, 6, 8}; total up / down = quadrature of the bootstrap half-interval on that side and the items",
+  "baselines": "core shift and budget at base 0.95, 0.90 and 0.85 (bootstrap intervals for slope switch A at all three, for B and the unbounded stress variant at 0.85); linear extrapolation in base of the three points to base 1.0 (also quadratic, reported); headline column base 0.85 as Stage 2B, with the extrapolated 1.0 value and the 1.0 / 0.85 sensitivity ratio of task T2 next to it",
+  "regions": "Stage 2B five-region three-column table per c tau view (mS = 40 and 15, LightGBM and ParT, p = 4 and unbounded)"
+ },
+ "t2_loss": {
+  "salts": "copula hash salts 0..15 for mS = 40 and 0..23 for mS = 15 (deviant.copula.keep salt argument); mean over salts with the standard error, and the single-salt sd",
+  "bases": "no pre-drop (base 1.0: keep iff U < min(1, s)) and base 0.85; s = 0.99 on every track",
+  "rho": "{0, 0.2, 0.35, 0.5, 0.7, 1.0}, groupings cell and whole jet",
+  "taggers": "joint LightGBM, joint ParT, Stage 1B LightGBM and ParT (comparison), explicit >= 5-track vertex (Stage 2B definition)",
+  "output": "loss per 1% track loss, vertex / tagger ratio, continuous rho curves (Fig 3 a, b at base 1.0)"
+ },
+ "t4_extra_tracks": "Stage 2B task-4 rates and injection reused (no new injection); signed Delta in the tables, |Delta| in the total; Delta re-evaluated per c tau view on the stored Stage 2B injected tables if available, otherwise quoted for all jets only. Caption: isolated-muon cones (relative isolation < 0.25) select low-density environments, so the rate excess is a lower bound",
+ "t5_toys": {
+  "n": "240 = 6 families x 40; seeds np.random.default_rng(20261219 + 1000 f + i)",
+  "families": "F1-F5 exactly as configs/stage2b_rules.json task5_toys.families; F6_inner_flat: S = 1 + a_g ln(min(pT, p0) / 2 GeV) for tracks with r >= 4.4 cm and S = 1 (no slope) for r < 4.4 cm, p0 ~ U(3, 12) GeV, a ~ +-U(0.03, 0.10), a_g = a c_g with c_g ~ U(0.5, 1.5) per gap; truth clipped to [0.5, 1 / 0.85] as Stage 2B",
+  "noise": "no noise is drawn from any covariance. Toy i: pseudo-data = sample P (60-file thirds {0,1}) with weights wpu x truth pair weight x Poisson(1) (seed i), templates = Q + R (all 180 new files) with weights wpu x Poisson(1) (seed i, independent stream): an independent bootstrap realisation of both samples per toy. Its calibration (reduced v2p2 recipe: parent k, normalisation, isotropy beta_1, binned fits, joint maps, density; p = 4 and unbounded) gives Delta_pred directly",
+  "sigma_toy": "K = 8 further bootstrap replicas of the same toy (Poisson weights on top of the toy's own weights), each recalibrated: sigma_toy = sd over the 8 replicas at the toy's own state; 68% and 95% intervals Delta_pred +- t_{7} sigma_toy (t = 1.077, 2.365) for 'stat'; the 'full' interval adds the toy-world items |b| (v2p2 closure) and the saturation envelope of the real-data budget in quadrature",
+  "truth": "Delta_true = Delta(S_true) on the mS = 40 signal eval jets (base 0.85, literal copula, rho = 0 except F5), all jets and per c tau view",
+  "budgets": "(i) none, sigma = MC statistical error of Delta (jet bootstrap); (i*) none with the same sigma as (ii) full; (ii) v2p2 bounded p = 4 (slope switch A and B); (iii) unbounded stress variant",
+  "metrics": "coverage 68 / 95 with binomial errors, tails P(pull > 1), P(pull < -1), per family; RMS(Delta_pred - Delta_true) per budget; the response-vs-parameter-error comparison: RMS(Delta_pred - Delta_true) vs median sigma_toy",
+  "baselines": "truth and prediction also at base 0.95 and 0.90 for the truncation check (same toys)"
+ },
+ "figures": {
+  "skill": ".agents/skills/hep-plotting/SKILL.md (read before plotting); output outputs/paper_figs_v3/*.pdf + 300 dpi .png; label 'CMS Open Data', no internal review history, version labels or long footnotes inside figures (these go to captions in the report)",
+  "fig1a_calibration_sf_map": "binned SF, high-statistics beta (with the template-set table), saturation scan, high-density K_S0, spatial-map shrinkage",
+  "fig1b_extrapolation_closure": "three holdout task classes (pulls, model vs const vs none; the pT tasks are stated in the text to have model RMS = no-calibration RMS = 1.40) and the symmetric MC-MC closure",
+  "fig2_3d_coverage": "Stage 2A coverage figure restyled (same numbers), internal wording removed",
+  "fig3_tagger_shift_budget": "(a, b) multi-salt base-1.0 tagger vs >= 5-track vertex rho curves; (c) five regions split by c tau; (d, e) budget with asymmetric bootstrap error bars (bounded main model, saturation scan, r < 4.4 switch, abs scale on every track); (f) Z -> mu mu data / MC at 1e-2 labelled as generator dependence (LO vs aMC@NLO)",
+  "fig4_toy_coverage_benchmark": "six-family toy coverage incl. the same-sigma no-calibration control, response error vs parameter error, 0.95 / 0.90 / 0.85 truncation; scaling only where N_sig is large (no N = 3 mark on the Gaussian 1/sqrt(N) axis; 2409.10806 quoted as 3 observed / 3.34 +- 1.28 background in the caption); 4-14% band labelled as an order-of-magnitude reference (data vs QCD multijet score differences)"
+ },
+ "outputs": {
+  "dir": "outputs/stage2c/ (json), data/stage2c/ (K_S0 tables, replicas, scores, toys)",
+  "report": "outputs/stage2/stage2c_report.md",
+  "summary": "outputs/stage2/stage2c_summary.json",
+  "tests": "tests/test_stage2c.py"
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "features": [
+  "jet_pt",
+  "jet_eta",
+  "jet_mass",
+  "n_trk",
+  "n_hp",
+  "n1hp",
+  "n_sig3",
+  "n_sig5",
+  "n_sig10",
+  "sig_top1",
+  "sig_top2",
+  "sig_top3",
+  "sigz_top1",
+  "sigz_top2",
+  "sigz_top3",
+  "sig_med",
+  "adxy_max",
+  "adxy_med",
+  "sdxy_med",
+  "ptfrac_sig3",
+  "n_nopix",
+  "n_lostinner",
+  "chi2n_mean",
+  "n_lost",
+  "p_n",
+  "p_doca_min",
+  "p_doca_q10",
+  "p_doca_q25",
+  "p_doca_q50",
+  "p_n_doca020",
+  "p_n_doca050",
+  "p_n_doca100",
+  "p_ntrk_doca050",
+  "p_rxy_med_doca050",
+  "p_best_rxy",
+  "p_best_cos2d",
+  "p_best_mass",
+  "p_best_ppt",
+  "pd_n",
+  "pd_doca_min",
+  "pd_doca_q10",
+  "pd_doca_q25",
+  "pd_doca_q50",
+  "pd_n_doca020",
+  "pd_n_doca050",
+  "pd_n_doca100",
+  "pd_ntrk_doca050",
+  "pd_rxy_med_doca050",
+  "pd_best_rxy",
+  "pd_best_cos2d",
+  "pd_best_mass",
+  "pd_best_ppt"
+ ],
+ "n_train": {
+  "sig": 33909,
+  "bkg": 100682
+ },
+ "n_val": {
+  "sig": 8634,
+  "bkg": 17839
+ },
+ "seeds": {
+  "11": {
+   "best_iteration": 310,
+   "val_logloss": 0.19740754893323864,
+   "seconds": 2.7,
+   "model": "models/stage1b/lgbm_seed11.txt"
+  },
+  "12": {
+   "best_iteration": 289,
+   "val_logloss": 0.19813682424686008,
+   "seconds": 2.6,
+   "model": "models/stage1b/lgbm_seed12.txt"
+  },
+  "13": {
+   "best_iteration": 306,
+   "val_logloss": 0.1978583774101125,
+   "seconds": 2.7,
+   "model": "models/stage1b/lgbm_seed13.txt"
+  },
+  "14": {
+   "best_iteration": 330,
+   "val_logloss": 0.1970105101093016,
+   "seconds": 2.7,
+   "model": "models/stage1b/lgbm_seed14.txt"
+  },
+  "15": {
+   "best_iteration": 314,
+   "val_logloss": 0.1974365551968926,
+   "seconds": 2.8,
+   "model": "models/stage1b/lgbm_seed15.txt"
+  }
+ },
+ "gain_importance_last_seed": {
+  "pd_n_doca050": 0.2482,
+  "pd_n_doca100": 0.0945,
+  "sig_top2": 0.0936,
+  "pd_best_cos2d": 0.0551,
+  "sig_med": 0.0453,
+  "sigz_top3": 0.0402,
+  "sig_top3": 0.0388,
+  "pd_rxy_med_doca050": 0.0346,
+  "pd_doca_q10": 0.0338,
+  "sig_top1": 0.0289,
+  "pd_best_ppt": 0.0271,
+  "sigz_top2": 0.0219,
+  "pd_doca_q25": 0.02,
+  "ptfrac_sig3": 0.0164,
+  "jet_pt": 0.0156,
+  "p_best_cos2d": 0.0146,
+  "adxy_med": 0.0112,
+  "pd_doca_min": 0.0105,
+  "p_rxy_med_doca050": 0.0103,
+  "pd_doca_q50": 0.0099
+ }
+}
