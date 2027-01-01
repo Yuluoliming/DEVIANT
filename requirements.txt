@@ -1,0 +1,17 @@
+# Core scientific & HEP analysis dependencies tested for DEVIANT
+# Python 3.10+ (tested on Windows 10/11 x86_64 with Python 3.10.0)
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.3.3
+pyarrow==25.0.1
+uproot==5.7.6
+awkward==2.13.0
+lightgbm==4.7.0
+torch==2.11.0+cu126
+scikit-learn==1.7.2
+matplotlib==3.10.9
+mplhep==1.2.1
+fonttools==4.63.0
+Pillow==12.2.0
+pytest==8.4.2
+threadpoolctl==3.8.0

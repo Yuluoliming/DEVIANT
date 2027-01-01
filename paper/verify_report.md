@@ -1,11 +1,11 @@
 # verify_paper.py: PASS
 
-2026-12-31 23:42:35, 34 pages, 1542 number keys (1946 used in main.tex) from 28 frozen files.
+2027-01-01 00:41:23, 34 pages, 1542 number keys (1987 used in main.tex) from 28 frozen files.
 
 | Check | Result | Details |
 |---|---|---|
-| 1a numbers.tex equals the regeneration from the frozen sources | PASS | keys = 19502; rev1_keys = 4354; rev2_keys = 4517; rev3_keys = 2420; rev4_keys = 2249; rev5_keys = 555; rev6_keys = 1088; rev6f_keys = 395; sources = 28 |
-| 1b every number key used in main.tex is defined | PASS | used = 1946 |
+| 1a numbers.tex equals the regeneration from the frozen sources | PASS | keys = 20104; rev1_keys = 4354; rev2_keys = 4517; rev3_keys = 2420; rev4_keys = 2249; rev5_keys = 555; rev6_keys = 1088; rev6f_keys = 395; rev7f_keys = 602; sources = 28 |
+| 1b every number key used in main.tex is defined | PASS | used = 1987 |
 | 1c generated values agree with the frozen manifest text | PASS | compared = 102 |
 | 2 no hand-written result number in main.tex | PASS |  |
 | 3 disclosure markers D1-D30 | PASS | found = 30 |

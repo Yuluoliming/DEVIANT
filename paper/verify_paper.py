@@ -41,6 +41,7 @@ NUMBERS_REV3_FMT = PAPER / "numbers_rev3_fmt.tex"
 NUMBERS_REV4_FMT = PAPER / "numbers_rev4_fmt.tex"
 NUMBERS_REV5_FMT = PAPER / "numbers_rev5_fmt.tex"
 NUMBERS_REV6_FMT = PAPER / "rev6_fmt.tex"
+NUMBERS_REV7_FMT = PAPER / "rev7_fmt.tex"
 USED: "OrderedDict[str, str]" = OrderedDict()   # source file -> sha256
 
 
@@ -1490,6 +1491,231 @@ def tex_rev6_fmt() -> str:
     return "\n".join(L)
 
 
+K7F: "OrderedDict[str, tuple[str, float | str]]" = OrderedDict()
+
+
+def build_rev7_fmt() -> "OrderedDict[str, tuple[str, float | str]]":
+    """Build publication-formatted rev7f.* macros deterministically from outputs/rev7/{rev7_z_set1,rev7_diagnostics}.json."""
+    K7F.clear()
+    pd = OUT / "rev7/rev7_diagnostics.json"
+    pz = OUT / "rev7/rev7_z_set1.json"
+    if not pd.exists():
+        return K7F
+    dd = json.loads(pd.read_text(encoding="utf-8"))
+
+    def put7(key, text, val):
+        assert re.fullmatch(r"[A-Za-z0-9_.]+", key), key
+        assert key not in K7F, f"duplicate rev7f key {key}"
+        K7F[key] = (text, val)
+
+    def fnum(key, x, dec, sign=False, scale=1.0):
+        v = float(x) * scale
+        t = rounded(v, dec)
+        if sign and not t.startswith("-"):
+            t = "+" + t
+        put7(key, t, v)
+
+    def fint(key, n):
+        n = int(round(float(n)))
+        put7(key, f"{n:,}".replace(",", r"\,") if n >= 10000 else str(n), n)
+
+    def fsci(key, x, dec=1):
+        v = float(x)
+        e = math.floor(math.log10(abs(v)))
+        put7(key, rf"{rounded(v / 10 ** e, dec)}\times10^{{{e}}}", v)
+
+    # 1. Zero-removal Delta R^(1) full 68% envelopes
+    dr = dd["zero_removal_delta_r1"]
+    for m in ("40", "15"):
+        for mk, mn in (("TT", "TT"), ("FF", "FF"), ("Bs", "B_strict"), ("R5", "R5_only")):
+            for tk, tn in (("b", "bdt"), ("p", "part")):
+                R = dr[m][mn][tn]
+                fnum(f"rev7f.dr1.m{m}.{mk}.{tk}.c", R["central_pct"], 2, sign=True)
+                fnum(f"rev7f.dr1.m{m}.{mk}.{tk}.c1", R["central_pct"], 1, sign=True)
+                fnum(f"rev7f.dr1.m{m}.{mk}.{tk}.bu", R["boot_up_pct"], 2)
+                fnum(f"rev7f.dr1.m{m}.{mk}.{tk}.bd", R["boot_down_pct"], 2)
+                fnum(f"rev7f.dr1.m{m}.{mk}.{tk}.tu", R["total_up_pct"], 2)
+                fnum(f"rev7f.dr1.m{m}.{mk}.{tk}.td", R["total_down_pct"], 2)
+                fnum(f"rev7f.dr1.m{m}.{mk}.{tk}.tu1", R["total_up_pct"], 1)
+                fnum(f"rev7f.dr1.m{m}.{mk}.{tk}.td1", R["total_down_pct"], 1)
+                if mk in ("TT", "FF", "R5"):
+                    for ik, iname in (("abs", "abs_scale"), ("method", "yield_method"), ("psat", "p_sat"),
+                                      ("clo", "closure"), ("dens", "density"), ("pair", "close_pair"),
+                                      ("rho", "rho"), ("extra", "extra_tracks")):
+                        fnum(f"rev7f.dr1.m{m}.{mk}.{tk}.{ik}", R["items_pct"][iname], 2)
+
+    # 2. Unified seed+jet vertex/tagger ratios
+    uv = dd["unified_vertex_ratios"]
+    for m in ("40", "15"):
+        for r, rk in (("rho0", "i"), ("rho1", "c")):
+            VR = uv[m]["respective_wp"][r]["vertex"]
+            fnum(f"rev7f.vx.m{m}.res.{rk}.v.l", VR["mean_pct"], 2)
+            fnum(f"rev7f.vx.m{m}.res.{rk}.v.lt", VR["total_sd_pp"], 2)
+            for tk, tn in (("b", "bdt"), ("p", "part")):
+                T = uv[m]["respective_wp"][r][tn]
+                fnum(f"rev7f.vx.m{m}.res.{rk}.{tk}.l", T["loss_mean_pct"], 2)
+                fnum(f"rev7f.vx.m{m}.res.{rk}.{tk}.lt", T["loss_total_sd_pp"], 2)
+                fnum(f"rev7f.vx.m{m}.res.{rk}.{tk}.r", T["vtx_over_tag_mean"], 2)
+                fnum(f"rev7f.vx.m{m}.res.{rk}.{tk}.rs", T["vtx_over_tag_salt_se"], 2)
+                fnum(f"rev7f.vx.m{m}.res.{rk}.{tk}.rj", T["vtx_over_tag_jet_sd"], 2)
+                fnum(f"rev7f.vx.m{m}.res.{rk}.{tk}.rt", T["vtx_over_tag_total_sd"], 2)
+                E = uv[m]["equal_eps_S_vertex"][r][tn]
+                fnum(f"rev7f.vx.m{m}.eq.{rk}.{tk}.l", E["loss_mean_pct"], 2)
+                fnum(f"rev7f.vx.m{m}.eq.{rk}.{tk}.lt", E["loss_total_sd_pp"], 2)
+                fnum(f"rev7f.vx.m{m}.eq.{rk}.{tk}.r", E["vtx_over_tag"], 2)
+                fnum(f"rev7f.vx.m{m}.eq.{rk}.{tk}.rs", E["salt_se"], 2)
+                fnum(f"rev7f.vx.m{m}.eq.{rk}.{tk}.rj", E["jet_sd"], 2)
+                fnum(f"rev7f.vx.m{m}.eq.{rk}.{tk}.rt", E["total_sd"], 2)
+        fnum(f"rev7f.vx.m{m}.zwp.b", uv[m]["zero_rem_fixed_wp"]["bdt"]["eps_S_pct"], 1)
+        fnum(f"rev7f.vx.m{m}.zwp.p", uv[m]["zero_rem_fixed_wp"]["part"]["eps_S_pct"], 1)
+        fnum(f"rev7f.vx.m{m}.zwp.v", uv[m]["zero_rem_fixed_wp"]["vertex_eps_S_pct"], 1)
+
+    # 3. K0S candidate count reconciliation & 15 GeV eval-sample coverage
+    kc = dd["coverage_and_counts"]["ks_counts"]
+    for ck, cn in (("raw", "data_raw_parquet"), ("gold", "data_golden_parquet"), ("sel10", "data_sel10_total"),
+                   ("win", "data_sel10_window"), ("sb", "data_sel10_sidebands"), ("winpsb", "data_sel10_win_plus_sb"),
+                   ("gaps", "data_sel10_exclusion_gaps_tails"), ("mctot", "mc_sel10_total"),
+                   ("mcwin", "mc_sel10_window"), ("mcsb", "mc_sel10_sidebands"),
+                   ("mcwinpsb", "mc_sel10_win_plus_sb"), ("mcgaps", "mc_sel10_exclusion_gaps_tails")):
+        fint(f"rev7f.ks.{ck}", kc[cn])
+    for m in ("40", "15"):
+        EC = dd["coverage_and_counts"]["eval_sample_coverage"][m]
+        for ik, iname in (("njet", "n_jets"), ("ntrk", "n_tracks"), ("nmat", "n_matched")):
+            fint(f"rev7f.cov.m{m}.{ik}", EC[iname])
+        for fk, fname in (("r5um", "r5_unweighted_matched_pct"), ("r5wm", "r5_weighted_matched_pct"),
+                          ("r5ua", "r5_unweighted_all_pct"), ("r5wa", "r5_weighted_all_pct"),
+                          ("r1ua", "r1u_unweighted_all_pct"), ("r1wa", "r1u_weighted_all_pct"),
+                          ("r1um", "r1_unweighted_matched_pct"), ("r1wm", "r1_weighted_matched_pct"),
+                          ("r5g44u", "r5_given_rge44_unweighted_pct"), ("r5g44w", "r5_given_rge44_weighted_pct")):
+            fnum(f"rev7f.cov.m{m}.{fk}", EC[fname], 2)
+    AJ = dd["coverage_and_counts"]["all_jet_reference"]
+    fint("rev7f.cov.all15.njet", AJ["sig15_n_jets"])
+    fint("rev7f.cov.all15.ntrk", AJ["sig15_n_tracks"])
+    fint("rev7f.cov.all15.nmat", AJ["sig15_n_matched"])
+    fnum("rev7f.cov.all15.r5um", AJ["sig15_r5_unweighted_matched_pct"], 1)
+    fnum("rev7f.cov.all15.r5wm", AJ["sig15_r5_weighted_matched_pct"], 2)
+
+    # 4. Four-fold unscaled and sigma/sqrt(2) coverage + four-fold closure RMS
+    ms = dd["misc"]
+    for tk, tn in (("b", "bdt"), ("p", "part")):
+        TC = ms["toy_fourfold_coverage"][tn]
+        for bk, bn in (("un", "unscaled"), ("sq2", "debiased_sqrt2")):
+            B = TC[bn]
+            fnum(f"rev7f.ff.{tk}.{bk}.c68", B["cov68_mean"], 2)
+            fnum(f"rev7f.ff.{tk}.{bk}.c95", B["cov95_mean"], 2)
+            fnum(f"rev7f.ff.{tk}.{bk}.c68min", min(B["cov68_folds"]), 2)
+            fnum(f"rev7f.ff.{tk}.{bk}.c68max", max(B["cov68_folds"]), 2)
+            fnum(f"rev7f.ff.{tk}.{bk}.hw68", B["mean_hw68_pp"], 1)
+        fnum(f"rev7f.ff.{tk}.sigtoy", TC["median_sigma_toy_pp"], 2)
+        fnum(f"rev7f.ff.{tk}.mboot", TC["main_boot_avg_pp"], 2)
+        fnum(f"rev7f.ff.{tk}.ratio", TC["sigma_toy_over_main_boot"], 2)
+        fnum(f"rev7f.ff.{tk}.mscp", TC["main_stat_clo_psat_pp"], 2)
+        for m in ("40", "15"):
+            RM = ms["fourfold_closure_rms"][m][tn]
+            fnum(f"rev7f.rms.m{m}.{tk}.old", RM["old_twofold_pct"], 2)
+            fnum(f"rev7f.rms.m{m}.{tk}.rms", RM["fourfold_rms_pct"], 2)
+            fnum(f"rev7f.rms.m{m}.{tk}.rms1", RM["fourfold_rms_pct"], 1)
+            fnum(f"rev7f.rms.m{m}.{tk}.sd", RM["fourfold_sd_pct"], 2)
+            fnum(f"rev7f.rms.m{m}.{tk}.tu", RM["total_up_with_rms_pct"], 2)
+            fnum(f"rev7f.rms.m{m}.{tk}.td", RM["total_dn_with_rms_pct"], 2)
+            fnum(f"rev7f.rms.m{m}.{tk}.tu1", RM["total_up_with_rms_pct"], 1)
+            fnum(f"rev7f.rms.m{m}.{tk}.td1", RM["total_dn_with_rms_pct"], 1)
+
+    # 5. s[1,6,1], s[3,0,1], s[3,2,0] error reconciliation
+    for ck, cn, dec in (("a", "s[1,6,1]", 2), ("c", "s[3,0,1]", 2), ("d", "s[3,2,0]", 3)):
+        C = ms["cell_error_reconciliation"][cn]
+        fnum(f"rev7f.cell.{ck}.v", C["value"], dec)
+        fnum(f"rev7f.cell.{ck}.le", C["laplace_err"], 3)
+        fnum(f"rev7f.cell.{ck}.lp", abs(C["laplace_pull"]), 1)
+        fnum(f"rev7f.cell.{ck}.be", C["boot_stat_err"], 3)
+        fnum(f"rev7f.cell.{ck}.bp", abs(C["boot_stat_pull"]), 1)
+        fnum(f"rev7f.cell.{ck}.te", C["total_err"], 3)
+        fnum(f"rev7f.cell.{ck}.tp", abs(C["total_pull"]), 1)
+
+    # 6. MC-MC null/swap 57-dim Laplace chi2
+    mc = ms["mcmc_laplace_chi2"]
+    fnum("rev7f.mcmc.data.chi", mc["data_laplace_chi2"], 1)
+    fsci("rev7f.mcmc.data.p", mc["data_laplace_p"], 1)
+    fnum("rev7f.mcmc.null.chi", mc["null_laplace_chi2"], 1)
+    fnum("rev7f.mcmc.null.p", mc["null_laplace_p"], 2)
+    fnum("rev7f.mcmc.swap.chi", mc["swap_laplace_chi2"], 1)
+    fnum("rev7f.mcmc.swap.p", mc["swap_laplace_p"], 2)
+
+    # 7. Table XVIII paired slopes (including ParT p4_B and nom_A)
+    t18 = ms["table18_paired_slopes"]
+    for tk, tn in (("b", "lgbm"), ("p", "part")):
+        for vk, vn in (("A", "p4_A"), ("B", "p4_B"), ("U", "nom_A")):
+            V = t18[tn][vn]
+            for fk in ("F1", "F3", "F5", "F6"):
+                fnum(f"rev7f.t18.{tk}.{vk}.{fk}.b", V["families"][fk]["b"], 2)
+                fnum(f"rev7f.t18.{tk}.{vk}.{fk}.e", V["families"][fk]["b_err"], 2)
+            fnum(f"rev7f.t18.{tk}.{vk}.all.b", V["all"]["b"], 2)
+            fnum(f"rev7f.t18.{tk}.{vk}.all.e", V["all"]["b_err"], 2)
+            fnum(f"rev7f.t18.{tk}.{vk}.eq.b", V["equal_wts"]["b"], 2)
+            fnum(f"rev7f.t18.{tk}.{vk}.eq.e", V["equal_wts"]["b_err"], 2)
+
+    # 8. 3-track D* absolute-scale sensitivity
+    ds = ms["abs_scale_dstar_sensitivity"]
+    for tk, tn in (("b", "bdt"), ("p", "part")):
+        for sk, sn in (("full", "full_2p3"), ("sq3", "div_sqrt3"), ("d3", "div_3")):
+            S = ds[tn][sn]
+            fnum(f"rev7f.dstar.{tk}.{sk}.abs", S["abs_pct"], 2)
+            fnum(f"rev7f.dstar.{tk}.{sk}.tu", S["total_up_pct"], 2)
+            fnum(f"rev7f.dstar.{tk}.{sk}.td", S["total_down_pct"], 2)
+
+    # 9. Clean set-1-only Z vs non-Z control audit
+    if pz.exists():
+        zd = json.loads(pz.read_text(encoding="utf-8"))
+        zc = zd["counts"]
+        fint("rev7f.z.cnt.mc1.tot", zc["mc_set1_total"])
+        fint("rev7f.z.cnt.mc1.Z", zc["mc_set1_Z"])
+        fint("rev7f.z.cnt.mc1.nonZ", zc["mc_set1_nonZ"])
+        fnum("rev7f.z.cnt.mc1.Zfrac", zc["mc_set1_Z_frac"], 1, scale=100.0)
+        fint("rev7f.z.cnt.d.Z", zc["data_Z"])
+        fint("rev7f.z.cnt.d.nonZ", zc["data_nonZ"])
+        fint("rev7f.z.cnt.d.tot", zc["data_total"])
+        if "mc_set2_excluded" in zc:
+            fint("rev7f.z.cnt.mc2.excl", zc["mc_set2_excluded"])
+        if "mc_set2_est_Z_prev_misclassified" in zc:
+            fint("rev7f.z.cnt.mc2.misz", zc["mc_set2_est_Z_prev_misclassified"])
+        for sw in ("A", "B"):
+            for tk, tn in (("b", "lgbm_joint_B"), ("p", "part_joint_B")):
+                D = zd["Z_minus_nonZ_pp"][sw][tn]
+                fnum(f"rev7f.z.diff.{sw}.{tk}.c", D["central_pp"], 2, sign=True)
+                fnum(f"rev7f.z.diff.{sw}.{tk}.sd", D["boot"]["sd"], 2)
+                fnum(f"rev7f.z.Z.{sw}.{tk}", D["Z_central_pp"], 2, sign=True)
+                fnum(f"rev7f.z.nonZ.{sw}.{tk}", D["nonZ_central_pp"], 2, sign=True)
+        for tk, tn in (("b", "lgbm_joint_B"), ("p", "part_joint_B")):
+            ES = zd["equal_statistics_downsample_B_pp"][tn]
+            fnum(f"rev7f.z.ds.B.{tk}.m", ES["mean"], 2, sign=True)
+            fnum(f"rev7f.z.ds.B.{tk}.sd", ES["sd"], 2)
+            fnum(f"rev7f.z.ds.B.{tk}.q16", ES["q16"], 2, sign=True)
+            fnum(f"rev7f.z.ds.B.{tk}.q50", ES["q50"], 2, sign=True)
+            fnum(f"rev7f.z.ds.B.{tk}.q84", ES["q84"], 2, sign=True)
+            fint(f"rev7f.z.ds.B.{tk}.nex", ES["n_abs_exceeds_observed"])
+            fint(f"rev7f.z.ds.B.{tk}.n", ES["n"])
+        g2 = zd["gap2_mean_s"]
+        fnum("rev7f.z.g2.Z", g2["Z_central"], 3)
+        fnum("rev7f.z.g2.nonZ", g2["nonZ_set1_central"], 3)
+        fnum("rev7f.z.g2.diff", g2["diff_central"], 3, sign=True)
+        fnum("rev7f.z.g2.diffsd", g2["diff_boot"]["sd"], 3)
+        fnum("rev7f.z.g2.dsm", g2["downsample_minus_full_nonZ"]["mean"], 3, sign=True)
+        fnum("rev7f.z.g2.dssd", g2["downsample_minus_full_nonZ"]["sd"], 3)
+        ns = zd["negative_s_counts"]
+        fint("rev7f.z.negs.Z", ns["Z"])
+        fint("rev7f.z.negs.nonZ", ns["nonZ_set1"])
+        fint("rev7f.z.negs.sp", ns["sparse_set1"])
+    return K7F
+
+
+def tex_rev7_fmt() -> str:
+    L = ["% rev7_fmt.tex -- generated by paper/verify_paper.py from outputs/rev7/{rev7_z_set1,rev7_diagnostics}.json. Do not edit by hand."]
+    for k, (t, _) in K7F.items():
+        L.append(rf"\defV{{{k}}}{{{t}}}")
+    L.append("")
+    return "\n".join(L)
+
+
 # ------------------------------------------------------------------------------------------------- checks
 def cross_check() -> list:
     """Compare the generated values with the independent text of the freeze manifest and of the Stage 2C report."""
@@ -1624,12 +1850,14 @@ def main():
     build_rev4_fmt()
     build_rev5_fmt()
     build_rev6_fmt()
+    build_rev7_fmt()
     new = tex()
     new2f = tex_rev2_fmt()
     new3f = tex_rev3_fmt()
     new4f = tex_rev4_fmt()
     new5f = tex_rev5_fmt()
     new6f = tex_rev6_fmt()
+    new7f = tex_rev7_fmt()
     if a.write:
         if not NUMBERS.exists() or NUMBERS.read_text(encoding="utf-8") != new:  # keep the time stamp when nothing changed (check 6d)
             NUMBERS.write_text(new, encoding="utf-8", newline="\n")
@@ -1643,7 +1871,9 @@ def main():
             NUMBERS_REV5_FMT.write_text(new5f, encoding="utf-8", newline="\n")
         if K6F and (not NUMBERS_REV6_FMT.exists() or NUMBERS_REV6_FMT.read_text(encoding="utf-8") != new6f):
             NUMBERS_REV6_FMT.write_text(new6f, encoding="utf-8", newline="\n")
-        print(f"numbers.tex: {len(K)} keys; rev2f: {len(K2F)}; rev3f: {len(K3F)}; rev4f: {len(K4F)}; rev5f: {len(K5F)}; rev6f: {len(K6F)}")
+        if K7F and (not NUMBERS_REV7_FMT.exists() or NUMBERS_REV7_FMT.read_text(encoding="utf-8") != new7f):
+            NUMBERS_REV7_FMT.write_text(new7f, encoding="utf-8", newline="\n")
+        print(f"numbers.tex: {len(K)} keys; rev2f: {len(K2F)}; rev3f: {len(K3F)}; rev4f: {len(K4F)}; rev5f: {len(K5F)}; rev6f: {len(K6F)}; rev7f: {len(K7F)}")
     if a.numbers_only:
         n, bad = cross_check()
         print(f"cross-check with the frozen text: {n} values, mismatches {bad}")
@@ -1671,7 +1901,7 @@ def main():
                 if ln.startswith(r"\defV{"):
                     i = ln.index("}{")
                     store[ln[6:i]] = (ln[i + 2:-1], src_lbl)
-    all_K = {**K, **K_rev1, **K_rev2, **K_rev3, **K_rev4, **K_rev5, **K_rev6, **{k: (v[0], "rev2_compute_summary.json") for k, v in K2F.items()}, **{k: (v[0], "rev3_compute_summary.json") for k, v in K3F.items()}, **{k: (v[0], "rev4_compute_summary.json") for k, v in K4F.items()}, **{k: (v[0], "rev5_compute_summary.json") for k, v in K5F.items()}, **{k: (v[0], "rev6_compute_summary.json") for k, v in K6F.items()}}
+    all_K = {**K, **K_rev1, **K_rev2, **K_rev3, **K_rev4, **K_rev5, **K_rev6, **{k: (v[0], "rev2_compute_summary.json") for k, v in K2F.items()}, **{k: (v[0], "rev3_compute_summary.json") for k, v in K3F.items()}, **{k: (v[0], "rev4_compute_summary.json") for k, v in K4F.items()}, **{k: (v[0], "rev5_compute_summary.json") for k, v in K5F.items()}, **{k: (v[0], "rev6_compute_summary.json") for k, v in K6F.items()}, **{k: (v[0], "rev7_diagnostics.json") for k, v in K7F.items()}}
     used = set(re.findall(r"\\V\{([^}]*)\}", body))
     n, bad = cross_check()
     rev1_chk = subprocess.run([sys.executable, "-B", str(ROOT / "scripts/rev1/check_rev1_artifacts.py")], capture_output=True, text=True) if rev1_num.exists() else None
@@ -1691,7 +1921,8 @@ def main():
     rev4f_ok = (not K4F) or (NUMBERS_REV4_FMT.exists() and NUMBERS_REV4_FMT.read_text(encoding="utf-8") == new4f)
     rev5f_ok = (not K5F) or (NUMBERS_REV5_FMT.exists() and NUMBERS_REV5_FMT.read_text(encoding="utf-8") == new5f)
     rev6f_ok = (not K6F) or (NUMBERS_REV6_FMT.exists() and NUMBERS_REV6_FMT.read_text(encoding="utf-8") == new6f)
-    res("1a numbers.tex equals the regeneration from the frozen sources", disk == new and rev1_ok and rev2_ok and rev3_ok and rev4_ok and rev5_ok and rev6_ok and rev2f_ok and rev3f_ok and rev4f_ok and rev5f_ok and rev6f_ok, keys=len(all_K), rev1_keys=len(K_rev1), rev2_keys=len(K_rev2), rev3_keys=len(K_rev3), rev4_keys=len(K_rev4), rev5_keys=len(K_rev5), rev6_keys=len(K_rev6), rev6f_keys=len(K6F), sources=len(USED))
+    rev7f_ok = (not K7F) or (NUMBERS_REV7_FMT.exists() and NUMBERS_REV7_FMT.read_text(encoding="utf-8") == new7f)
+    res("1a numbers.tex equals the regeneration from the frozen sources", disk == new and rev1_ok and rev2_ok and rev3_ok and rev4_ok and rev5_ok and rev6_ok and rev2f_ok and rev3f_ok and rev4f_ok and rev5f_ok and rev6f_ok and rev7f_ok, keys=len(all_K), rev1_keys=len(K_rev1), rev2_keys=len(K_rev2), rev3_keys=len(K_rev3), rev4_keys=len(K_rev4), rev5_keys=len(K_rev5), rev6_keys=len(K_rev6), rev6f_keys=len(K6F), rev7f_keys=len(K7F), sources=len(USED))
     res("1b every number key used in main.tex is defined", not used - set(all_K), used=len(used), undefined=sorted(used - set(all_K)))
     res("1c generated values agree with the frozen manifest text", not bad, compared=n, mismatches=bad)
     # 2 lint
@@ -1758,7 +1989,7 @@ def main():
     res("6a no serious overfull or underfull box", bool(log) and (not over or max(over) <= 2.0) and under == 0, overfull=len(over), largest_pt=max(over, default=0.0), underfull_hbox_10000=under, underfull_vbox_10000=undv)
     res("6b bibtex without warnings or errors", blg != "missing" and not re.search(r"^Warning--|\bwarnings?\)|\berror message", blg, re.M), note=(re.findall(r"\(There (?:was|were) \d+ [^)]*\)", blg) or [""])[0])
     res("6c fonts embedded, no Type 3 font, no font warning (main.pdf and figures)", bool(fonts) and not noemb and not t3 and not warn, fonts=len(fonts), files=1 + len(figs), not_embedded=noemb, type3=t3, warnings=warn or None)
-    inputs_fresh = [MAIN, NUMBERS, BIB] + [p for p in (rev1_num, rev2_num, NUMBERS_REV2_FMT, rev3_num, NUMBERS_REV3_FMT, rev4_num, NUMBERS_REV4_FMT, rev5_num, NUMBERS_REV5_FMT, rev6_num, NUMBERS_REV6_FMT) if p.exists()] + [PAPER / f if (PAPER / f).suffix else PAPER / (f + ".pdf") for f in figs]
+    inputs_fresh = [MAIN, NUMBERS, BIB] + [p for p in (rev1_num, rev2_num, NUMBERS_REV2_FMT, rev3_num, NUMBERS_REV3_FMT, rev4_num, NUMBERS_REV4_FMT, rev5_num, NUMBERS_REV5_FMT, rev6_num, NUMBERS_REV6_FMT, NUMBERS_REV7_FMT) if p.exists()] + [PAPER / f if (PAPER / f).suffix else PAPER / (f + ".pdf") for f in figs]
     fresh = pdf.exists() and all(pdf.stat().st_mtime >= p.stat().st_mtime for p in inputs_fresh)
     res("6d main.pdf is newer than all its inputs", fresh)
     # 7 freeze
@@ -1768,10 +1999,11 @@ def main():
     cc = json.loads((PAPER / "figs/consistency_check.json").read_text(encoding="utf-8"))
     verdict = json.dumps(cc)
     ok = bool(re.search(r'"(?:verdict|status|result)": "PASS"', verdict)) or cc.get("pass") is True or cc.get("ok") is True
-    orig_figs = [f_ for f_ in figs if not re.search(r"(?:rev1|rev2|rev4|rev5|rev6|fig1[1-3])", Path(f_).name)]
+    orig_figs = [f_ for f_ in figs if not re.search(r"(?:rev1|rev2|rev4|rev5|rev6|rev7|fig1[1-3])", Path(f_).name)]
     rev6_fig_ok = (PAPER / "figs/fig01_coverage_rev6.pdf").exists()
+    rev7_figs_ok = all((PAPER / f"figs/{nm}_rev7.pdf").exists() for nm in ("fig04_heldout", "fig11_flip_coverage_and_switches", "fig12_equal_es_and_predrop", "fig13_control_and_inner_radius"))
     newer = all((PAPER / "figs/consistency_check.json").stat().st_mtime >= (PAPER / (f_ if Path(f_).suffix else f_ + ".pdf")).stat().st_mtime - 600 for f_ in orig_figs)
-    res("8 redrawn figures: numerical consistency record", ok and newer and rev1_ok and rev2_ok and rev4_ok and rev5_ok and rev6_fig_ok, figures=len(figs), orig_figures=len(orig_figs))
+    res("8 redrawn figures: numerical consistency record", ok and newer and rev1_ok and rev2_ok and rev4_ok and rev5_ok and rev6_fig_ok and rev7_figs_ok, figures=len(figs), orig_figures=len(orig_figs))
     good = all(v["ok"] for v in R.values())
     pages = subprocess.run(["pdfinfo", str(pdf)], capture_output=True, text=True).stdout if pdf.exists() else ""
     out = dict(created=time.strftime("%Y-%m-%d %H:%M:%S"), verdict="PASS" if good else "FAIL", seconds=round(time.time() - t0, 1), checks=R, configuration_constants=const["cfg"], literature_numbers=const["lit"],

@@ -1,11 +1,11 @@
 {
- "created": "2026-12-31 23:42:35",
+ "created": "2027-01-01 00:41:23",
  "verdict": "PASS",
- "seconds": 75.4,
+ "seconds": 42.9,
  "checks": {
   "1a numbers.tex equals the regeneration from the frozen sources": {
    "ok": true,
-   "keys": 19502,
+   "keys": 20104,
    "rev1_keys": 4354,
    "rev2_keys": 4517,
    "rev3_keys": 2420,
@@ -13,11 +13,12 @@
    "rev5_keys": 555,
    "rev6_keys": 1088,
    "rev6f_keys": 395,
+   "rev7f_keys": 602,
    "sources": 28
   },
   "1b every number key used in main.tex is defined": {
    "ok": true,
-   "used": 1946,
+   "used": 1987,
    "undefined": []
   },
   "1c generated values agree with the frozen manifest text": {
@@ -141,7 +142,6 @@
   "1.10",
   "1.14",
   "1.16",
-  "1.2",
   "1.20",
   "1.25",
   "1.3",
@@ -176,7 +176,6 @@
   "100\\,000",
   "10\\%",
   "10^{-3}",
-  "10^{-6}",
   "110",
   "12",
   "125",
@@ -199,6 +198,7 @@
   "20",
   "200",
   "2016",
+  "21",
   "22",
   "24",
   "25",
@@ -262,7 +262,6 @@
   "74175",
   "74177",
   "8",
-  "84",
   "84\\%",
   "9",
   "95",
@@ -313,5 +312,5 @@
   "outputs/stage2c/paired_null.json": "656eda3ef72bc787bf694f355d1a70dae6d4dbe259e6732eccb3c9ba1c7d9bfa",
   "outputs/paper_figs_v3/captions.md": "e32c7d2922137ee6aac5422f6f48d7dcffb623e50e3b06eb0423c174f191fec5"
  },
- "unused_keys": 916
+ "unused_keys": 1013
 }
