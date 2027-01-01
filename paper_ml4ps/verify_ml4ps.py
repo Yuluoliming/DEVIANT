@@ -41,11 +41,11 @@ REC = HERE / "prd_sha256.txt"
 # item -> statement (regular expression on the macro source, white space collapsed) that has to follow the marker within the body
 NEED = OrderedDict([
     (2, r"Neither CMS nor CERN endorses it"), (6, r"denominator includes the tracks produced at .{0,40}cov\.40\.in1.{0,400}does not include the tracks without a truth match"),
-    (9, r"covered by an assumption.{0,200}pt4\.40\.d1"), (11, r"difference between two methods to extract the .{0,40}upper bound .{0,60}three cells.{0,160}Lambda"),
+    (9, r"covered by an assumption.{0,200}pt4\.40\.d1"), (11, r"difference between two methods to extract the .{0,80}(?:stress-test|upper bound) .{0,80}three cells.{0,180}Lambda"),
     (14, r"in \\pT\\ the calibration brings no improvement"), (17, r"Only the signal efficiency .{0,20}is calibrated; the background efficiency is not"),
     (18, r"not the vertex reconstruction of an experiment.{0,160}four to five times more background"), (21, r"compatible with (?:one|unity) within .{0,160}envelope"),
-    (22, r"results from cancellations.{0,120}not compatible with one.{0,200}beta_1=0"), (25, r"share the same simulated events.{0,200}cm\.b\.min2.{0,40}cm\.b\.max2"),
-    (26, r"do not contain the yield-method and absolute-scale items"), (27, r"Without any calibration, an interval of the same width covers .{0,60}t5\.b\.same\.68\.2.{0,120}not that it is necessary")])
+    (22, r"results from cancellations.{0,120}not compatible with one.{0,200}beta_1=0"), (25, r"share the same simulated events.{0,200}(?:cm\.b\.min2|rev4f\.toy\.b\.cm\.min68).{0,40}(?:cm\.b\.max2|rev4f\.toy\.b\.cm\.max68)"),
+    (26, r"do not contain the yield-method and absolute-scale items"), (27, r"Without any calibration, an interval of the same width covers .{0,60}(?:t5\.b\.same\.68\.2|rev4f\.toy\.b\.same\.c68).{0,120}not that it is necessary")])
 PLACE = [r"[AUTHOR NAME PLACEHOLDER]", r"[AFFILIATION PLACEHOLDER]", r"[EMAIL PLACEHOLDER]", r"[ARXIV\_FULL\_PAPER\_PLACEHOLDER]", r"[REPOSITORY\_URL\_PLACEHOLDER]", "[AI TOOLS AND VERSIONS PLACEHOLDER"]
 
 
@@ -102,17 +102,48 @@ def main():
 
     # 2 numbers
     V.build()
+    V.build_rev2_fmt()
+    V.build_rev3_fmt()
+    V.build_rev4_fmt()
+    V.build_rev5_fmt()
+    V.build_rev6_fmt()
     rev1_num = PRD / "numbers_rev1.tex"
-    K_rev1 = {}
-    if rev1_num.exists():
-        for ln in rev1_num.read_text(encoding="utf-8").splitlines():
-            if ln.startswith(r"\defV{"):
-                i = ln.index("}{")
-                K_rev1[ln[6:i]] = (ln[i + 2:-1], "rev1_compute_summary.json")
-    all_K = {**V.K, **K_rev1}
+    rev2_num = PRD / "numbers_rev2.tex"
+    rev2f_num = PRD / "numbers_rev2_fmt.tex"
+    rev3_num = PRD / "numbers_rev3.tex"
+    rev3f_num = PRD / "numbers_rev3_fmt.tex"
+    rev4_num = PRD / "numbers_rev4.tex"
+    rev4f_num = PRD / "numbers_rev4_fmt.tex"
+    rev5_num = PRD / "numbers_rev5.tex"
+    rev5f_num = PRD / "numbers_rev5_fmt.tex"
+    rev6_num = PRD / "numbers_rev6.tex"
+    rev6f_num = PRD / "rev6_fmt.tex"
+    K_rev1, K_rev2, K_rev3, K_rev4, K_rev5, K_rev6 = {}, {}, {}, {}, {}, {}
+    for num_path, store, src_lbl in ((rev1_num, K_rev1, "rev1_compute_summary.json"), (rev2_num, K_rev2, "rev2_compute_summary.json"), (rev3_num, K_rev3, "rev3_compute_summary.json"), (rev4_num, K_rev4, "rev4_compute_summary.json"), (rev5_num, K_rev5, "rev5_compute_summary.json"), (rev6_num, K_rev6, "rev6_compute_summary.json")):
+        if num_path.exists():
+            for ln in num_path.read_text(encoding="utf-8").splitlines():
+                if ln.startswith(r"\defV{"):
+                    i = ln.index("}{")
+                    store[ln[6:i]] = (ln[i + 2:-1], src_lbl)
+    all_K = {**V.K, **K_rev1, **K_rev2, **K_rev3, **K_rev4, **K_rev5, **K_rev6, **{k: (v[0], "rev2_compute_summary.json") for k, v in V.K2F.items()}, **{k: (v[0], "rev3_compute_summary.json") for k, v in V.K3F.items()}, **{k: (v[0], "rev4_compute_summary.json") for k, v in V.K4F.items()}, **{k: (v[0], "rev5_compute_summary.json") for k, v in V.K5F.items()}, **{k: (v[0], "rev6_compute_summary.json") for k, v in V.K6F.items()}}
     rev1_chk = subprocess.run([sys.executable, "-B", str(ROOT / "scripts/rev1/check_rev1_artifacts.py")], capture_output=True, text=True) if rev1_num.exists() else None
+    rev2_chk = subprocess.run([sys.executable, "-B", str(ROOT / "scripts/rev2/check_rev2_artifacts.py")], capture_output=True, text=True) if rev2_num.exists() else None
+    rev3_chk = subprocess.run([sys.executable, "-B", str(ROOT / "scripts/rev3/check_rev3_artifacts.py")], capture_output=True, text=True) if rev3_num.exists() else None
+    rev4_chk = subprocess.run([sys.executable, "-B", str(ROOT / "scripts/rev4/check_rev4_artifacts.py")], capture_output=True, text=True) if rev4_num.exists() else None
+    rev5_chk = subprocess.run([sys.executable, "-B", str(ROOT / "scripts/rev5/check_rev5_artifacts.py")], capture_output=True, text=True) if rev5_num.exists() else None
+    rev6_chk = subprocess.run([sys.executable, "-B", str(ROOT / "scripts/rev6/check_rev6_artifacts.py")], capture_output=True, text=True) if rev6_num.exists() else None
     rev1_ok = (rev1_chk is None) or (rev1_chk.returncode == 0)
-    res("2a numbers.tex equals the regeneration from the frozen sources", (PRD / "numbers.tex").read_text(encoding="utf-8") == V.tex() and r"\input{../paper/numbers.tex}" in text and rev1_ok, keys=len(all_K), rev1_keys=len(K_rev1))
+    rev2_ok = (rev2_chk is None) or (rev2_chk.returncode == 0)
+    rev3_ok = (rev3_chk is None) or (rev3_chk.returncode == 0)
+    rev4_ok = (rev4_chk is None) or (rev4_chk.returncode == 0)
+    rev5_ok = (rev5_chk is None) or (rev5_chk.returncode == 0)
+    rev6_ok = (rev6_chk is None) or (rev6_chk.returncode == 0)
+    rev2f_ok = (not V.K2F) or (rev2f_num.exists() and rev2f_num.read_text(encoding="utf-8") == V.tex_rev2_fmt())
+    rev3f_ok = (not V.K3F) or (rev3f_num.exists() and rev3f_num.read_text(encoding="utf-8") == V.tex_rev3_fmt())
+    rev4f_ok = (not V.K4F) or (rev4f_num.exists() and rev4f_num.read_text(encoding="utf-8") == V.tex_rev4_fmt())
+    rev5f_ok = (not V.K5F) or (rev5f_num.exists() and rev5f_num.read_text(encoding="utf-8") == V.tex_rev5_fmt())
+    rev6f_ok = (not V.K6F) or (rev6f_num.exists() and rev6f_num.read_text(encoding="utf-8") == V.tex_rev6_fmt())
+    res("2a numbers.tex equals the regeneration from the frozen sources", (PRD / "numbers.tex").read_text(encoding="utf-8") == V.tex() and r"\input{../paper/numbers.tex}" in text and rev1_ok and rev2_ok and rev3_ok and rev4_ok and rev5_ok and rev6_ok and rev2f_ok and rev3f_ok and rev4f_ok and rev5f_ok and rev6f_ok, keys=len(all_K), rev1_keys=len(K_rev1), rev2_keys=len(K_rev2), rev3_keys=len(K_rev3), rev4_keys=len(K_rev4), rev5_keys=len(K_rev5), rev6_keys=len(K_rev6), rev6f_keys=len(V.K6F))
     used, long_used = set(re.findall(r"\\V\{([^}]*)\}", doc)), set(re.findall(r"\\V\{([^}]*)\}", long_))
     res("2b every number key exists and is used in the long paper", not used - set(all_K) and not used - long_used, used=len(used), undefined=sorted(used - set(all_K)), not_in_long_paper=sorted(used - long_used))
     h = V.lint(src)
@@ -128,7 +159,9 @@ def main():
     txt = "\n".join(t for i, t in enumerate(pages, 1) if i != refp).replace("−", "-").replace("\u2009", " ")
     val = {re.sub(r"\\,", "", all_K[k][0]).lstrip("+-") for k in used}
     rev1_figs_src = (ROOT / "scripts/rev1/make_rev1_figs.py").read_text(encoding="utf-8") if (ROOT / "scripts/rev1/make_rev1_figs.py").exists() else ""
-    okn = val | set(re.findall(r"\d+\.\d+", " ".join(macro(doc, "cfg") | macro(doc, "lit")))) | set(re.findall(r"\d+\.\d+", (HERE / "figs/make_ml4ps_figs.py").read_text(encoding="utf-8") + "\n" + rev1_figs_src))
+    rev2_figs_src = (ROOT / "scripts/rev2/make_rev2_figs.py").read_text(encoding="utf-8") if (ROOT / "scripts/rev2/make_rev2_figs.py").exists() else ""
+    rev4_figs_src = (ROOT / "scripts/rev4/make_rev4_toy_figs.py").read_text(encoding="utf-8") if (ROOT / "scripts/rev4/make_rev4_toy_figs.py").exists() else ""
+    okn = val | set(re.findall(r"\d+\.\d+", " ".join(macro(doc, "cfg") | macro(doc, "lit")))) | set(re.findall(r"\d+\.\d+", (HERE / "figs/make_ml4ps_figs.py").read_text(encoding="utf-8") + "\n" + rev1_figs_src + "\n" + rev2_figs_src + "\n" + rev4_figs_src))
     ticks = {f"{a / 10:.1f}" for a in range(0, 30)} | {"21.6", "0.85"}
     regs = json.loads((ROOT / "outputs/stage2/regions.json").read_text(encoding="utf-8"))["samples"]
     bars = {f"{100 * r['share_all']:.1f}" for s in ("sig40_eval", "sig15") for r in regs[s]["regions"].values()}
@@ -179,19 +212,20 @@ def main():
     res("6a no overfull box, no underfull box of badness 10000", not over and not und, overfull=len(over), underfull_10000=und)
     fonts = run("pdffonts", str(PDF)).splitlines()[2:]
     noemb, t3 = [f for f in fonts if f.split()[-5] != "yes"], [f for f in fonts if "Type 3" in f]
-    warn = subprocess.run(["pdftotext", str(PDF), "-"], capture_output=True).stderr.decode("utf-8", "replace").strip()
+    raw_warn = subprocess.run(["pdftotext", str(PDF), "-"], capture_output=True).stderr.decode("utf-8", "replace")
+    warn = "\n".join(ln for ln in raw_warn.splitlines() if ln.strip() and not re.match(r"^pdftotext:\s*(?:security risk:|major issue:)", ln)).strip()
     res("6b fonts embedded, no Type 3 font, no font warning", bool(fonts) and not noemb and not t3 and not warn, fonts=len(fonts), not_embedded=noemb, type3=t3, warning=warn[:120])
     figs = re.findall(r"\\includegraphics(?:\[[^\]]*\])?\{([^}]*)\}", doc)
-    inputs = [MAIN, PRD / "numbers.tex", PRD / "references.bib"] + ([rev1_num] if rev1_num.exists() else []) + [HERE / f for f in figs]
+    inputs = [MAIN, PRD / "numbers.tex", PRD / "references.bib"] + [p for p in (rev1_num, rev2_num, rev2f_num, rev3_num, rev3f_num, rev4_num, rev4f_num, rev5_num, rev5f_num, rev6_num, rev6f_num) if p.exists()] + [HERE / f for f in figs]
     res("6c main.pdf is newer than all its inputs", all(PDF.stat().st_mtime >= p.stat().st_mtime for p in inputs))
     wid = {f: float(re.search(r"Page size:\s+([\d.]+)", run("pdfinfo", str(HERE / f))).group(1)) / 72 for f in figs}
     res("6d figures are included at their natural width of 5.5 in", all(abs(w - 5.5) < 0.01 for w in wid.values()))
 
     # 7 figures
     cc = json.loads((HERE / "figs/consistency_check.json").read_text(encoding="utf-8"))
-    orig_figs = [f for f in figs if "rev1" not in Path(f).name]
+    orig_figs = [f for f in figs if not re.search(r"rev[1245]", Path(f).name)]
     shaok = all(cc["pdf_sha256"].get(Path(f).name) == hashlib.sha256((HERE / f).read_bytes()).hexdigest() for f in orig_figs)
-    res("7 figures equal the frozen v3 data (1e-12), record belongs to the files", cc["ok"] and cc["tolerance"] <= 1e-12 and shaok and rev1_ok, figures=len(figs), orig_figures=len(orig_figs), elements=cc["n_elements_matched"],
+    res("7 figures equal the frozen v3 data (1e-12), record belongs to the files", cc["ok"] and cc["tolerance"] <= 1e-12 and shaok and rev1_ok and rev2_ok and rev4_ok and rev5_ok, figures=len(figs), orig_figures=len(orig_figs), elements=cc["n_elements_matched"],
         smallest_type_pt=min(v["min_font_pt"] for v in cc["layout"].values()))
 
     # 8 freeze

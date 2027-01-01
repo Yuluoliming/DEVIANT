@@ -1,0 +1,20 @@
+{
+  "paper/figs/fig08_pseudoexperiments_rev4": {
+    "width_in": 7.0,
+    "min_font_pt": 7.5,
+    "text_outside_canvas": [],
+    "text_overlaps": []
+  },
+  "paper/figs/fig10_pseudoexperiments_app_rev4": {
+    "width_in": 7.0,
+    "min_font_pt": 7.6,
+    "text_outside_canvas": [],
+    "text_overlaps": []
+  },
+  "paper_ml4ps/figs/fig3_pseudoexperiments_rev4": {
+    "width_in": 5.5,
+    "min_font_pt": 7.6,
+    "text_outside_canvas": [],
+    "text_overlaps": []
+  }
+}

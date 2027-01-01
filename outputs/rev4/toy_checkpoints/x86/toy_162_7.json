@@ -1,0 +1,84 @@
+{
+  "toy": 162,
+  "index": 7,
+  "branches": {
+    "p4_A": {
+      "delta": [
+        0.006658431444904023,
+        0.006280061464267181
+      ],
+      "density_key": "drnd_p4",
+      "density_sha256": "194ea92406d54d8ae6d212cc47f8367765101972d0e53baca57f6b68356ab9a6",
+      "n_repaired_tracks": 530,
+      "n_changed_jets": 169,
+      "finite_survival": true,
+      "clipping": {
+        "n_tracks": 119520,
+        "n_upper_clipped": 125,
+        "n_lower_clipped": 0
+      },
+      "repairs": {
+        "2": {
+          "kind": "flat_neighbor",
+          "source_bin": 5,
+          "factor": 0.9562555461129296,
+          "n_anchor": 8.348900108075913,
+          "gamma": 0.0
+        }
+      },
+      "bdt_full_vs_subset_abs": null
+    },
+    "p4_B": {
+      "delta": [
+        0.006508024681668403,
+        0.00618684913517766
+      ],
+      "density_key": "drnd_p4",
+      "density_sha256": "194ea92406d54d8ae6d212cc47f8367765101972d0e53baca57f6b68356ab9a6",
+      "n_repaired_tracks": 530,
+      "n_changed_jets": 169,
+      "finite_survival": true,
+      "clipping": {
+        "n_tracks": 119520,
+        "n_upper_clipped": 125,
+        "n_lower_clipped": 0
+      },
+      "repairs": {
+        "2": {
+          "kind": "flat_neighbor",
+          "source_bin": 5,
+          "factor": 0.9562555461129296,
+          "n_anchor": 8.348900108075913,
+          "gamma": 0.0
+        }
+      },
+      "bdt_full_vs_subset_abs": null
+    },
+    "nom_A": {
+      "delta": [
+        0.006907442198515188,
+        0.00688870592851908
+      ],
+      "density_key": "drnd_nom",
+      "density_sha256": "6effe54367a1c8d560d37a90a929819927f72f4c32fdd8412f1b31a6bd670834",
+      "n_repaired_tracks": 530,
+      "n_changed_jets": 169,
+      "finite_survival": true,
+      "clipping": {
+        "n_tracks": 119520,
+        "n_upper_clipped": 62,
+        "n_lower_clipped": 0
+      },
+      "repairs": {
+        "2": {
+          "kind": "flat_neighbor",
+          "source_bin": 5,
+          "factor": 0.9560774365063763,
+          "n_anchor": 8.348385307064675,
+          "gamma": 0.0
+        }
+      },
+      "bdt_full_vs_subset_abs": null
+    }
+  }
+}

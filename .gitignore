@@ -21,7 +21,7 @@ __pycache__/
 # Personal planning drafts and referee correspondence
 proposal_for_collaborator.*
 v3_research_plan.md
-paper/response_to_referee.md
+paper/response_to_referee*.md
 
 # LaTeX build artifacts (keep .tex, .bib, .bst, .pdf, numbers*.tex)
 *.aux

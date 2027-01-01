@@ -1,0 +1,15 @@
+{
+  "beta1": -0.2795745495111005,
+  "gamma": -0.5102576383646518,
+  "Qmin": 90.0756976539698,
+  "n_z": 83,
+  "n_main": 105,
+  "n_normalizations": 27,
+  "index": 26,
+  "nonpositive_reference_pairs": 467,
+  "positivity_refit": {
+    "beta1": -0.06768963357883641,
+    "gamma": -0.1981839729677312,
+    "Qmin": 94.48658563564081
+  }
+}

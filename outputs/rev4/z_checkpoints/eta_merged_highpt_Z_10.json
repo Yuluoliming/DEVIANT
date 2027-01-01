@@ -1,0 +1,31 @@
+{
+  "min_s": 0.6669173075910012,
+  "chi2": 36.27281973851187,
+  "ndf": 35,
+  "fit_ok": true,
+  "normalization_26": 1.370053970297048,
+  "beta1": 0.177003008468427,
+  "beta1_err": 0.3815857435659555,
+  "A": {
+    "shifts": {
+      "lgbm_joint_B": 0.02795541993151649,
+      "part_joint_B": 0.00988036036993439
+    },
+    "clipping": {
+      "n_tracks": 119520,
+      "n_upper_clipped": 623,
+      "n_lower_clipped": 0
+    }
+  },
+  "B": {
+    "shifts": {
+      "lgbm_joint_B": -0.03141687466580386,
+      "part_joint_B": -0.03829265689012939
+    },
+    "clipping": {
+      "n_tracks": 119520,
+      "n_upper_clipped": 733,
+      "n_lower_clipped": 0
+    }
+  }
+}

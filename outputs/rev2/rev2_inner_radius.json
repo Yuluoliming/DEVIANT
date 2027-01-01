@@ -1,0 +1,48 @@
+{
+  "file": "data_G/013C4457",
+  "n_events": 15000,
+  "cuts": "gap-1 DOCA<0.137, cos2d>0.99989, sig1,2>2.5, hp, pT>1",
+  "bins": {
+    "0.5-1.5": {
+      "n_cand": 508,
+      "n_window": 270,
+      "n_sideband_est_bkg": 75,
+      "sig_est": 195,
+      "s_over_b": 2.6,
+      "sigma_eff_MeV": 5.911552488940844,
+      "fit_mu_MeV": 497.7827857978135,
+      "n_sideband": 75
+    },
+    "1.5-3.0": {
+      "n_cand": 596,
+      "n_window": 422,
+      "n_sideband_est_bkg": 60,
+      "sig_est": 362,
+      "s_over_b": 6.033333333333333,
+      "sigma_eff_MeV": 5.104579623488812,
+      "fit_mu_MeV": 497.42636135143886,
+      "n_sideband": 60
+    },
+    "3.0-4.4": {
+      "n_cand": 421,
+      "n_window": 332,
+      "n_sideband_est_bkg": 28,
+      "sig_est": 304,
+      "s_over_b": 10.857142857142858,
+      "sigma_eff_MeV": 6.286743863105643,
+      "fit_mu_MeV": 497.3554638302933,
+      "n_sideband": 28
+    },
+    "4.4-7.3": {
+      "n_cand": 547,
+      "n_window": 475,
+      "n_sideband_est_bkg": 28,
+      "sig_est": 447,
+      "s_over_b": 15.964285714285714,
+      "sigma_eff_MeV": 6.6505074563026385,
+      "fit_mu_MeV": 497.87342560547273,
+      "n_sideband": 28
+    }
+  },
+  "method": "Symmetric 50 MeV signal window and 50 MeV total sideband width. Frozen peak fit width preserved."
+}

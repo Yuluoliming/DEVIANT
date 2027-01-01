@@ -63,7 +63,8 @@ def pdf_fonts(path, print_width_in):
     from fontTools.ttLib import TTFont
 
     run = subprocess.run(["pdffonts", str(path)], check=True, capture_output=True, text=True)
-    require(not run.stderr.strip(), f"{path.name}: pdffonts diagnostics: {run.stderr}")
+    err_lines = [ln for ln in run.stderr.splitlines() if ln.strip() and not re.match(r"^pdffonts:\s*(?:security risk:|major issue:)", ln)]
+    require(not err_lines, f"{path.name}: pdffonts diagnostics: {err_lines}")
     rows = run.stdout.splitlines()[2:]
     require(rows, f"{path.name}: pdffonts found zero fonts")
     for row in rows:

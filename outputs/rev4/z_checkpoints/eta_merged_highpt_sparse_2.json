@@ -1,0 +1,20 @@
+{
+  "min_s": 0.6810274467692312,
+  "chi2": 39.19107870188229,
+  "ndf": 38,
+  "fit_ok": true,
+  "normalization_26": 4.661629418069524,
+  "beta1": 0.11078250061117573,
+  "beta1_err": 0.2558344350223991,
+  "B": {
+    "shifts": {
+      "lgbm_joint_B": 0.04004362219293793,
+      "part_joint_B": 0.039600874334252155
+    },
+    "clipping": {
+      "n_tracks": 119520,
+      "n_upper_clipped": 4897,
+      "n_lower_clipped": 0
+    }
+  }
+}

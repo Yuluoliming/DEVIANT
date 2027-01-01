@@ -1,0 +1,436 @@
+{
+  "candidate_rows": {
+    "D": {
+      "total": 582191,
+      "geometric_reference": 116996,
+      "valid_z": 115590,
+      "valid_main": 575617,
+      "overlapping": 115533,
+      "outside_main": 458678,
+      "disjoint_overlap": 0
+    },
+    "M": {
+      "total": 1932477,
+      "geometric_reference": 398959,
+      "valid_z": 395874,
+      "valid_main": 1915985,
+      "overlapping": 395735,
+      "outside_main": 1517165,
+      "disjoint_overlap": 0
+    }
+  },
+  "n_reference_cells": 85,
+  "n_main_cells": 136,
+  "n_overlapping_main_cells": 31,
+  "n_outside_main_cells": 105,
+  "plateau": {
+    "all": 76.90784816917363,
+    "reference_projection": 25.39605565065712,
+    "outside": 51.5117925185165,
+    "outside_ndf": 47,
+    "outside_refit_max_parameter_change": 2.9810650614692236e-08,
+    "outside_p_value": 0.30169013500946684
+  },
+  "conditional_outside": {
+    "beta1": 0.03947722018114489,
+    "gamma": 0.5301587151032287,
+    "Q0": 51.51179251851498,
+    "Qmin": 46.99785172876124,
+    "delta_Q": 4.51394078975374,
+    "null_max_parameter_change": 2.9810650614692236e-08
+  },
+  "r3_joint": {
+    "beta1": 0.12809852567232885,
+    "gamma": 0.3570469041155375,
+    "Qmin": 127.51365927942162,
+    "n_z": 85,
+    "n_main": 136,
+    "n_normalizations": 27,
+    "Q0": 135.48881663479932,
+    "delta_Q": 7.9751573553777035,
+    "blocks": {
+      "gamma0": {
+        "z": 66.85562572852098,
+        "overlap": 21.698635145830053,
+        "outside": 46.93455576044831,
+        "prior": 7.430046180157407e-19
+      },
+      "minimum": {
+        "z": 66.07709727412924,
+        "overlap": 17.338208865508182,
+        "outside": 44.09835313978421,
+        "prior": 6.644299796397821e-19
+      },
+      "improvement": {
+        "z": 0.7785284543917328,
+        "overlap": 4.360426280321871,
+        "outside": 2.8362026206641033,
+        "prior": 7.857463837595861e-20
+      }
+    }
+  },
+  "joint_disjoint": {
+    "beta1": 0.1024050904019295,
+    "gamma": 0.2711601746363286,
+    "Qmin": 108.66467240561006,
+    "n_z": 85,
+    "n_main": 105,
+    "n_normalizations": 27,
+    "Q0": 112.26633104668458,
+    "delta_Q": 3.601658641074522,
+    "blocks": {
+      "gamma0": {
+        "z": 63.935841143411096,
+        "overlap": 0,
+        "outside": 48.33048990327349,
+        "prior": 4.572282180086903e-20
+      },
+      "minimum": {
+        "z": 63.08774711133497,
+        "overlap": 0,
+        "outside": 45.57692529427513,
+        "prior": 2.0683700713965955e-18
+      },
+      "improvement": {
+        "z": 0.8480940320761263,
+        "overlap": 0,
+        "outside": 2.75356460899836,
+        "prior": -2.0226472495957265e-18
+      }
+    }
+  },
+  "z_lt_point9": {
+    "r3": {
+      "beta1": 0.1294796647239544,
+      "gamma": 0.3584972798748835,
+      "Qmin": 127.29392417798134,
+      "n_z": 83,
+      "n_main": 136,
+      "n_normalizations": 27,
+      "Q0": 135.2047566587733,
+      "delta_Q": 7.910832480791967,
+      "blocks": {
+        "gamma0": {
+          "z": 66.49451052502472,
+          "overlap": 21.755148620548862,
+          "outside": 46.955097513199725,
+          "prior": 3.7623222162055755e-18
+        },
+        "minimum": {
+          "z": 65.82783088638425,
+          "overlap": 17.365198438293177,
+          "outside": 44.10089485330389,
+          "prior": 6.001608851153667e-18
+        },
+        "improvement": {
+          "z": 0.6666796386404741,
+          "overlap": 4.389950182255685,
+          "outside": 2.854202659895833,
+          "prior": -2.2392866349480913e-18
+        }
+      }
+    },
+    "disjoint": {
+      "beta1": 0.10375764743943225,
+      "gamma": 0.2710129004688626,
+      "Qmin": 108.39951274348635,
+      "n_z": 83,
+      "n_main": 105,
+      "n_normalizations": 27,
+      "Q0": 111.9100325701085,
+      "delta_Q": 3.5105198266221436,
+      "blocks": {
+        "gamma0": {
+          "z": 63.53633318110614,
+          "overlap": 0,
+          "outside": 48.37369938900237,
+          "prior": 3.8820022639629666e-19
+        },
+        "minimum": {
+          "z": 62.797062456321385,
+          "overlap": 0,
+          "outside": 45.602450287164984,
+          "prior": 3.594247499413235e-23
+        },
+        "improvement": {
+          "z": 0.7392707247847525,
+          "overlap": 0,
+          "outside": 2.771249101837384,
+          "prior": 3.8816428392130252e-19
+        }
+      }
+    }
+  },
+  "control_caps": {
+    "disjoint_joint": {
+      "beta1": 0.1024050904019295,
+      "gamma": 0.2711601746363286,
+      "Qmin": 108.66467240561006,
+      "n_z": 85,
+      "n_main": 105,
+      "n_normalizations": 27,
+      "Q0": 112.26633104668458,
+      "delta_Q": 3.601658641074522,
+      "blocks": {
+        "gamma0": {
+          "z": 63.935841143411096,
+          "overlap": 0,
+          "outside": 48.33048990327349,
+          "prior": 4.572282180086903e-20
+        },
+        "minimum": {
+          "z": 63.08774711133497,
+          "overlap": 0,
+          "outside": 45.57692529427513,
+          "prior": 2.0683700713965955e-18
+        },
+        "improvement": {
+          "z": 0.8480940320761263,
+          "overlap": 0,
+          "outside": 2.75356460899836,
+          "prior": -2.0226472495957265e-18
+        }
+      },
+      "explicit_uncapped_Q": 108.66467240561046
+    },
+    "disjoint_cap_1_over_085": {
+      "cap": 1.1764705882352942,
+      "beta1": 0.06577756553665061,
+      "gamma": 0.1226750087731612,
+      "Q0": 112.2663310465327,
+      "Qmin": 110.11778619202484,
+      "delta_Q": 2.148544854507861,
+      "minimizer_Q_values": [
+        110.11778619202484,
+        110.1178350369927
+      ],
+      "uncapped_optimum_exceedances": {
+        "reference": {
+          "pairs": 385951,
+          "above_cap": 11380
+        },
+        "outside_main": {
+          "pairs": 1318442,
+          "above_cap": 59637
+        }
+      }
+    },
+    "disjoint_cap_1p20": {
+      "cap": 1.2,
+      "beta1": 0.07095080992641847,
+      "gamma": 0.1407489536345921,
+      "Q0": 112.2663310465327,
+      "Qmin": 109.82008296582501,
+      "delta_Q": 2.44624808070769,
+      "minimizer_Q_values": [
+        109.82008296582501,
+        109.82009922242757
+      ],
+      "uncapped_optimum_exceedances": {
+        "reference": {
+          "pairs": 385951,
+          "above_cap": 9350
+        },
+        "outside_main": {
+          "pairs": 1318442,
+          "above_cap": 51944
+        }
+      }
+    }
+  },
+  "downstream": {
+    "disjoint_joint": {
+      "beta1": 0.1024050904019295,
+      "gamma": 0.2711601746363286,
+      "modes": {
+        "R5_only_replace": {
+          "shifts": {
+            "lgbm_joint_B": 0.007544442553856024,
+            "part_joint_B": 0.003888618392150124
+          },
+          "clipping": {
+            "n_tracks": 119520,
+            "n_upper_clipped": 1055,
+            "n_lower_clipped": 0
+          },
+          "scope_n": 7906,
+          "scope_clipped": 1055,
+          "total_pct": {
+            "lgbm_joint_B": 0.7544442553856023,
+            "part_joint_B": 0.3888618392150124
+          },
+          "minus_plateau_pp": {
+            "lgbm_joint_B": 0.5794147439489017,
+            "part_joint_B": 0.595896294163988
+          }
+        },
+        "all_r44_255_replace": {
+          "shifts": {
+            "lgbm_joint_B": 0.04855195343444006,
+            "part_joint_B": 0.042273240384108186
+          },
+          "clipping": {
+            "n_tracks": 119520,
+            "n_upper_clipped": 6034,
+            "n_lower_clipped": 0
+          },
+          "scope_n": 21190,
+          "scope_clipped": 6034,
+          "total_pct": {
+            "lgbm_joint_B": 4.855195343444006,
+            "part_joint_B": 4.227324038410819
+          },
+          "minus_plateau_pp": {
+            "lgbm_joint_B": 4.680165832007305,
+            "part_joint_B": 4.434358493359794
+          }
+        }
+      }
+    },
+    "plateau": {
+      "beta1": 0.03947722018114489,
+      "gamma": 0.0,
+      "modes": {
+        "R5_only_replace": {
+          "shifts": {
+            "lgbm_joint_B": 0.0017502951143670072,
+            "part_joint_B": -0.0020703445494897567
+          },
+          "clipping": {
+            "n_tracks": 119520,
+            "n_upper_clipped": 0,
+            "n_lower_clipped": 0
+          },
+          "scope_n": 7906,
+          "scope_clipped": 0,
+          "total_pct": {
+            "lgbm_joint_B": 0.17502951143670073,
+            "part_joint_B": -0.20703445494897565
+          },
+          "minus_plateau_pp": {
+            "lgbm_joint_B": 0.0,
+            "part_joint_B": 0.0
+          }
+        },
+        "all_r44_255_replace": {
+          "shifts": {
+            "lgbm_joint_B": 0.0017502951143670072,
+            "part_joint_B": -0.0020703445494897567
+          },
+          "clipping": {
+            "n_tracks": 119520,
+            "n_upper_clipped": 0,
+            "n_lower_clipped": 0
+          },
+          "scope_n": 21190,
+          "scope_clipped": 0,
+          "total_pct": {
+            "lgbm_joint_B": 0.17502951143670073,
+            "part_joint_B": -0.20703445494897565
+          },
+          "minus_plateau_pp": {
+            "lgbm_joint_B": 0.0,
+            "part_joint_B": 0.0
+          }
+        }
+      }
+    },
+    "disjoint_cap_1_over_085": {
+      "beta1": 0.06577756553665061,
+      "gamma": 0.1226750087731612,
+      "modes": {
+        "R5_only_replace": {
+          "shifts": {
+            "lgbm_joint_B": 0.005708926095013692,
+            "part_joint_B": 0.001958599585944006
+          },
+          "clipping": {
+            "n_tracks": 119520,
+            "n_upper_clipped": 263,
+            "n_lower_clipped": 0
+          },
+          "scope_n": 7906,
+          "scope_clipped": 263,
+          "total_pct": {
+            "lgbm_joint_B": 0.5708926095013692,
+            "part_joint_B": 0.1958599585944006
+          },
+          "minus_plateau_pp": {
+            "lgbm_joint_B": 0.39586309806466846,
+            "part_joint_B": 0.4028944135433763
+          }
+        },
+        "all_r44_255_replace": {
+          "shifts": {
+            "lgbm_joint_B": 0.033867619455211384,
+            "part_joint_B": 0.030552450961721385
+          },
+          "clipping": {
+            "n_tracks": 119520,
+            "n_upper_clipped": 2085,
+            "n_lower_clipped": 0
+          },
+          "scope_n": 21190,
+          "scope_clipped": 2085,
+          "total_pct": {
+            "lgbm_joint_B": 3.3867619455211386,
+            "part_joint_B": 3.0552450961721385
+          },
+          "minus_plateau_pp": {
+            "lgbm_joint_B": 3.2117324340844378,
+            "part_joint_B": 3.262279551121114
+          }
+        }
+      }
+    },
+    "disjoint_cap_1p20": {
+      "beta1": 0.07095080992641847,
+      "gamma": 0.1407489536345921,
+      "modes": {
+        "R5_only_replace": {
+          "shifts": {
+            "lgbm_joint_B": 0.006340510034582389,
+            "part_joint_B": 0.002371871912341561
+          },
+          "clipping": {
+            "n_tracks": 119520,
+            "n_upper_clipped": 362,
+            "n_lower_clipped": 0
+          },
+          "scope_n": 7906,
+          "scope_clipped": 362,
+          "total_pct": {
+            "lgbm_joint_B": 0.6340510034582388,
+            "part_joint_B": 0.2371871912341561
+          },
+          "minus_plateau_pp": {
+            "lgbm_joint_B": 0.4590214920215382,
+            "part_joint_B": 0.44422164618313176
+          }
+        },
+        "all_r44_255_replace": {
+          "shifts": {
+            "lgbm_joint_B": 0.037866760668904965,
+            "part_joint_B": 0.03354705169744776
+          },
+          "clipping": {
+            "n_tracks": 119520,
+            "n_upper_clipped": 2721,
+            "n_lower_clipped": 0
+          },
+          "scope_n": 21190,
+          "scope_clipped": 2721,
+          "total_pct": {
+            "lgbm_joint_B": 3.7866760668904966,
+            "part_joint_B": 3.354705169744776
+          },
+          "minus_plateau_pp": {
+            "lgbm_joint_B": 3.6116465554537958,
+            "part_joint_B": 3.5617396246937516
+          }
+        }
+      }
+    }
+  },
+  "metadata": "Diagonal cell errors, fixed spatial map, and 27 shared profiled mother normalizations. The cap applies to each control kinematic leg before the pair product. Signal clips the full survival probability at one; the control stress caps are not applied again on signal legs."
+}

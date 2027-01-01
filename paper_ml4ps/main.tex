@@ -60,6 +60,16 @@
 \hypersetup{pdftitle={How well do K0S decays constrain the efficiency of displaced-jet taggers? A study with public CMS data},pdfauthor={},pdfsubject={},pdfkeywords={}}
 \input{../paper/numbers.tex}
 \input{../paper/numbers_rev1.tex}
+\input{../paper/numbers_rev2.tex}
+\input{../paper/numbers_rev2_fmt.tex}
+\input{../paper/numbers_rev3.tex}
+\input{../paper/numbers_rev3_fmt.tex}
+\input{../paper/numbers_rev4.tex}
+\input{../paper/numbers_rev4_fmt.tex}
+\input{../paper/numbers_rev5.tex}
+\input{../paper/numbers_rev5_fmt.tex}
+\input{../paper/numbers_rev6.tex}
+\input{../paper/rev6_fmt.tex}
 \newcommand{\cfg}[1]{#1}
 \newcommand{\lit}[1]{#1}
 \newcommand{\KS}{\ensuremath{K^0_S}}
@@ -80,9 +90,9 @@
 \newcommand{\ctau}{\ensuremath{c\tau}}
 \newcommand{\chindf}{\ensuremath{\chi^2/\mathrm{ndf}}}
 \newcommand{\rin}{\ensuremath{4.4\cm}}
-\setlength{\textfloatsep}{7pt plus 2pt minus 2pt}
-\setlength{\floatsep}{6pt plus 2pt minus 2pt}
-\setlength{\intextsep}{6pt plus 2pt minus 2pt}
+\setlength{\textfloatsep}{5.5pt plus 1.5pt minus 1.5pt}
+\setlength{\floatsep}{5pt plus 1.5pt minus 1.5pt}
+\setlength{\intextsep}{5pt plus 1.5pt minus 1.5pt}
 
 \title{How well do \texorpdfstring{$K^0_S$}{K0S} decays constrain the efficiency of displaced-jet taggers? A study with public CMS data}
 % D2
@@ -97,9 +107,9 @@
 \maketitle
 
 \begin{abstract}
-Displaced-jet taggers rely on simulated large-$|d_0|$ track efficiency, commonly tested with $\KS\to\pi^+\pi^-$ decays. Using public \cfg{2016} CMS data and full simulation, we audit what this sample constrains for a boosted decision tree (BDT) and a particle transformer (ParT), how both respond to track loss and baseline track removal, and what extrapolation gap remains. For $H\to SS\to 4b$ at $\mS=\cfg{40}$ $(\cfg{15})\GeV$, $\V{cov.401}\%$ $(\V{cov.151}\%)$ of truth-matched tracks lie in data-populated $(r,\ad,\pT)$ cells ($\V{cov.40.out1}\%$, $\V{cov.15.out1}\%$ at $r\geq\rin$). Exact leave-one-out scoring at zero track removal shows this populated region carries only $\V{rev1.p1a.m40.all.bdt.R5.c_flip_pct}\%$ $(\V{rev1.p1a.m40.all.part.R5.c_flip_pct}\%)$ of BDT (ParT) decision flips at $\cfg{40}\GeV$, whereas unprobed tracks ($r<\rin$ and unmatched) carry $\V{rev1.p1a.m40.all.bdt.R1plusR1u.c_flip_pct}\%$ $(\V{rev1.p1a.m40.all.part.R1plusR1u.c_flip_pct}\%)$. For independent track loss at $\cfg{40}\GeV$, an explicit vertex requirement loses efficiency $\V{t2.40.1.i.rb2}\pm\V{t2.40.1.i.rb.e2}$ $(\V{t2.40.1.i.rp2}\pm\V{t2.40.1.i.rp.e2})$ times faster at respective working points and $\V{rev1.p1d.m40.rho0.vtx.bdt.vtx_over_tag}\pm\V{rev1.p1d.m40.rho0.vtx.bdt.vtx_over_tag_tot_sd}$ $(\V{rev1.p1d.m40.rho0.vtx.part.vtx_over_tag}\pm\V{rev1.p1d.m40.rho0.vtx.part.vtx_over_tag_tot_sd})$ times at equal signal efficiency, reversing below unity for ParT at $\eS\leq\cfg{15}\%$; correlated loss never amplifies tagger response.
+Displaced-jet taggers rely on simulated large-$|d_0|$ track efficiency, commonly tested with $\KS\to\pi^+\pi^-$ decays. Using public \cfg{2016} CMS data and full simulation, we audit what this sample constrains for a boosted decision tree (BDT) and a particle transformer (ParT), how both respond to track loss and baseline removal, and what extrapolation gap remains. At nominal unmodified thresholds for $H\to SS\to 4b$ at $\mS=\cfg{40}\GeV$, \KS-populated cells (R5) contain $\V{rev2f.fl.m40.den.all.trk}\%$ of weighted signal tracks and carry $\V{rev2f.fl.m40.den.all.b}\%$ (BDT) and $\V{rev2f.fl.m40.den.all.p}\%$ (ParT) of single-track decision flips; for truth-matched tracks only, $\V{rev2f.fl.m40.den.mat.trk}\%$ vs.\ $\V{rev2f.fl.m40.den.mat.b}\%$/$\V{rev2f.fl.m40.den.mat.p}\%$, while unprobed tracks ($r<\rin$, unmatched) carry $\V{rev2f.fl.m40.vw.all.R1R1u.b}\%$/$\V{rev2f.fl.m40.vw.all.R1R1u.p}\%$. For independent track loss at $\cfg{40}\GeV$, an explicit vertex cut loses efficiency $\V{t2.40.1.i.rb2}\pm\V{t2.40.1.i.rb.e2}$ $(\V{t2.40.1.i.rp2}\pm\V{t2.40.1.i.rp.e2})$ times faster at respective working points and $\V{rev1.p1d.m40.rho0.vtx.bdt.vtx_over_tag}\pm\V{rev1.p1d.m40.rho0.vtx.bdt.vtx_over_tag_tot_sd}$ $(\V{rev1.p1d.m40.rho0.vtx.part.vtx_over_tag}\pm\V{rev1.p1d.m40.rho0.vtx.part.vtx_over_tag_tot_sd})$ times at the matched vertex efficiency ($\V{rev1.p1d.m40.rho0.vertex.eps_S}\%$), while ParT exceeds that fixed benchmark at $\eS\leq\cfg{15}\%$; correlated loss reduces response at tight thresholds, changes little near nominal, and slightly raises central loss at $\eS=\cfg{70}\%$.
 % D21 D22 D9
-At the \cfg{15\%} removal baseline, the implied efficiency ratio is compatible with unity within $^{+\V{h.40.b.A.u1}}_{-\V{h.40.b.A.d1}}\%$ $(^{+\V{h.40.p.A.u1}}_{-\V{h.40.p.A.d1}}\%)$, an audit envelope whose near-zero center reflects cancellations from unprobed extrapolations and tracks above $\cfg{4}\GeV$ covered by an assumption rather than by data.
+At the \cfg{15\%} removal baseline, the implied efficiency ratio is compatible with unity within $^{+\V{h.40.b.A.u1}}_{-\V{h.40.b.A.d1}}\%$ $(^{+\V{h.40.p.A.u1}}_{-\V{h.40.p.A.d1}}\%)$, a diagnostic spread reflecting unprobed extrapolations and tracks above $\cfg{4}\GeV$ covered by an assumption whose downstream impact is governed by extrapolation beyond populated cells (with \cfg{15\%} pre-drop clipping).
 \end{abstract}
 
 \section{Introduction}
@@ -111,54 +121,54 @@ We ask three questions using public CMS data~\cite{An:2021yqd,Amram:2024fjg}: wh
 \section{Data and three-dimensional coverage}
 
 % D2
-We use double-muon data of Run2016G and Run2016H at $\sqrt{s}=\cfg{13}\TeV$ in the MiniAOD format~\cite{CMSOD:DoubleMuon2016G,CMSOD:DoubleMuon2016H,Petrucciani:2015gjw}: $\V{n.data.files}$ files, a small part of the data sets, with $\V{n.data.evk}$ events in validated runs~\cite{CMSOD:GoldenJSON2016}. The background and the \KS\ templates are Drell--Yan events simulated at leading order~\cite{CMSOD:DYLO}. The signal is $H\to SS\to 4b$ with $\mS=\cfg{15}$ or $\cfg{40}\GeV$ and $\ctau=\cfg{10}$ or $\cfg{100}\mm$. All records are listed in Appendix~\ref{app:records}. Jets~\cite{Cacciari:2008gp} with $\pT>\cfg{20}\GeV$ are used if they contain at least three high-purity tracks with $\pT>\cfg{1}\GeV$ and $\ad>\cfg{0.05}\cm$. We build $\V{n.ks}$ \KS\ candidates in data from the geometry of track pairs that cross at $\cfg{4.4}<r<\cfg{25.5}\cm$. No vertex fit is used.
+We use double-muon data of Run2016G and Run2016H at $\sqrt{s}=\cfg{13}\TeV$ in the MiniAOD format~\cite{CMSOD:DoubleMuon2016G,CMSOD:DoubleMuon2016H,Petrucciani:2015gjw}: $\V{n.data.files}$ files, a small part of the data sets, with $\V{n.data.evk}$ events in validated runs~\cite{CMSOD:GoldenJSON2016}. Background and \KS\ templates use leading-order Drell--Yan simulation~\cite{CMSOD:DYLO}; signal is $H\to SS\to 4b$ ($\mS=\cfg{15},\cfg{40}\GeV$; $\ctau=\cfg{10},\cfg{100}\mm$; Appendix~\ref{app:records}). Jets~\cite{Cacciari:2008gp} with $\pT>\cfg{20}\GeV$ are used if they contain at least three high-purity tracks with $\pT>\cfg{1}\GeV$ and $\ad>\cfg{0.05}\cm$. We build $\V{n.ks}$ \KS\ candidates in data from the geometry of track pairs that cross at $\cfg{4.4}<r<\cfg{25.5}\cm$. No vertex fit is used.
 
-A \KS\ leg cannot have a large impact parameter and a large \pT\ at the same time: $\pT\,\ad\le u_{\max}(r)\,r$ with $u_{\max}(r)=\cfg{0.206}+\cfg{0.0057}\,r$ (units of GeV and cm). Tracks from $b$ hadrons are not bound by this limit. We call a cell in $(r,\ad,\pT)$ covered if it contains at least ten \KS\ legs in data. Then $\V{cov.401}\%$ $(\V{cov.151}\%)$ of the truth-matched tracks in signal jets with $\mS=\cfg{40}$ $(\cfg{15})\GeV$ are covered (Fig.~\ref{fig:coverage}).
+A \KS\ leg obeys $\pT\,\ad\le u_{\max}(r)\,r$ with $u_{\max}(r)=\cfg{0.206}+\cfg{0.0057}\,r$ (GeV, cm), unlike $b$-hadron tracks. Calling a $(r,\ad,\pT)$ cell covered (R5) if both its two- and three-dimensional net \KS\ leg counts in data are at least ten covers $\V{cov.401}\%$ $(\V{cov.151}\%)$ of truth-matched tracks at $\mS=\cfg{40}$ $(\cfg{15})\GeV$ (Fig.~\ref{fig:coverage}).
 % D6
-The denominator includes the tracks produced at $r<\rin$ ($\V{cov.40.in1}\%$, $\V{cov.15.in1}\%$, unprobed; at $r\geq\rin$, $\V{cov.40.out1}\%$, $\V{cov.15.out1}\%$) and does not include the tracks without a truth match ($\V{cov.40.un1}\%$, $\V{cov.15.un1}\%$). Exact leave-one-out scoring at zero removal sharpens this [Fig.~\ref{fig:coverage}(a)]: R5 carries only $\V{rev1.p1a.m40.all.bdt.R5.c_flip_pct}\%$ (BDT) and $\V{rev1.p1a.m40.all.part.R5.c_flip_pct}\%$ (ParT) of flips at $\cfg{40}\GeV$ ($\V{rev1.p1a.m15.all.bdt.R5.c_flip_pct}\%$, $\V{rev1.p1a.m15.all.part.R5.c_flip_pct}\%$ at $\cfg{15}\GeV$), while unprobed R1 and R1u carry $\V{rev1.p1a.m40.all.bdt.R1plusR1u.c_flip_pct}\%$ and $\V{rev1.p1a.m40.all.part.R1plusR1u.c_flip_pct}\%$. Moreover, $r=\rin$ is a selection choice: a probe of \cfg{15\,000} Run2016G events finds \KS\ peaks down to $\cfg{0.5}\cm$ (S/B $\V{rev1.p3d.radius.0p5_1p5.s_over_b}$--$\V{rev1.p3d.radius.3p0_4p4.s_over_b}$).
+The denominator includes the tracks produced at $r<\rin$ ($\V{cov.40.in1}\%$, $\V{cov.15.in1}\%$, unprobed; at $r\geq\rin$, $\V{cov.40.out1}\%$, $\V{cov.15.out1}\%$) and does not include the tracks without a truth match ($\V{cov.40.un1}\%$, $\V{cov.15.un1}\%$). At nominal thresholds, R5 holds $\V{rev2f.fl.m40.den.all.trk}\%$ of weighted signal tracks at $\cfg{40}\GeV$ and $\V{rev2f.fl.m40.den.all.b}\%$ (BDT) and $\V{rev2f.fl.m40.den.all.p}\%$ (ParT) of flips ($\V{rev2f.fl.m15.den.all.b}\%$/$\V{rev2f.fl.m15.den.all.p}\%$ vs.\ $\V{rev2f.fl.m15.den.all.trk}\%$ at $\cfg{15}\GeV$; matched denominator: $\V{rev2f.fl.m40.den.mat.trk}\%$ vs.\ $\V{rev2f.fl.m40.den.mat.b}\%$/$\V{rev2f.fl.m40.den.mat.p}\%$, Fig.~\ref{fig:coverage}(a)). Requiring R5 tracks also to satisfy the approximate single-leg bound ($u\leq\cfg{1}$) lowers $\cfg{40}\GeV$ flips to $\V{rev6f.cov.m40.ule1.all.b}\%$/$\V{rev6f.cov.m40.ule1.all.p}\%$ ($\V{rev6f.cov.m15.ule1.all.b}\%$/$\V{rev6f.cov.m15.ule1.all.p}\%$ at $\cfg{15}\GeV$), showing within-bin extrapolation. At $\cfg{40}\GeV$, R5 flips triple with lifetime ($\V{rev2f.fl.m40.vw.ct10.R5.b}\%$/$\V{rev2f.fl.m40.vw.ct10.R5.p}\%$ at $\cfg{10}\mm$ vs.\ $\V{rev2f.fl.m40.vw.ct100.R5.b}\%$/$\V{rev2f.fl.m40.vw.ct100.R5.p}\%$ at $\cfg{100}\mm$); $\V{rev2f.fl.m40.R5pt.truth.1to4.b.all}\%$/$\V{rev2f.fl.m40.R5pt.truth.1to4.p.all}\%$ lie in R5 below $\cfg{4}\GeV$ ($\V{rev2f.fl.m40.R5pt.truth.ge4.b.all}\%$/$\V{rev2f.fl.m40.R5pt.truth.ge4.p.all}\%$ at $\geq\cfg{4}\GeV$), and R1+R1u carry $\V{rev2f.fl.m40.vw.all.R1R1u.b}\%$/$\V{rev2f.fl.m40.vw.all.R1R1u.p}\%$. These quantify local deletion sensitivity; translation to uncertainty depends on the calibration model. A \cfg{15\,000}-event probe finds \KS\ peaks down to $\cfg{0.5}\cm$ (S/B $\V{rev2f.ir.0p5_1p5.sob}$--$\V{rev2f.ir.3p0_4p4.sob}$), yet a kinematic screen for $\cfg{0.5}\leq r<\rin$ reaches only $\V{rev2f.fl.m40.vw.all.reach.b.all}\%$/$\V{rev2f.fl.m40.vw.all.reach.p.all}\%$ of flips.
 
 \begin{figure}[t]
 \centering
-\includegraphics[width=\textwidth]{figs/fig1_coverage_rev1.pdf}
-\caption{Coverage of signal-jet tracks by \KS\ legs in data at $\mS=\cfg{40}\GeV$. (a) Share of all stored tracks versus exact single-track decision-flip share $C_{\mathrm{flip}}(R)$ at zero track removal across regions R1u--R5. (b) Matched tracks versus $r$ and $\pT\ad$ relative to the kinematic limit; hatched cells mark R5.}
+\includegraphics[width=\textwidth]{figs/fig1_coverage_rev2.pdf}
+\caption{Coverage of signal-jet tracks by \KS\ legs in data at $\mS=\cfg{40}\GeV$. (a) Share of all weighted stored tracks versus exact single-track decision-flip share $C_{\mathrm{flip}}(R)$ at zero track removal across regions R1u--R5 (whiskers: event SD). (b) Matched tracks versus $r$ and $\pT\ad$ relative to the kinematic limit; hatched cells mark R5.}
 \label{fig:coverage}
 \end{figure}
 
 \section{Calibration in brief}
 
-The data-to-simulation factor of a track is modeled as $S=s\,(1+\beta\,\ell)$ with $\ell=\ln[\min(\pT,\psat)/2\GeV]$. The factors $s$ depend on the radial gap between detector layers, \ad, and $|\eta|$; $\beta$ is a slope for each gap. They are fitted to the ratio of \KS\ yields in data and simulation, in which each leg enters with its own kinematics. As the \KS\ production rate is not known, a reference region at small $r$ and \ad\ defines $s=1$, and its slope $\beta_1$ is measured with the sharing of \pT\ between the two pions, which is fixed by the isotropic decay. This separate fit gives $\beta_1=\V{scan.p4.b3}\pm\V{scan.p4.lap3}$ (statistical; $\pm\V{scan.p4.tot3}$ in total with the difference between two yield methods) and $\chindf=\V{iso.fit.chi1}/\V{iso.fit.ndf}$. The main fit, to all cells outside the reference region, has $\chindf=\V{scan.p4.chi1}/\V{scan.p4.ndf}$.
+Each track factor is $S=s\,(1+\beta\,\ell)$ with $\ell=\ln[\min(\pT,\psat)/2\GeV]$, where $s$ depends on radial gap, \ad, and $|\eta|$, fitted to data/simulation \KS\ yields with both legs entering kinematically. A small-$r$, small-\ad\ reference sets $s=1$; its slope $\beta_1$ comes from isotropic pion \pT\ sharing ($\beta_1=\V{scan.p4.b3}\pm\V{scan.p4.lap3}$ stat., $\pm\V{scan.p4.tot3}$ total; $\chindf=\V{iso.fit.chi1}/\V{iso.fit.ndf}$), and the main fit gives $\chindf=\V{scan.p4.chi1}/\V{scan.p4.ndf}$.
 
 % D9
-\textbf{Large \pT\ is covered by an assumption.} Of the matched signal tracks at $r\geq\rin$ and $\mS=\cfg{40}\GeV$, $\V{pt4.40.d1}\%$ have $\pT\geq4\GeV$, compared with $\V{legs.4}\%$ of the \KS\ legs that determine $\beta_1$. We bound the \pT\ dependence at $\psat=4\GeV$, because the simulated efficiency reaches a plateau there, and vary \psat\ from $3$ to $8\GeV$.
+\textbf{Large \pT\ is covered by an assumption.} At $r\geq\rin$ and $\mS=\cfg{40}\GeV$, $\V{pt4.40.d1}\%$ of matched signal tracks have $\pT\geq4\GeV$, versus $\V{legs.4}\%$ of \KS\ legs determining $\beta_1$. We bound $\ell$ at $\psat=4\GeV$ (where simulated efficiency plateaus) and vary \psat\ over $3$--$8\GeV$.
 % D10
-This choice replaced an unbounded slope after an internal audit of intermediate results and was not preregistered.
+This replaced an unbounded slope after an internal audit and was not preregistered.
 % D14
-In held-out data ($\nu_{\mathrm{eff}}=\V{rev1.p2.table4.inner.model_sat.nu_eff_rms_formula}$, $\V{rev1.p2.table4.pt.model_sat.nu_eff_rms_formula}$), pull RMS drops from $\V{ho.in.n2}$ to $\V{ho.in.b2}$ in \ad, but in \pT\ the calibration brings no improvement ($\V{ho.pt.b2}$ vs.\ $\V{ho.pt.n2}$; raw relative RMS $\V{rev1.p2.pt.summary.model_sat.rms_rel_resid}\%$ vs.\ $\V{rev1.p2.pt.summary.none.rms_rel_resid}\%$).
+On common held-out subsets ($\nu_{\mathrm{eff}}=\V{rev2f.ho.in.nu}$ in \ad, $\V{rev2f.ho.pt.nu}$ in \pT), pull RMS drops from $\V{rev2f.ho.in.m.n}$ to $\V{rev2f.ho.in.m.b}$ in \ad, but in \pT\ the calibration brings no improvement ($\V{rev2f.ho.pt.m.b}$ vs.\ $\V{rev2f.ho.pt.m.n}$; median $|Y-P|/P$ $\V{rev2f.ho.pt.res.b.med}\%$ vs.\ $\V{rev2f.ho.pt.res.n.med}\%$, one noisy cell driving the $\V{rev2f.ho.pt.res.b.all}\%$ RMS).
 
 % D11
-\textbf{Dominant uncertainties and checks.} The largest item is the difference between two methods to extract the \KS\ yields, an upper bound driven by three cells ($z\geq\cfg{0.9}$) where kinematics forbid lower-sideband entries ($m_{\pi\pi}\geq\V{rev1.p3c.analytic_m_pipi_min_MeV}\MeV$) and $\Lambda\to p\pi$ dominates the upper sideband.
+\textbf{Dominant uncertainties and checks.} The largest item is the difference between two methods to extract the \KS\ yields, kept as a conservative stress-test spread driven by three cells ($z\geq\cfg{0.9}$) where kinematics forbid lower-sideband entries ($m_{\pi\pi}\geq\V{rev1.p3c.analytic_m_pipi_min_MeV}\MeV$) and $\Lambda\to p\pi$ dominates the upper sideband.
 % D13
-Absolute scale uses the $\V{lit.abs}\%$ prompt uncertainty~\cite{CMS:2018dxg} applied fully correlated to all tracks. Physical null confounders shift the $\cfg{40}\GeV$ BDT by $\leq\cfg{1.3}$ pp; disjoint \Zmm\ vs.\ non-$Z$ fits differ in switch~B ($\V{rev1.p3a.diff_Z_minus_nonZ.m40_B_lgbm}\pm\V{rev1.p3a.diff_Z_minus_nonZ.m40_B_lgbm_sd}\%$) mainly from sparse \Zmm\ density bins ($\V{rev1.diag.Z_only.switch_b.f_only.bdt}\%$ from $f$ vs.\ $\V{rev1.diag.Z_only.switch_b.s_only.bdt}\%$ from $s$). Switch~A applies $\beta_1$ to R1 and R1u; switch~B drops it on both.
+Absolute scale uses $\V{lit.abs}\%$~\cite{CMS:2018dxg} fully correlated across tracks. Seven null perturbations stay within $\sim\cfg{1.3}$ pp; after density-anchor and boundary-yield fallbacks, no shift is resolved between disjoint \Zmm\ and non-$Z$ fits ($\V{rev4f.z.bf.B.b.c}\pm\V{rev4f.z.bf.B.b.sd}$ pp in switch~B). A disjoint $\V{rev4f.hp.nref}+\V{rev4f.hp.nout}$ fit ($\hat{\gamma}=\V{rev4f.hp.disj.ghat}$, $\Delta Q=\V{rev4f.hp.disj.dQ}$, $\V{rev4f.hp.bt.npos}/\V{rev4f.hp.bt.n}$ positive) shifts $\cfg{40}\GeV$ BDT by $\V{rev4f.hp.ds.disj.r5.b.del}$ pp vs.\ plateau in R5 vs.\ $\V{rev4f.hp.ds.disj.all.b.del}$ pp across $\cfg{4.4}\leq r<\cfg{25.5}\cm$ (with pre-drop clipping). Switch~A applies $\beta_1$ to R1/R1u; switch~B drops it.
 
 \section{Taggers under track loss}
 
 % D17
-The BDT~\cite{Ke:2017hft} (\cfg{52} jet features) and ParT~\cite{Qu:2022mxj} (up to \cfg{40} tracks) are trained on both signal masses with five seeds, with thresholds fixed at simulated $\eB=\wpB$. Only the signal efficiency \eS\ is calibrated; the background efficiency is not.
+The BDT~\cite{Ke:2017hft} (\cfg{52} jet features) and ParT~\cite{Qu:2022mxj} (up to \cfg{40} tracks) are trained on both signal masses with five seeds, with thresholds fixed at simulated $\eB=\wpB$ under \cfg{5\%} track removal. Only the signal efficiency \eS\ is calibrated; the background efficiency is not.
 % D18
 For comparison, a simplified explicit vertex requirement (at least five tracks mutually compatible in three dimensions) has one working point, is not the vertex reconstruction of an experiment, has lower \eS, and accepts four to five times more background (Table~\ref{tab:main}); we compare responses, not performance.
 
-We remove \cfg{1\%} of the tracks at random. A parameter $\rho$ describes the correlation: with probability $\rho$ all tracks of a group share one random number. The main groups are the tracks of a jet from the same radial gap and the same detector cell. Figure~\ref{fig:loss}(a) and Table~\ref{tab:main} show the relative loss of \eS. For independent losses at $\mS=\cfg{40}\GeV$, the vertex requirement responds $\V{t2.40.1.i.rb2}\pm\V{t2.40.1.i.rb.e2}$ (BDT) and $\V{t2.40.1.i.rp2}\pm\V{t2.40.1.i.rp.e2}$ (ParT) times as strongly at their respective working points. Sweeping thresholds across equal signal efficiencies [Fig.~\ref{fig:loss}(a)] shows this gap is mostly a working-point effect: at the vertex efficiency ($\V{rev1.p1d.m40.rho0.vertex.eps_S}\%$, $\eB<\V{eq.40.ul3}\%$), ratios fall to $\V{rev1.p1d.m40.rho0.vtx.bdt.vtx_over_tag}\pm\V{rev1.p1d.m40.rho0.vtx.bdt.vtx_over_tag_tot_sd}$ and $\V{rev1.p1d.m40.rho0.vtx.part.vtx_over_tag}\pm\V{rev1.p1d.m40.rho0.vtx.part.vtx_over_tag_tot_sd}$ (compatible with unity at $\cfg{15}\GeV$: $\V{eq.15.i.rb2}\pm\V{eq.15.i.rb.e2}$, $\V{eq.15.i.rp2}\pm\V{eq.15.i.rp.e2}$), and at tighter $\eS\leq\cfg{15}\%$ ParT loss ($\V{rev1.p1d.m40.rho0.es10.part.loss_pct}\%$--$\V{rev1.p1d.m40.rho0.es15.part.loss_pct}\%$) exceeds the vertex ($\V{rev1.p1d.m40.rho0.vertex.loss_pct}\%$). Correlated losses ($\rho=1$) do not amplify tagger response at any working point.
+Removing \cfg{1\%} of tracks from the zero-removal starting point (Table~\ref{tab:main}), with probability $\rho$ shared per jet within each radial gap and detector cell, yields the relative \eS\ losses in Fig.~\ref{fig:loss}(a) and Table~\ref{tab:main}. For independent losses at $\mS=\cfg{40}\GeV$, the vertex requirement responds $\V{t2.40.1.i.rb2}\pm\V{t2.40.1.i.rb.e2}$ (BDT) and $\V{t2.40.1.i.rp2}\pm\V{t2.40.1.i.rp.e2}$ (ParT) times as strongly at respective working points. Sweeping thresholds [Fig.~\ref{fig:loss}(a)] shows this gap is mostly a working-point effect: at the fixed vertex efficiency ($\V{rev1.p1d.m40.rho0.vertex.eps_S}\%$, $\eB<\V{eq.40.ul3}\%$), ratios fall to $\V{rev1.p1d.m40.rho0.vtx.bdt.vtx_over_tag}\pm\V{rev1.p1d.m40.rho0.vtx.bdt.vtx_over_tag_tot_sd}$ and $\V{rev1.p1d.m40.rho0.vtx.part.vtx_over_tag}\pm\V{rev1.p1d.m40.rho0.vtx.part.vtx_over_tag_tot_sd}$ (compatible with unity at $\cfg{15}\GeV$: $\V{eq.15.i.rb2}\pm\V{eq.15.i.rb.e2}$, $\V{eq.15.i.rp2}\pm\V{eq.15.i.rp.e2}$), and at tighter $\eS\leq\cfg{15}\%$ ParT loss ($\V{rev1.p1d.m40.rho0.es10.part.loss_pct}\%$--$\V{rev1.p1d.m40.rho0.es15.part.loss_pct}\%$) exceeds the fixed $\V{rev1.p1d.m40.rho0.vertex.eps_S}\%$ vertex benchmark ($\V{rev1.p1d.m40.rho0.vertex.loss_pct}\%$). Correlated loss ($\rho=\cfg{1}$) is threshold-dependent: it lowers loss at tight thresholds, changes little near nominal, and raises central loss at loose $\eS=\cfg{70}\%$ by $\V{rev2f.rho.m40.w70.b.dl}\pm\V{rev2f.rho.m40.w70.b.sd}$ pp (BDT) and $\V{rev2f.rho.m40.w70.p.dl}\pm\V{rev2f.rho.m40.w70.p.sd}$ pp (ParT).
 
 \begin{figure}[t]
 \centering
-\includegraphics[width=\textwidth]{figs/fig2_loss_budget_rev1.pdf}
-\caption{Track-loss curves and switch scan at $\mS=\cfg{40}\GeV$. (a) Relative \eS\ loss per \cfg{1\%} track loss across equal signal efficiencies for $\rho=0$ (solid) and $\rho=1$ (dashed), versus the vertex requirement. (b) Four-way R1/R1u switch scan at the \cfg{15\%} removal baseline with total \cfg{68\%} envelopes, overlaid with the zero-removal linearized benchmark $\Delta R^{(1)}$ (diamonds).}
+\includegraphics[width=\textwidth]{figs/fig2_loss_budget_rev2.pdf}
+\caption{Track-loss curves and switch scan at $\mS=\cfg{40}\GeV$. (a) Relative \eS\ loss per \cfg{1\%} track loss across signal efficiencies for $\rho=0$ (solid) and $\rho=1$ (dashed), versus the fixed $\V{rev1.p1d.m40.rho0.vertex.eps_S}\%$ vertex benchmark. (b) Four-way switch scan and R5-local vs.\ R5-plus-scale split at the \cfg{15\%} removal baseline with total \cfg{68\%} envelopes, overlaid with the zero-removal linear estimate $\Delta R^{(1)}$ (diamonds).}
 \label{fig:loss}
 \end{figure}
 
 \begin{table}[t]
 \centering\small
-\caption{Performance, response to track loss, and efficiency ratio. \eS\ is given without track removal and \eB\ after the removal of \cfg{5\%} of the tracks, which defines the thresholds of the taggers. ``Loss'' is the relative loss of \eS\ per \cfg{1\%} track loss for independent ($\rho=0$) and correlated ($\rho=1$) losses at the respective working points. $\Reps-1$ is given with the total \cfg{68\%} calibration envelope.}
+\caption{Zero-removal performance at main thresholds ($\eB=\cfg{0.10}\%$ under \cfg{5\%} removal), \eS\ loss per \cfg{1\%} track loss ($\rho=\cfg{0},\cfg{1}$), and $\Reps-1$ with \cfg{68\%} envelopes at \cfg{15\%} removal (one common draw; \cfg{16} redraws at $\cfg{40}\GeV$: switch-A means $\V{rev6f.salt.m40.TT.m.b}\%$/$\V{rev6f.salt.m40.TT.m.p}\%$, SD $\V{rev6f.salt.m40.TT.sd.b}$/$\V{rev6f.salt.m40.TT.sd.p}$ pp, $\mathrm{A}-\mathrm{B}>\cfg{0}$ in $\V{rev6f.salt.m40.AB.n}/\V{rev6f.salt.m40.AB.n}$).}
 \label{tab:main}
 \setlength{\tabcolsep}{4.2pt}
 \begin{tabular}{@{}llccccccc@{}}
@@ -167,13 +177,13 @@ We remove \cfg{1\%} of the tracks at random. A parameter $\rho$ describes the co
 \cmidrule(lr){5-6}\cmidrule(l){7-9}
 [GeV] & & [\%] & [\%] & $\rho=0$ & $\rho=1$ & main (switch A) & switch B & unbounded \\
 \midrule
-\cfg{40} & BDT & $\V{es.40.b.no1}$ & \cfg{0.10} & $\V{t2.40.1.i.b2}\pm\V{t2.40.1.i.b.e2}$ & $\V{t2.40.1.c.b2}\pm\V{t2.40.1.c.b.e2}$ & $\V{h.40.b.A.c2}^{+\V{h.40.b.A.u2}}_{-\V{h.40.b.A.d2}}$ & $\V{h.40.b.B.c2}^{+\V{h.40.b.B.u2}}_{-\V{h.40.b.B.d2}}$ & $\V{h.40.b.U.c2}^{+\V{h.40.b.U.u2}}_{-\V{h.40.b.U.d2}}$ \\[2pt]
- & ParT & $\V{es.40.p.no1}$ & \cfg{0.10} & $\V{t2.40.1.i.p2}\pm\V{t2.40.1.i.p.e2}$ & $\V{t2.40.1.c.p2}\pm\V{t2.40.1.c.p.e2}$ & $\V{h.40.p.A.c2}^{+\V{h.40.p.A.u2}}_{-\V{h.40.p.A.d2}}$ & $\V{h.40.p.B.c2}^{+\V{h.40.p.B.u2}}_{-\V{h.40.p.B.d2}}$ & $\V{h.40.p.U.c2}^{+\V{h.40.p.U.u2}}_{-\V{h.40.p.U.d2}}$ \\[2pt]
- & Vertex & $\V{vx.S.40.no1}$ & $\V{vx.Bp.a2}$ & $\V{t2.40.1.i.v2}\pm\V{t2.40.1.i.v.e2}$ & $\V{t2.40.1.c.v2}\pm\V{t2.40.1.c.v.e2}$ & --- & --- & --- \\
+\cfg{40} & BDT & $\V{st.40.b1}$ & $\V{st.b.eB2}$ & $\V{t2.40.1.i.b2}\pm\V{t2.40.1.i.b.e2}$ & $\V{t2.40.1.c.b2}\pm\V{t2.40.1.c.b.e2}$ & $\V{h.40.b.A.c2}^{+\V{h.40.b.A.u2}}_{-\V{h.40.b.A.d2}}$ & $\V{h.40.b.B.c2}^{+\V{h.40.b.B.u2}}_{-\V{h.40.b.B.d2}}$ & $\V{h.40.b.U.c2}^{+\V{h.40.b.U.u2}}_{-\V{h.40.b.U.d2}}$ \\[2pt]
+ & ParT & $\V{st.40.p1}$ & $\V{st.p.eB2}$ & $\V{t2.40.1.i.p2}\pm\V{t2.40.1.i.p.e2}$ & $\V{t2.40.1.c.p2}\pm\V{t2.40.1.c.p.e2}$ & $\V{h.40.p.A.c2}^{+\V{h.40.p.A.u2}}_{-\V{h.40.p.A.d2}}$ & $\V{h.40.p.B.c2}^{+\V{h.40.p.B.u2}}_{-\V{h.40.p.B.d2}}$ & $\V{h.40.p.U.c2}^{+\V{h.40.p.U.u2}}_{-\V{h.40.p.U.d2}}$ \\[2pt]
+ & Vertex & $\V{vx.S.40.no1}$ & $\V{vx.Bp.no2}$ & $\V{t2.40.1.i.v2}\pm\V{t2.40.1.i.v.e2}$ & $\V{t2.40.1.c.v2}\pm\V{t2.40.1.c.v.e2}$ & --- & --- & --- \\
 \midrule
-\cfg{15} & BDT & $\V{es.15.b.no1}$ & \cfg{0.10} & $\V{t2.15.1.i.b2}\pm\V{t2.15.1.i.b.e2}$ & $\V{t2.15.1.c.b2}\pm\V{t2.15.1.c.b.e2}$ & $\V{h.15.b.A.c2}^{+\V{h.15.b.A.u2}}_{-\V{h.15.b.A.d2}}$ & $\V{h.15.b.B.c2}^{+\V{h.15.b.B.u2}}_{-\V{h.15.b.B.d2}}$ & $\V{h.15.b.U.c2}^{+\V{h.15.b.U.u2}}_{-\V{h.15.b.U.d2}}$ \\[2pt]
- & ParT & $\V{es.15.p.no1}$ & \cfg{0.10} & $\V{t2.15.1.i.p2}\pm\V{t2.15.1.i.p.e2}$ & $\V{t2.15.1.c.p2}\pm\V{t2.15.1.c.p.e2}$ & $\V{h.15.p.A.c2}^{+\V{h.15.p.A.u2}}_{-\V{h.15.p.A.d2}}$ & $\V{h.15.p.B.c2}^{+\V{h.15.p.B.u2}}_{-\V{h.15.p.B.d2}}$ & $\V{h.15.p.U.c2}^{+\V{h.15.p.U.u2}}_{-\V{h.15.p.U.d2}}$ \\[2pt]
- & Vertex & $\V{vx.S.15.no1}$ & $\V{vx.Bp.a2}$ & $\V{t2.15.1.i.v2}\pm\V{t2.15.1.i.v.e2}$ & $\V{t2.15.1.c.v2}\pm\V{t2.15.1.c.v.e2}$ & --- & --- & --- \\
+\cfg{15} & BDT & $\V{st.15.b1}$ & $\V{st.b.eB2}$ & $\V{t2.15.1.i.b2}\pm\V{t2.15.1.i.b.e2}$ & $\V{t2.15.1.c.b2}\pm\V{t2.15.1.c.b.e2}$ & $\V{h.15.b.A.c2}^{+\V{h.15.b.A.u2}}_{-\V{h.15.b.A.d2}}$ & $\V{h.15.b.B.c2}^{+\V{h.15.b.B.u2}}_{-\V{h.15.b.B.d2}}$ & $\V{h.15.b.U.c2}^{+\V{h.15.b.U.u2}}_{-\V{h.15.b.U.d2}}$ \\[2pt]
+ & ParT & $\V{st.15.p1}$ & $\V{st.p.eB2}$ & $\V{t2.15.1.i.p2}\pm\V{t2.15.1.i.p.e2}$ & $\V{t2.15.1.c.p2}\pm\V{t2.15.1.c.p.e2}$ & $\V{h.15.p.A.c2}^{+\V{h.15.p.A.u2}}_{-\V{h.15.p.A.d2}}$ & $\V{h.15.p.B.c2}^{+\V{h.15.p.B.u2}}_{-\V{h.15.p.B.d2}}$ & $\V{h.15.p.U.c2}^{+\V{h.15.p.U.u2}}_{-\V{h.15.p.U.d2}}$ \\[2pt]
+ & Vertex & $\V{vx.S.15.no1}$ & $\V{vx.Bp.no2}$ & $\V{t2.15.1.i.v2}\pm\V{t2.15.1.i.v.e2}$ & $\V{t2.15.1.c.v2}\pm\V{t2.15.1.c.v.e2}$ & --- & --- & --- \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -182,35 +192,35 @@ We remove \cfg{1\%} of the tracks at random. A parameter $\rho$ describes the co
 
 We define $\Reps=\eS(\text{calibrated})/\eS(\text{simulation})$ at the fixed threshold after \cfg{15\%} track removal (so factors above one can be injected), which shifts actual \eB\ from $\V{rev1.p1bc.eps_b.base1p0.bdt.eps_B_mean}\%$ to $\V{rev1.p1bc.eps_b.base0p85.bdt.eps_B_mean}\%$ (BDT) and amplifies track-loss sensitivity ($\V{rev1.p1bc.m40.base1p0.loss_1pct.bdt.mean}\%$ to $\V{rev1.p1bc.m40.base0p85.loss_1pct.bdt.mean}\%$).
 % D21
-At $\cfg{40}\GeV$, $\Reps-1=\V{h.40.b.A.c1}^{+\V{h.40.b.A.u1}}_{-\V{h.40.b.A.d1}}\%$ (BDT) and $\V{h.40.p.A.c1}^{+\V{h.40.p.A.u1}}_{-\V{h.40.p.A.d1}}\%$ (ParT), compatible with unity within this pre-dropped audit envelope (not a ready-to-use uncertainty for the original working point).
+At $\cfg{40}\GeV$, $\Reps-1=\V{h.40.b.A.c1}^{+\V{h.40.b.A.u1}}_{-\V{h.40.b.A.d1}}\%$ (BDT) and $\V{h.40.p.A.c1}^{+\V{h.40.p.A.u1}}_{-\V{h.40.p.A.d1}}\%$ (ParT), compatible with unity within this pre-dropped diagnostic envelope (not a ready-to-use uncertainty for the original working point).
 % D22
-The small shift results from cancellations: the $\V{cells.n}$ factors $s$ are not compatible with one ($\chi^2=\V{rev1.p2.chi2.chi2_laplace_full}$ Laplace, $\V{rev1.p2.chi2.chi2_cov_boot_hartlap}$ Hartlap bootstrap), and $\beta_1=0$ gives $\V{b1zero.b1}\%$ and $\V{b1zero.p1}\%$. Separating R1 and R1u slopes [Fig.~\ref{fig:loss}(b)] shifts BDT to $\V{rev1.p1bc.m40.switch.TF.all.bdt.central}\%$ (TF), $\V{rev1.p1bc.m40.switch.FT.all.bdt.central}\%$ (FT), $\V{rev1.p1bc.m40.switch.FF.all.bdt.central}\%$ (FF), and $\V{rev1.p1bc.m40.switch.R5_only.all.bdt.central}\%$ (R5 only), matching zero-removal $\Delta R^{(1)}$ ($\V{rev1.p1a.m40.delta_r1.p4.TT.bdt.total_pct}\%$ TT, $\V{rev1.p1a.m40.delta_r1.p4.FF.bdt.total_pct}\%$ FF, within $\V{rev1.p1a.validation.max_abs_diff_pp}$ pp of exact re-scoring).
+The small shift results from cancellations: the $\V{cells.n}$ factors $s$ are not compatible with one ($\chi^2=\V{rev1.p2.chi2.chi2_laplace_full}$ Laplace, $\V{rev1.p2.chi2.chi2_cov_boot_hartlap}$ Hartlap), and $\beta_1=0$ gives $\V{b1zero.b1}\%$ and $\V{b1zero.p1}\%$. Separating R1 and R1u [Fig.~\ref{fig:loss}(b)] shifts BDT to $\V{rev1.p1bc.m40.switch.TF.all.bdt.central}\%$ (TF), $\V{rev1.p1bc.m40.switch.FT.all.bdt.central}\%$ (FT), $\V{rev1.p1bc.m40.switch.FF.all.bdt.central}\%$ (FF), and $\V{rev2f.r5.m40.b.loc.c}^{+\V{rev2f.r5.m40.b.loc.u}}_{-\V{rev2f.r5.m40.b.loc.d}}\%$ for R5 local (widening to $^{+\V{rev2f.r5.m40.b.glob.u}}_{-\V{rev2f.r5.m40.b.glob.d}}\%$ with global scale). At zero removal, $\Delta R^{(1)}$ is validated within $\V{rev1.p1a.validation.max_abs_diff_pp}$ pp on negative-only losses and gives linear estimates of $\V{rev1.p1a.m40.delta_r1.p4.TT.bdt.total_pct}\%$ (TT) and $\V{rev1.p1a.m40.delta_r1.p4.FF.bdt.total_pct}\%$ (FF).
 
-In $\V{t5.n}$ pseudo-experiments, deviations outside the fitted model are injected into simulated pseudodata (Fig.~\ref{fig:pseudo}). For the BDT the \cfg{68\%} interval of switch~A covers a fraction $\V{t5.b.Af.68.2}\pm\V{t5.b.Af.68.e2}$ of the injected changes, with three limitations.
+In $\V{t5.n}$ pseudo-experiments, out-of-model deviations are injected into simulated pseudodata (Fig.~\ref{fig:pseudo}, unified finite fallback). For BDT, switch~A's \cfg{68\%} interval covers $\V{rev4f.toy.b.Af.c68}\pm\V{rev4f.toy.b.Af.e68}$ with three limits:
 % D25
-(i)~All pseudo-experiments share the same simulated events; with the common shift of each of four closure tests, the coverage varies between $\V{cm.b.min2}$ and $\V{cm.b.max2}$, with a mean of $\V{cm.b.m68.2}$.
+(i)~all pseudo-experiments share the same simulated events (four closure shifts vary coverage over $\V{rev4f.toy.b.cm.min68}$--$\V{rev4f.toy.b.cm.max68}$, mean $\V{rev4f.toy.b.cm.m68}$);
 % D26
-(ii)~The tested intervals do not contain the yield-method and absolute-scale items ($\V{i.40.b.method1}\%$ and $\V{i.40.b.abs1}\%$).
+(ii)~tested intervals do not contain the yield-method and absolute-scale items ($\V{i.40.b.method1}\%$, $\V{i.40.b.abs1}\%$);
 % D27
-(iii)~Without any calibration, an interval of the same width covers a fraction $\V{t5.b.same.68.2}$. The tests thus show that the calibration is self-consistent, not that it is necessary.
+(iii)~Without any calibration, an interval of the same width covers $\V{rev4f.toy.b.same.c68}$, showing self-consistency, not that it is necessary.
 % D28
-When each pseudo-experiment is paired with one without a deviation, the response has a slope of $\V{pr.b.A.b2}\pm\V{pr.b.A.be2}$ for the BDT and $\V{pr.p.A.b2}\pm\V{pr.p.A.be2}$ for ParT. The unbounded model amplifies deviations by about a factor of two, mainly in F6 (Appendix~\ref{app:toys}).
+Paired with zero-deviation replicas, the response slope vs.\ injected track loss is $\V{pr.b.A.b2}\pm\V{pr.b.A.be2}$ (BDT) and $\V{pr.p.A.b2}\pm\V{pr.p.A.be2}$ (ParT); the unbounded model amplifies deviations $\sim\cfg{2}\times$, mainly in F6 (Appendix~\ref{app:toys}).
 
 \begin{figure}[t]
 \centering
-\includegraphics[width=\textwidth]{figs/fig3_pseudoexperiments.pdf}
-\caption{Pseudo-experiments with injected deviations of six families (Appendix~\ref{app:toys}). (a) Difference between the predictions with and without the deviation, versus the injected change, with fits; band: closure and \psat\ items in quadrature. (b) Coverage of the statistical (``stat'') and complete (``full'') intervals; ``none'': no calibration.}
+\includegraphics[width=\textwidth]{figs/fig3_pseudoexperiments_rev4.pdf}
+\caption{Pseudo-experiments with injected deviations of six families (Appendix~\ref{app:toys}, finite density fallback). (a) Paired prediction difference vs.\ injected track-loss shift, with fits; band: closure and \psat\ in quadrature. (b) Statistical (``stat'') and complete (``full'') interval coverage; ``none'': no calibration.}
 \label{fig:pseudo}
 \end{figure}
 
 \section{Limitations and conclusions}
 
 % D17 D9 D14 D21
-\KS\ decays constrain only a small share of signal tracks and decision flips ($\V{rev1.p1a.m40.all.bdt.R5.c_flip_pct}\%$--$\V{rev1.p1a.m40.all.part.R5.c_flip_pct}\%$ at $\cfg{40}\GeV$); most decision weight relies on untested extrapolations into R1/R1u or high \pT, where calibration brings no gain. Across equal signal efficiencies ParT exceeds vertex loss at $\eS\leq\cfg{15}\%$, while correlated loss never amplifies tagger response. The $\V{env.lo}$--$\V{env.hi15}\%$ envelope characterizes the pre-dropped baseline, not a ready-to-use uncertainty for the original working point.
+\KS\ decays populate cells carrying only $\V{rev2f.fl.m40.den.all.b}\%$--$\V{rev2f.fl.m40.den.all.p}\%$ of all decision flips ($\V{rev2f.fl.m40.den.mat.b}\%$--$\V{rev2f.fl.m40.den.mat.p}\%$ matched; rising from $\V{rev2f.fl.m40.vw.ct10.R5.b}\%$ at $\cfg{10}\mm$ to $\V{rev2f.fl.m40.vw.ct100.R5.b}\%$ at $\cfg{100}\mm$); most local sensitivity relies on untested extrapolations into R1/R1u or high \pT\ beyond populated cells. ParT exceeds the fixed vertex benchmark at $\eS\leq\cfg{15}\%$, while correlated loss changes little near nominal and slightly raises central loss at $\eS=\cfg{70}\%$. The $\V{env.lo}$--$\V{env.hi15}\%$ spread characterizes the pre-dropped baseline, not the unmodified working point.
 % D19 D5
 Results hold for these signals, mode mixture, working point, and period.
 % D30
-Extending \KS\ selection below \rin\ and releasing public \cfg{2016} cosmic-ray muon data~\cite{CMS:2014hka,CMS:2021kdm} would close the main coverage gaps.
+Extending \KS\ selection below \rin\ (reaching up to $\V{rev2f.fl.m40.vw.all.reach.b.all}\%$/$\V{rev2f.fl.m40.vw.all.reach.p.all}\%$ kinematically) and releasing public \cfg{2016} cosmic-ray muon data~\cite{CMS:2014hka,CMS:2021kdm} would narrow these gaps.
 \label{end:main}
 \clearpage
 
@@ -234,14 +244,14 @@ Large language model tools were used in all stages of this work: [AI TOOLS AND V
 
 Table~\ref{tab:budget} lists all items for $\mS=\cfg{40}\GeV$.
 % D11
-\emph{Yield method:} the main yields come from a fit to the mass spectrum, the alternative yields from a sideband subtraction. The fit of $\beta_1$ to the sideband yields does not describe the data ($\chindf=\V{iso.sb.chi1}/\V{iso.sb.ndf}$). In the \V{iso.sb.nzw} cells that cause this, the lower sideband is empty for kinematic reasons, and $\V{sbc.d.lam0}\%$ of the candidates in the upper sideband in data are compatible with $\Lambda\to p\pi$. We keep the full difference as an upper bound.
+\emph{Yield method:} the main yields come from a fit to the mass spectrum, the alternative yields from a sideband subtraction. The fit of $\beta_1$ to the sideband yields does not describe the data ($\chindf=\V{iso.sb.chi1}/\V{iso.sb.ndf}$). In the \V{iso.sb.nzw} cells that cause this, the lower sideband is empty for kinematic reasons, and $\V{sbc.d.lam0}\%$ of the candidates in the upper sideband in data are compatible with $\Lambda\to p\pi$. We retain the full frozen difference as a conservative stress-test spread rather than a rigorous upper bound on all mass-modeling biases.
 % D13
 \emph{Absolute scale:} a common change of all track efficiencies by $\V{lit.abs}\%$, multiplied by the sensitivity of the tagger.
 % D9
 \emph{Saturation:} the complete calibration is repeated for $\psat=3$, $5$, $6$, and $8\GeV$. This item and the bounded model cover the tracks above $4\GeV$; no correction is measured in data in this region.
 \emph{Closure:} one simulated sample takes the role of the data; we take the magnitude of the mean shift of two such tests.
 % D20
-\emph{Extra tracks:} the rate of displaced tracks around isolated muons in data is $\V{xt.dhp2}$ times that in simulation. Because of the isolation requirement, the absolute number of extra tracks per cone is a lower bound for jets.
+\emph{Extra tracks:} the rate of displaced tracks around isolated muons in data is $\V{xt.dhp2}$ times that in simulation. Because muon isolation selects a sparse environment without an independent mapping to jet cores, we treat this yield per cone as a sparse-environment reference measurement rather than a quantitative lower bound for jets.
 % D23
 \emph{Switches:} switch~B has the smaller envelope, and in pseudo-experiments without a deviation its predictions scatter by $\V{pr.b.B.nullsd1}\%$, compared with $\V{pr.b.A.nullsd1}\%$ for switch~A. The pseudo-experiments do not show which switch is better (Appendix~\ref{app:toys}).
 % D5
@@ -281,7 +291,7 @@ We inject deviations of six families with \cfg{40} pseudo-experiments each: a st
 
 \begin{table}[t]
 \centering\small
-\caption{Coverage in $\V{t5.n}$ pseudo-experiments at $\mS=\cfg{40}\GeV$ (left), and coverage of the full interval of switch~A when the common shift is taken from each of four closure tests (right). Test 0 uses the same pseudodata and templates as the pseudo-experiments.}
+\caption{Coverage in $\V{t5.n}$ pseudo-experiments at $\mS=\cfg{40}\GeV$ (left, all branches unified under the finite density fallback), and coverage of the full interval of switch~A when the common shift is taken from each of four closure tests (right). Test 0 uses the same pseudodata and templates as the pseudo-experiments.}
 \label{tab:toys}
 \begin{tabular}[t]{@{}lcccc@{}}
 \toprule
@@ -289,12 +299,12 @@ We inject deviations of six families with \cfg{40} pseudo-experiments each: a st
 \cmidrule(lr){2-3}\cmidrule(l){4-5}
 Interval & \cfg{68\%} & \cfg{95\%} & \cfg{68\%} & \cfg{95\%} \\
 \midrule
-None, simulation stat & $\V{t5.b.none.68.2}$ & $\V{t5.b.none.95.t}$ & $\V{t5.p.none.68.2}$ & $\V{t5.p.none.95.t}$ \\
-None, width of A full & $\V{t5.b.same.68.2}$ & $\V{t5.b.same.95.t}$ & $\V{t5.p.same.68.2}$ & $\V{t5.p.same.95.t}$ \\
-A, stat & $\V{t5.b.As.68.2}$ & $\V{t5.b.As.95.t}$ & $\V{t5.p.As.68.2}$ & $\V{t5.p.As.95.t}$ \\
-A, full & $\V{t5.b.Af.68.2}$ & $\V{t5.b.Af.95.t}$ & $\V{t5.p.Af.68.2}$ & $\V{t5.p.Af.95.t}$ \\
-B, full & $\V{t5.b.Bf.68.2}$ & $\V{t5.b.Bf.95.t}$ & $\V{t5.p.Bf.68.2}$ & $\V{t5.p.Bf.95.t}$ \\
-Unbounded, full & $\V{t5.b.Uf.68.2}$ & $\V{t5.b.Uf.95.t}$ & $\V{t5.p.Uf.68.2}$ & $\V{t5.p.Uf.95.t}$ \\
+None, simulation stat & $\V{rev4f.toy.b.none.c68}$ & $\V{rev4f.toy.b.none.c95}$ & $\V{rev4f.toy.p.none.c68}$ & $\V{rev4f.toy.p.none.c95}$ \\
+None, width of A full & $\V{rev4f.toy.b.same.c68}$ & $\V{rev4f.toy.b.same.c95}$ & $\V{rev4f.toy.p.same.c68}$ & $\V{rev4f.toy.p.same.c95}$ \\
+A, stat & $\V{rev4f.toy.b.As.c68}$ & $\V{rev4f.toy.b.As.c95}$ & $\V{rev4f.toy.p.As.c68}$ & $\V{rev4f.toy.p.As.c95}$ \\
+A, full & $\V{rev4f.toy.b.Af.c68}$ & $\V{rev4f.toy.b.Af.c95}$ & $\V{rev4f.toy.p.Af.c68}$ & $\V{rev4f.toy.p.Af.c95}$ \\
+B, full & $\V{rev4f.toy.b.Bf.c68}$ & $\V{rev4f.toy.b.Bf.c95}$ & $\V{rev4f.toy.p.Bf.c68}$ & $\V{rev4f.toy.p.Bf.c95}$ \\
+Unbounded, full & $\V{rev4f.toy.b.Uf.c68}$ & $\V{rev4f.toy.b.Uf.c95}$ & $\V{rev4f.toy.p.Uf.c68}$ & $\V{rev4f.toy.p.Uf.c95}$ \\
 \bottomrule
 \end{tabular}\hfill
 \begin{tabular}[t]{@{}lcccc@{}}
@@ -303,31 +313,31 @@ Unbounded, full & $\V{t5.b.Uf.68.2}$ & $\V{t5.b.Uf.95.t}$ & $\V{t5.p.Uf.68.2}$ &
 \cmidrule(lr){2-3}\cmidrule(l){4-5}
 Test & \cfg{68\%} & \cfg{95\%} & \cfg{68\%} & \cfg{95\%} \\
 \midrule
-0 & $\V{cm.b.0.68.2}$ & $\V{cm.b.0.95.t}$ & $\V{cm.p.0.68.2}$ & $\V{cm.p.0.95.t}$ \\
-1 & $\V{cm.b.1.68.2}$ & $\V{cm.b.1.95.t}$ & $\V{cm.p.1.68.2}$ & $\V{cm.p.1.95.t}$ \\
-2 & $\V{cm.b.2.68.2}$ & $\V{cm.b.2.95.t}$ & $\V{cm.p.2.68.2}$ & $\V{cm.p.2.95.t}$ \\
-3 & $\V{cm.b.3.68.2}$ & $\V{cm.b.3.95.t}$ & $\V{cm.p.3.68.2}$ & $\V{cm.p.3.95.t}$ \\
+0 & $\V{rev4f.toy.b.cm.0.c68}$ & $\V{rev4f.toy.b.cm.0.c95}$ & $\V{rev4f.toy.p.cm.0.c68}$ & $\V{rev4f.toy.p.cm.0.c95}$ \\
+1 & $\V{rev4f.toy.b.cm.1.c68}$ & $\V{rev4f.toy.b.cm.1.c95}$ & $\V{rev4f.toy.p.cm.1.c68}$ & $\V{rev4f.toy.p.cm.1.c95}$ \\
+2 & $\V{rev4f.toy.b.cm.2.c68}$ & $\V{rev4f.toy.b.cm.2.c95}$ & $\V{rev4f.toy.p.cm.2.c68}$ & $\V{rev4f.toy.p.cm.2.c95}$ \\
+3 & $\V{rev4f.toy.b.cm.3.c68}$ & $\V{rev4f.toy.b.cm.3.c95}$ & $\V{rev4f.toy.p.cm.3.c68}$ & $\V{rev4f.toy.p.cm.3.c95}$ \\
 \midrule
-Mean & $\V{cm.b.m68.2}$ & $\V{cm.b.m95.2}$ & $\V{cm.p.m68.2}$ & $\V{cm.p.m95.2}$ \\
+Mean & $\V{rev4f.toy.b.cm.m68}$ & $\V{rev4f.toy.b.cm.m95}$ & $\V{rev4f.toy.p.cm.m68}$ & $\V{rev4f.toy.p.cm.m95}$ \\
 \bottomrule
 \end{tabular}
 \end{table}
 
 % D25
-\textbf{Limitation (i): common simulated events.} All pseudo-experiments are built from the same pseudodata and templates. A fluctuation of these samples shifts all predictions together and does not average out. The mean residual of switch~A is $\V{t5.b.Af.bias1}\%$ for the BDT, consistent with the shift of $\V{cl.40.b.null1}\%$ in the closure test with the same samples. Three further closure tests give $\V{ff.40.b.A.11}\%$, $\V{ff.40.b.A.21}\%$, and $\V{ff.40.b.A.31}\%$. With these shifts the \cfg{68\%} coverage varies between $\V{cm.b.min2}$ and $\V{cm.b.max2}$. On average it is not below the nominal level, but for a single sample it can be.
+\textbf{Limitation (i): common simulated events.} All pseudo-experiments are built from the same pseudodata and templates. A fluctuation of these samples shifts all predictions together and does not average out. The mean residual of switch~A is $\V{rev4f.toy.b.Af.bias1}\%$ for the BDT, consistent with the shift of $\V{cl.40.b.null1}\%$ in the closure test with the same samples. Three further closure tests give $\V{ff.40.b.A.11}\%$, $\V{ff.40.b.A.21}\%$, and $\V{ff.40.b.A.31}\%$. With these shifts the \cfg{68\%} coverage varies between $\V{rev4f.toy.b.cm.min68}$ and $\V{rev4f.toy.b.cm.max68}$. On average it is not below the nominal level, but for a single sample it can be.
 
 % D26
 \textbf{Limitation (ii): incomplete interval.} The intervals of the pseudo-experiments contain the statistical, closure, and \psat\ items only. The yield-method and absolute-scale items of the main analysis, $\V{i.40.b.method2}\%$ and $\V{i.40.b.abs2}\%$, are not tested.
 
 % D27
-\textbf{Limitation (iii): no proof that a calibration is necessary.} Without a calibration, an interval of the same width covers fractions of $\V{t5.b.same.68.2}$ and $\V{t5.b.same.95.2}$ at the \cfg{68\%} and \cfg{95\%} levels. The total RMS difference between prediction and injected change for the BDT is $\V{t5.b.Af.rms1}\%$ with switch~A, $\V{t5.b.truth1}\%$ without a calibration, and $\V{t5.b.Bf.rms1}\%$ with switch~B. With samples of this size, deviations of a few percent cannot be corrected one by one. The value of the procedure lies in the envelope.
+\textbf{Limitation (iii): no proof that a calibration is necessary.} Without a calibration, an interval of the same width covers fractions of $\V{rev4f.toy.b.same.c68}$ and $\V{rev4f.toy.b.same.c95}$ at the \cfg{68\%} and \cfg{95\%} levels. Switch~A increases the RMS prediction error relative to no calibration (BDT $\V{rev5f.pred.b.A.f0}\%$ vs.\ $\V{rev5f.pred.b.none.rms}\%$, spanning $\V{rev5f.pred.b.A.min}\text{--}\V{rev5f.pred.b.A.max}\%$ across the four closure shifts). Switch~B has a smaller RMS than no calibration for closure shifts 0 and 1 ($\V{rev5f.pred.b.B.f0}\%$ and $\V{rev5f.pred.b.B.f1}\%$), and a larger RMS for shifts 2 and 3 ($\V{rev5f.pred.b.B.f2}\%$ and $\V{rev5f.pred.b.B.f3}\%$); these shifts are applied to the same $\V{t5.n}$ residuals. We find no stable improvement in point prediction across these checks. With samples of this size, deviations of a few percent cannot be corrected one by one. The value of the procedure lies in the envelope.
 
 % D28
-\textbf{Paired response.} For $\V{pr.n}$ pseudo-experiments the calibration was repeated with the same random weights but without the injected deviation. When all six families have the same weight, the slope of the paired response is $\V{pr.b.A.q2}\pm\V{pr.b.A.qe2}$ for the BDT.
+\textbf{Paired response.} For $\V{pr.n}$ pseudo-experiments the calibration was repeated with the same random weights but without the injected deviation. Regressing against the injected track-loss shift (including the F5 extra-track term shifts BDT switch~A only from $\V{rev4f.toy.b.pr.A.loss.sl3}$ to $\V{rev4f.toy.b.pr.A.f5.sl3}$, leaving all envelope hit counts unchanged), when all six families have the same weight, the slope of the paired response is $\V{pr.b.A.q2}\pm\V{pr.b.A.qe2}$ for the BDT.
 % D23
-With switch~B the slope for all cases is $\V{pr.b.B.b2}\pm\V{pr.b.B.be2}$, compared with $\V{pr.b.A.b2}\pm\V{pr.b.A.be2}$ for switch~A. The difference is mainly caused by F6, in which the true deviation is zero at $r<\rin$. Switch~A applies the measured slope there and overshoots ($\V{pr.b.A.F6.b2}\pm\V{pr.b.A.F6.e2}$; switch~B: $\V{pr.b.B.F6.b2}\pm\V{pr.b.B.F6.e2}$). In F1 the slopes are $\V{pr.b.A.F1.b2}\pm\V{pr.b.A.F1.e2}$ (A) and $\V{pr.b.B.F1.b2}\pm\V{pr.b.B.F1.e2}$ (B), in F5 $\V{pr.b.A.F5.b2}\pm\V{pr.b.A.F5.e2}$ and $\V{pr.b.B.F5.b2}\pm\V{pr.b.B.F5.e2}$, and in F3, where the injected \pT\ dependence extends to $r<\rin$, $\V{pr.b.A.F3.b2}\pm\V{pr.b.A.F3.e2}$ and $\V{pr.b.B.F3.b2}\pm\V{pr.b.B.F3.e2}$. Without F6 the combined slopes agree: $\V{pr.b.A.no6.2}\pm\V{pr.b.A.no6.e2}$ and $\V{pr.b.B.no6.2}\pm\V{pr.b.B.no6.e2}$. The larger slope of switch~A is therefore not evidence that it is the better choice. The amplification by the unbounded model, with slopes of $\V{pr.b.U.b2}\pm\V{pr.b.U.be2}$ (BDT) and $\V{pr.p.U.b2}\pm\V{pr.p.U.be2}$ (ParT), is also driven by F6; without F6 the slope for the BDT is $\V{pr.b.U.no6.2}\pm\V{pr.b.U.no6.e2}$.
+With switch~B the slope for all cases is $\V{pr.b.B.b2}\pm\V{pr.b.B.be2}$, compared with $\V{pr.b.A.b2}\pm\V{pr.b.A.be2}$ for switch~A. The difference is mainly caused by F6, in which the true deviation is zero at $r<\rin$. Switch~A applies the measured slope there, giving a central slope estimate above unity ($\V{rev5f.pr.b.F6.a}\pm\V{rev5f.pr.b.F6.ae}$ for BDT, $\V{rev5f.pr.p.F6.a}\pm\V{rev5f.pr.p.F6.ae}$ for ParT; switch~B: $\V{pr.b.B.F6.b2}\pm\V{pr.b.B.F6.e2}$). In F1 the slopes are $\V{pr.b.A.F1.b2}\pm\V{pr.b.A.F1.e2}$ (A) and $\V{pr.b.B.F1.b2}\pm\V{pr.b.B.F1.e2}$ (B), in F5 $\V{pr.b.A.F5.b2}\pm\V{pr.b.A.F5.e2}$ and $\V{pr.b.B.F5.b2}\pm\V{pr.b.B.F5.e2}$, and in F3, where the injected \pT\ dependence extends to $r<\rin$, $\V{pr.b.A.F3.b2}\pm\V{pr.b.A.F3.e2}$ and $\V{pr.b.B.F3.b2}\pm\V{pr.b.B.F3.e2}$. Removing F6 reduces the paired A--B slope difference from $\V{rev5f.pr.b.all.dabs}$ to $\V{rev5f.pr.b.no6.dabs}$ for the BDT (SE $\V{rev5f.pr.b.no6.se}$, HC\cfg{3} $\V{rev5f.pr.b.no6.hc3}$, bootstrap $[\V{rev5f.pr.b.no6.ci.lo},\V{rev5f.pr.b.no6.ci.hi}]$) and from $\V{rev5f.pr.p.all.dabs}$ to $\V{rev5f.pr.p.no6.dabs}$ for ParT (SE $\V{rev5f.pr.p.no6.se}$, HC\cfg{3} $\V{rev5f.pr.p.no6.hc3}$, $[\V{rev5f.pr.p.no6.ci.lo},\V{rev5f.pr.p.no6.ci.hi}]$). The uncertainty on the remaining difference depends on how the paired residuals are treated; these tests do not establish which extrapolation is more accurate in data. The amplification by the unbounded model, with slopes of $\V{pr.b.U.b2}\pm\V{pr.b.U.be2}$ (BDT) and $\V{pr.p.U.b2}\pm\V{pr.p.U.be2}$ (ParT), is also driven by F6; without F6 the slope for the BDT is $\V{pr.b.U.no6.2}\pm\V{pr.b.U.no6.e2}$.
 % D24
-With switch~A, the response error is smaller than the quadratic sum of the closure and \psat\ items ($\V{pr.b.A.env1}\%$) in $\V{pr.b.A.k}$ of $\V{pr.n}$ cases. This statement does not hold for switch~B, for which the two items amount to $\V{pr.b.B.env1}\%$ and cover $\V{pr.b.B.k}$ cases.
+With switch~A, the response error is smaller than the quadratic sum of the closure and \psat\ items ($\V{pr.b.A.env1}\%$) in $\V{pr.b.A.k}$ of $\V{pr.n}$ cases. This statement does not hold for switch~B, for which the two items amount to $\V{pr.b.B.env1}\%$ and cover $\V{pr.b.B.k}$ cases. With the same $\V{rev6f.st.b.sw.A.hw2}$ pp half-width, paired BDT response errors fall inside the interval in $\V{rev6f.st.b.sw.A.hA}$ of $\V{pr.n}$ cases for A and $\V{rev6f.st.b.sw.A.hB}$ for B (at $\V{rev6f.st.b.sw.B.hw2}$ pp: $\V{rev6f.st.b.sw.B.hA}$ and $\V{rev6f.st.b.sw.B.hB}$; paired response-error RMS $\V{rev6f.st.b.rms.A}$ vs.\ $\V{rev6f.st.b.rms.B}$ pp).
 
 \section{Public records}
 \label{app:records}

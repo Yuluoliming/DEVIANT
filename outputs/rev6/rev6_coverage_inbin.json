@@ -1,0 +1,1311 @@
+{
+  "source_sha256": {
+    "configs/pu_reweight_rule_stage1.json": "2897c1fa0df6ac06568c680240916e8ebb01eae0aa56a1bcb8772a4189378926",
+    "configs/pu_table_stage1_lo.json": "fe239f8b090365c26c3562b3f752daa868260d3b19fc5bb664fc4b27262ece66",
+    "data/stage1/ks_data.parquet": "ef15b5ba1604797e944945182f0fdc7a18dbf0ddfc43d1e10a8ca42b64950173",
+    "data/stage1b/jets/sig/36229_ggH_mS15_ct100_087C0678/info.json": "ddf0e8034daf0fb16bd14a87da543ab0df68d0de27478a39ef2111be1de8d3b1",
+    "data/stage1b/jets/sig/36229_ggH_mS15_ct100_087C0678/jets.parquet": "5c5db8f605f8818cc2efa75bebc534e4b619dd3701460dae26cbd67c9f0fc169",
+    "data/stage1b/jets/sig/36229_ggH_mS15_ct100_087C0678/pairs.parquet": "0630b0b3ca5feb26b9c23aa29c8b39e8e6aca8a5a47b1cb3f4d0f429e611151b",
+    "data/stage1b/jets/sig/36229_ggH_mS15_ct100_087C0678/tracks.parquet": "cec71a0268445aaa21e032dd0d37f0276e289c2211ca45bec5fbc3ea1fe96274",
+    "data/stage1b/jets/sig/36231_ggH_mS15_ct10_04BDC8AB/info.json": "d81c103ff0a6f1316ed4266ab354c15defb1a627a51ed43fb49d768829ca889e",
+    "data/stage1b/jets/sig/36231_ggH_mS15_ct10_04BDC8AB/jets.parquet": "bde4986c118fb70365bbaa580ba2ba03b2606f90a42518c85ca8cd66ec15a84a",
+    "data/stage1b/jets/sig/36231_ggH_mS15_ct10_04BDC8AB/pairs.parquet": "95c6e42c0717a283369364e4ea44dd6b3325aeeda90b2bb2d2e55f8cf4c64cf7",
+    "data/stage1b/jets/sig/36231_ggH_mS15_ct10_04BDC8AB/tracks.parquet": "7b71b2dee93b861bc38cd14d33e818084c6d7ebca686b312f762991dbe208082",
+    "data/stage1b/jets/sig/36237_ggH_mS40_ct100_09525AAB/info.json": "305172c471786a93698181f92ca1e713cba2d59bb2c37981189a9c48fcc08591",
+    "data/stage1b/jets/sig/36237_ggH_mS40_ct100_09525AAB/jets.parquet": "97b751cbc7867c8f5daedcaae67abbf99fca24c76124b1097c5a9bd07eefbe34",
+    "data/stage1b/jets/sig/36237_ggH_mS40_ct100_09525AAB/pairs.parquet": "aa81a3f704e961e66f93a55a92221d4cd6a0fd2cabca9cae3997c76c1a401212",
+    "data/stage1b/jets/sig/36237_ggH_mS40_ct100_09525AAB/tracks.parquet": "390c39de1b7d7f23e6e21b46bd823beac7606eb7ab8804491d62aa42688c0d1d",
+    "data/stage1b/jets/sig/36239_ggH_mS40_ct10_02176AFD/info.json": "5d6a7ef84e5dca09219efb4cadd401384e2d62383ac52daec07cac4983f462a7",
+    "data/stage1b/jets/sig/36239_ggH_mS40_ct10_02176AFD/jets.parquet": "44c697ab1f7d016a82fb2ac2991f250d3927f12e510301f4cd400c5d8ba507f0",
+    "data/stage1b/jets/sig/36239_ggH_mS40_ct10_02176AFD/pairs.parquet": "05788b867acb007f4d46220f93969903337316f5bac479499a2d7caef4bfc14e",
+    "data/stage1b/jets/sig/36239_ggH_mS40_ct10_02176AFD/tracks.parquet": "a6ff16b8080d4a4c129bea34d384b5b36f0f4a1419c78c3787855cc4b90a4d3b",
+    "data/stage1b/jets/sig/36638_ggZH_mS15_ct100_397DBCB9/info.json": "002a6994a7b47816a9e1cec063f1b7b5b15508f0d8668739c7978557aedf2d29",
+    "data/stage1b/jets/sig/36638_ggZH_mS15_ct100_397DBCB9/jets.parquet": "979f1113f07f50427a23b7d1e90839a3f2aaebd676cb4d179a9ba108cb7211ce",
+    "data/stage1b/jets/sig/36638_ggZH_mS15_ct100_397DBCB9/pairs.parquet": "496033022c3b4fd9429a34778c999012fa1a8e1f2dcc2746f08c7dadc0a67e8b",
+    "data/stage1b/jets/sig/36638_ggZH_mS15_ct100_397DBCB9/tracks.parquet": "bd01ccf8c642aea792d917ceebf5ea7ce5ad87a6ed00805cbf944dbdcb406add",
+    "data/stage1b/jets/sig/36640_ggZH_mS15_ct10_1709446D/info.json": "cc5e66da767c98e648cb0c7dd7f40f4769bb08515066778cd498ac4888a12a2d",
+    "data/stage1b/jets/sig/36640_ggZH_mS15_ct10_1709446D/jets.parquet": "7affdf4555ffd0a7f9614576db82a89157de2fab055c908f0a0877c633a90d22",
+    "data/stage1b/jets/sig/36640_ggZH_mS15_ct10_1709446D/pairs.parquet": "15467c7de630d6ce8a441d1a86d601ee26044f4ff62d5e754680a382c4c8b311",
+    "data/stage1b/jets/sig/36640_ggZH_mS15_ct10_1709446D/tracks.parquet": "2d30fd3f2baedd2a6c8957c033a0b0a2dabe73a60fe81b99425bb5027fd0c5b8",
+    "data/stage1b/jets/sig/36662_ggZH_mS40_ct100_50CD6894/info.json": "1ffbabdaee4325be0d9ea1c71a9bcdefe7d26c5cdbabb0531e7378cfabf75352",
+    "data/stage1b/jets/sig/36662_ggZH_mS40_ct100_50CD6894/jets.parquet": "0e0010a5ae90bfd93315b9289c9a40a378ff65f18fb71491116173a47429e6e3",
+    "data/stage1b/jets/sig/36662_ggZH_mS40_ct100_50CD6894/pairs.parquet": "61e62c17bded52f4fc01850257e0e9205dd433ea0649961b7a483cbab4865f83",
+    "data/stage1b/jets/sig/36662_ggZH_mS40_ct100_50CD6894/tracks.parquet": "da55278031f6fb42a8939d421302e09962b4783ad6112bfe4df3df3fa9ca0702",
+    "data/stage1b/jets/sig/36664_ggZH_mS40_ct10_37E3AA1F/info.json": "c4c9efd74ebafe24d6f5fdeb270e339bf71356aba209fc562c819736c98048bf",
+    "data/stage1b/jets/sig/36664_ggZH_mS40_ct10_37E3AA1F/jets.parquet": "a056b16cfdb347e686c0989525da5ab4f5f982984e607ce0b485c93a50b228ca",
+    "data/stage1b/jets/sig/36664_ggZH_mS40_ct10_37E3AA1F/pairs.parquet": "6d455c50864de40928a51c1b775d47c64d87679d9b2b9df3b75856f8bd3d2f91",
+    "data/stage1b/jets/sig/36664_ggZH_mS40_ct10_37E3AA1F/tracks.parquet": "97d49f0f268f506a18a417c2557284a7faad69e7d3a735d5b8fa46593321a214",
+    "data/stage1b/jets/sig/70184_WminusH_mS15_ct100_043E71C5/info.json": "4d998ef34c2e01fe238317c891cf1303aa7725faec5a3a87033ed79060c717ce",
+    "data/stage1b/jets/sig/70184_WminusH_mS15_ct100_043E71C5/jets.parquet": "aa2dab1896574182ad36f38c513f5a9352b5ec896061a18a74bb96ee3015cd7d",
+    "data/stage1b/jets/sig/70184_WminusH_mS15_ct100_043E71C5/pairs.parquet": "4112db4b5b10af76079b20e8e5f15f7bf735ee5a9e047f5edd517decf43ea6da",
+    "data/stage1b/jets/sig/70184_WminusH_mS15_ct100_043E71C5/tracks.parquet": "fe1f9c0ceeb93f4dc1e11830a44df95931be324c846539c770369258931b6ddf",
+    "data/stage1b/jets/sig/70186_WminusH_mS15_ct10_06A9108B/info.json": "731b032d27eca8f12a2446fc63837547433a90cf6a6e7bf400d320eb4fddf14f",
+    "data/stage1b/jets/sig/70186_WminusH_mS15_ct10_06A9108B/jets.parquet": "63db854e648976859c239c0c729246361664b042c249f161f59b00b42d19a960",
+    "data/stage1b/jets/sig/70186_WminusH_mS15_ct10_06A9108B/pairs.parquet": "41a0813cd230caed1ffde69db1a1b444e60363d19f3d04c74093371e33572991",
+    "data/stage1b/jets/sig/70186_WminusH_mS15_ct10_06A9108B/tracks.parquet": "79cae79297863607d9fb4c3278c6918231963c875b137e0c085df46415863a92",
+    "data/stage1b/jets/sig/70204_WminusH_mS40_ct100_1C618555/info.json": "64ef7da0c1bdcb7058fe56d58ae34bc9ac3dc3a79b98f1d6542ca07885f3eca0",
+    "data/stage1b/jets/sig/70204_WminusH_mS40_ct100_1C618555/jets.parquet": "26556d7daa3fe46f0a85f739e1b2c1fee828a024aeb9ded1afd9f9f4995e5c1e",
+    "data/stage1b/jets/sig/70204_WminusH_mS40_ct100_1C618555/pairs.parquet": "181247ae2632d657a9880f0d4fd7283c70daeb3062ae4a41f73be2f251ef56b7",
+    "data/stage1b/jets/sig/70204_WminusH_mS40_ct100_1C618555/tracks.parquet": "31002ef6bab397720131d71e0b481125c61ba15a79a66a6a8e22bd71a0f77956",
+    "data/stage1b/jets/sig/70206_WminusH_mS40_ct10_07F52ECD/info.json": "97f548de1e6d5c186c0fb5e0369519e113428f82dc9e386a9d3f301eb42556d7",
+    "data/stage1b/jets/sig/70206_WminusH_mS40_ct10_07F52ECD/jets.parquet": "6e06ad8735187b1629f0876c8af3e9d86e35da5908e76d745a4f1de9c4042b37",
+    "data/stage1b/jets/sig/70206_WminusH_mS40_ct10_07F52ECD/pairs.parquet": "62cdcc2ea5e214a2c3e8f15ce505c2f1882237b1af11471b11a9ddd75532730e",
+    "data/stage1b/jets/sig/70206_WminusH_mS40_ct10_07F52ECD/tracks.parquet": "8a8d545fc0b471a9a91c768b6a596a452ab51768ae93a984ab3d53d6ee0cfd94",
+    "data/stage1b/jets/sig/71028_WplusH_mS15_ct10_00CD55F9/info.json": "07cf6694b322bb417594d81828a166238494ae81430f0264e56bb23858b378c2",
+    "data/stage1b/jets/sig/71028_WplusH_mS15_ct10_00CD55F9/jets.parquet": "9f4a6f19bca827290c0e5f96c417d2baf3a0704299f5e4893b922b2856f2c4fc",
+    "data/stage1b/jets/sig/71028_WplusH_mS15_ct10_00CD55F9/pairs.parquet": "519fea821ea7e3a82f7e7798e0bbd99c4fd1bb36205da1bc3f95af408bf4dd9a",
+    "data/stage1b/jets/sig/71028_WplusH_mS15_ct10_00CD55F9/tracks.parquet": "fb7224423088854963bb646ab72d21ae39b594e09f8d51f9fb748597c20364fc",
+    "data/stage1b/jets/sig/71050_WplusH_mS40_ct100_2D3E2DC8/info.json": "4fd63f6f8672ad0c942cd328e6b0ccf4620484f33cd6d0e9ff6248f3b7afc0b6",
+    "data/stage1b/jets/sig/71050_WplusH_mS40_ct100_2D3E2DC8/jets.parquet": "1587b804d579ab9cb4d7cff07cdf1129386953de11f01972e331117ea3df07b2",
+    "data/stage1b/jets/sig/71050_WplusH_mS40_ct100_2D3E2DC8/pairs.parquet": "70cfc97838807731bce777b09fbea656fd47e1405c1e315268e8a3410a73a9d6",
+    "data/stage1b/jets/sig/71050_WplusH_mS40_ct100_2D3E2DC8/tracks.parquet": "f254ce64d57d15c98da5965537f61be5c42e56720c89dbc66ee5ffbc5938c4e1",
+    "data/stage1b/jets/sig/71052_WplusH_mS40_ct10_0BDD6AA0/info.json": "3b5370b73c62aa2f9eb36871a33bf85d7f849a49ab5fbe2766c03d8d7a5376ee",
+    "data/stage1b/jets/sig/71052_WplusH_mS40_ct10_0BDD6AA0/jets.parquet": "396742fcbcf19f5d294babf0cde233512059fe8288c2d4e661281f1446579e53",
+    "data/stage1b/jets/sig/71052_WplusH_mS40_ct10_0BDD6AA0/pairs.parquet": "d715a9a457677276f2d68da55ca1b74c7954b8ac1ead59b3f0aba321ea20eec5",
+    "data/stage1b/jets/sig/71052_WplusH_mS40_ct10_0BDD6AA0/tracks.parquet": "c1cb403bd5cd9e4314b75cef992052fab263e8298be0033c08d849a94a65ac3b",
+    "data/stage1b/jets/sig/74151_ZH_mS15_ct100_0D640AFB/info.json": "8266208c36b06ddfb4906b559f192068f01ec069664003cc0381869c663359d4",
+    "data/stage1b/jets/sig/74151_ZH_mS15_ct100_0D640AFB/jets.parquet": "b2b9b0e33a1c476dd09445e5f75229f8580bc5d3df2d309b4842c2e5bd4b84c1",
+    "data/stage1b/jets/sig/74151_ZH_mS15_ct100_0D640AFB/pairs.parquet": "a8b4138ccb665d4e689402ff1e9fe6059b8f4d6cbeaa5fbcabf4932993944e21",
+    "data/stage1b/jets/sig/74151_ZH_mS15_ct100_0D640AFB/tracks.parquet": "27f95e715849ddc8982427f44b42ee4232adfd704f051d3d95273c495e4f6271",
+    "data/stage1b/jets/sig/74153_ZH_mS15_ct10_00B3FB91/info.json": "f3d71a0e462e0c09538e5e14a433c0b96e47a7672e14a86ee6a88b664a5a07d5",
+    "data/stage1b/jets/sig/74153_ZH_mS15_ct10_00B3FB91/jets.parquet": "af592d45f6d0f7fc0b80871d1b82c8c1f42725e6e29c0b0d7cbd24913628afeb",
+    "data/stage1b/jets/sig/74153_ZH_mS15_ct10_00B3FB91/pairs.parquet": "3e024049e5a7113ea4e214253092944d4c6a52f70bbe6002d2cde49d142d4247",
+    "data/stage1b/jets/sig/74153_ZH_mS15_ct10_00B3FB91/tracks.parquet": "5dc280625ee5bb33a5de91a0f7e977da8400b5eac09eb6b36d83b4607e552683",
+    "data/stage1b/jets/sig/74175_ZH_mS40_ct100_00104A90/info.json": "4c80691d2b8717a064038509f77555ed73f5845a35f11eaf64c544ac8e581314",
+    "data/stage1b/jets/sig/74175_ZH_mS40_ct100_00104A90/jets.parquet": "b9271481cae930336010b169744fd01eab55772e052f470abbab9b5e54dd91df",
+    "data/stage1b/jets/sig/74175_ZH_mS40_ct100_00104A90/pairs.parquet": "f0d3cb0445e876f9ee7d6fb7eb2b2b9f0ee54f03b55ef3510b3b9000b5a7ece3",
+    "data/stage1b/jets/sig/74175_ZH_mS40_ct100_00104A90/tracks.parquet": "896387e40a680196a7dca1f5650a79cc2fa2d33d779e69e6d8bcd2b62ae6a38f",
+    "data/stage1b/jets/sig/74177_ZH_mS40_ct10_07462B7B/info.json": "3662368a332c891ed7c338da59fba3532e22517c0dc0b610a8673f4dd8906549",
+    "data/stage1b/jets/sig/74177_ZH_mS40_ct10_07462B7B/jets.parquet": "786e9199dc9e64596f4b51ef109eb442469e6168a17a6271d995aa948a921df3",
+    "data/stage1b/jets/sig/74177_ZH_mS40_ct10_07462B7B/pairs.parquet": "98530528e2a0d0b1dcbef285ea33bce391842dc056bf3eabfe1b2b9d4c2250c9",
+    "data/stage1b/jets/sig/74177_ZH_mS40_ct10_07462B7B/tracks.parquet": "a4a2a2fd55ddb26c9f9f63165b4883e2ae3713c36b866225c7c802bb0f970603",
+    "outputs/rev1/flips_m15.npz": "92040b49fa4fcdb3b60b6256412d7d03bcc8c455d736c507dcedb0d0b1a233a3",
+    "outputs/rev1/flips_m40.npz": "3ef7a4157da09f230ce9b63a35a46d3cda914ddc6a7455febaa45ffb0284e1c9",
+    "outputs/stage1/coverage.json": "b6d11de0cf5e643ebac99dec64b6d23d8a20508377054b53488128d4d67149b2",
+    "outputs/stage1/coverage_grids.npz": "55e36197e0bc8afb33e744b0ccf5b318196de868007a0ed2b87ad5ec550a90e4",
+    "outputs/stage2b/eval_joint.json": "c07bced041d6396e514aeeb8ed3073e83da8b0dd502f58b31b92a9d816cff31e"
+  },
+  "control": {
+    "n_candidates": 582191,
+    "n_window_sideband_candidates": 506625,
+    "windows": {
+      "center_GeV": 0.497611,
+      "signal_halfwidth_GeV": 0.025,
+      "sideband_inner_GeV": 0.035,
+      "sideband_outer_GeV": 0.06
+    },
+    "two_gate_cells": 748,
+    "only_3D_cells": 771,
+    "additional_cells": 23,
+    "H2_cells_compared": 192,
+    "H3_cells_compared": 2112,
+    "H2_max_abs_difference": 0,
+    "H3_max_abs_difference": 0,
+    "R5_control_net": 632047,
+    "u_gt_1": {
+      "threshold": 1.0,
+      "signal_window_legs": 7870,
+      "sideband_legs": 1182,
+      "net": 6688,
+      "cells_net_at_least_10": 91
+    },
+    "u_gt_1p10": {
+      "threshold": 1.1,
+      "signal_window_legs": 813,
+      "sideband_legs": 622,
+      "net": 191,
+      "cells_net_at_least_10": 6
+    }
+  },
+  "masses": {
+    "40": {
+      "n_jets": 14731,
+      "n_tracks": 119520,
+      "cuts": {
+        "R5": {
+          "all_tracks": {
+            "n_tracks": 7906,
+            "terms": {
+              "track": {
+                "numerator": 7711.678730819638,
+                "denominator": 120462.37726596762,
+                "share_pct": 6.401732147285374,
+                "event_sd_pp": 0.1271180679935369
+              },
+              "BDT": {
+                "numerator": 835.1802436068999,
+                "denominator": 13377.476314070096,
+                "share_pct": 6.243182376099431,
+                "event_sd_pp": 0.26441067763336534
+              },
+              "ParT": {
+                "numerator": 809.59825949034,
+                "denominator": 11651.113802140284,
+                "share_pct": 6.9486769525984595,
+                "event_sd_pp": 0.2612664341991851
+              }
+            }
+          },
+          "within_R5": {
+            "n_tracks": 7906,
+            "terms": {
+              "track": {
+                "numerator": 7711.678730819638,
+                "denominator": 7711.678730819638,
+                "share_pct": 100.0,
+                "event_sd_pp": 0.0
+              },
+              "BDT": {
+                "numerator": 835.1802436068999,
+                "denominator": 835.1802436068999,
+                "share_pct": 100.0,
+                "event_sd_pp": 0.0
+              },
+              "ParT": {
+                "numerator": 809.59825949034,
+                "denominator": 809.59825949034,
+                "share_pct": 100.0,
+                "event_sd_pp": 0.0
+              }
+            }
+          }
+        },
+        "R5_u_le_1": {
+          "all_tracks": {
+            "n_tracks": 5677,
+            "terms": {
+              "track": {
+                "numerator": 5536.346834683462,
+                "denominator": 120462.37726596762,
+                "share_pct": 4.5959136456852585,
+                "event_sd_pp": 0.09980001163721029
+              },
+              "BDT": {
+                "numerator": 569.9610080160944,
+                "denominator": 13377.476314070096,
+                "share_pct": 4.260601885100134,
+                "event_sd_pp": 0.20931536339550408
+              },
+              "ParT": {
+                "numerator": 548.7103627320919,
+                "denominator": 11651.113802140284,
+                "share_pct": 4.70950994085471,
+                "event_sd_pp": 0.19930062556599065
+              }
+            }
+          },
+          "within_R5": {
+            "n_tracks": 5677,
+            "terms": {
+              "track": {
+                "numerator": 5536.346834683462,
+                "denominator": 7711.678730819638,
+                "share_pct": 71.79172042732425,
+                "event_sd_pp": 0.574322084752768
+              },
+              "BDT": {
+                "numerator": 569.9610080160944,
+                "denominator": 835.1802436068999,
+                "share_pct": 68.2440721483783,
+                "event_sd_pp": 1.5693622746437959
+              },
+              "ParT": {
+                "numerator": 548.7103627320919,
+                "denominator": 809.59825949034,
+                "share_pct": 67.77563517460095,
+                "event_sd_pp": 1.3604066865896551
+              }
+            }
+          }
+        },
+        "R5_u_gt_1": {
+          "all_tracks": {
+            "n_tracks": 2229,
+            "terms": {
+              "track": {
+                "numerator": 2175.331896136176,
+                "denominator": 120462.37726596762,
+                "share_pct": 1.8058185016001167,
+                "event_sd_pp": 0.05027537378656657
+              },
+              "BDT": {
+                "numerator": 265.2192355908056,
+                "denominator": 13377.476314070096,
+                "share_pct": 1.9825804909992977,
+                "event_sd_pp": 0.12601926330390445
+              },
+              "ParT": {
+                "numerator": 260.8878967582482,
+                "denominator": 11651.113802140284,
+                "share_pct": 2.23916701174375,
+                "event_sd_pp": 0.12765403773560477
+              }
+            }
+          },
+          "within_R5": {
+            "n_tracks": 2229,
+            "terms": {
+              "track": {
+                "numerator": 2175.331896136176,
+                "denominator": 7711.678730819638,
+                "share_pct": 28.208279572675742,
+                "event_sd_pp": 0.574322084752768
+              },
+              "BDT": {
+                "numerator": 265.2192355908056,
+                "denominator": 835.1802436068999,
+                "share_pct": 31.755927851621717,
+                "event_sd_pp": 1.5693622746437959
+              },
+              "ParT": {
+                "numerator": 260.8878967582482,
+                "denominator": 809.59825949034,
+                "share_pct": 32.22436482539907,
+                "event_sd_pp": 1.3604066865896551
+              }
+            }
+          }
+        },
+        "R5_u_gt_1p10": {
+          "all_tracks": {
+            "n_tracks": 1746,
+            "terms": {
+              "track": {
+                "numerator": 1696.680219913952,
+                "denominator": 120462.37726596762,
+                "share_pct": 1.4084731336223506,
+                "event_sd_pp": 0.04290042042403721
+              },
+              "BDT": {
+                "numerator": 213.39096932904334,
+                "denominator": 13377.476314070096,
+                "share_pct": 1.5951511654302393,
+                "event_sd_pp": 0.11120878753075057
+              },
+              "ParT": {
+                "numerator": 204.63388313633084,
+                "denominator": 11651.113802140284,
+                "share_pct": 1.7563461022819984,
+                "event_sd_pp": 0.11355901829292624
+              }
+            }
+          },
+          "within_R5": {
+            "n_tracks": 1746,
+            "terms": {
+              "track": {
+                "numerator": 1696.680219913952,
+                "denominator": 7711.678730819638,
+                "share_pct": 22.00143806734568,
+                "event_sd_pp": 0.5231394192906323
+              },
+              "BDT": {
+                "numerator": 213.39096932904334,
+                "denominator": 835.1802436068999,
+                "share_pct": 25.55028940908252,
+                "event_sd_pp": 1.4524264918420675
+              },
+              "ParT": {
+                "numerator": 204.63388313633084,
+                "denominator": 809.59825949034,
+                "share_pct": 25.275978639720943,
+                "event_sd_pp": 1.3179651258812013
+              }
+            }
+          }
+        }
+      },
+      "only_3D_gate": {
+        "n_tracks": 7912,
+        "terms": {
+          "track": {
+            "numerator": 7717.794909616789,
+            "denominator": 120462.37726596762,
+            "share_pct": 6.406809399566099,
+            "event_sd_pp": 0.12726078390434004
+          },
+          "BDT": {
+            "numerator": 837.0886648727162,
+            "denominator": 13377.476314070096,
+            "share_pct": 6.257448305046051,
+            "event_sd_pp": 0.2655160208864918
+          },
+          "ParT": {
+            "numerator": 809.8274900964835,
+            "denominator": 11651.113802140284,
+            "share_pct": 6.950644409187043,
+            "event_sd_pp": 0.26127391034664643
+          }
+        }
+      },
+      "added_by_only_3D": {
+        "n_tracks": 6,
+        "terms": {
+          "track": {
+            "numerator": 6.116178797150412,
+            "denominator": 120462.37726596762,
+            "share_pct": 0.005077252280723769,
+            "event_sd_pp": 0.0021191491166220925
+          },
+          "BDT": {
+            "numerator": 1.9084212658162751,
+            "denominator": 13377.476314070096,
+            "share_pct": 0.01426592894662086,
+            "event_sd_pp": 0.009344751083993384
+          },
+          "ParT": {
+            "numerator": 0.2292306061436059,
+            "denominator": 11651.113802140284,
+            "share_pct": 0.0019674565885838035,
+            "event_sd_pp": 0.001967210963329542
+          }
+        }
+      },
+      "R3_counts": {
+        "total": 4460,
+        "outside_2D_grid": 2948,
+        "cell_net_1_to_9": 383,
+        "cell_net_le_0": 1129
+      },
+      "observed_maximum": {
+        "truth": {
+          "n_R5": 7906,
+          "all_tracks": {
+            "n_tracks": 1190,
+            "terms": {
+              "track": {
+                "numerator": 1158.892757076862,
+                "denominator": 120462.37726596762,
+                "share_pct": 0.9620370968756118,
+                "event_sd_pp": 0.033886520939040196
+              },
+              "BDT": {
+                "numerator": 129.65721177214056,
+                "denominator": 13377.476314070096,
+                "share_pct": 0.9692202679198193,
+                "event_sd_pp": 0.0797375548152118
+              },
+              "ParT": {
+                "numerator": 122.07515604855476,
+                "denominator": 11651.113802140284,
+                "share_pct": 1.0477552457356465,
+                "event_sd_pp": 0.0830350008310924
+              }
+            }
+          },
+          "within_R5": {
+            "n_tracks": 1190,
+            "terms": {
+              "track": {
+                "numerator": 1158.892757076862,
+                "denominator": 7711.678730819638,
+                "share_pct": 15.027762404641676,
+                "event_sd_pp": 0.4567302144636881
+              },
+              "BDT": {
+                "numerator": 129.65721177214056,
+                "denominator": 835.1802436068999,
+                "share_pct": 15.524458673996989,
+                "event_sd_pp": 1.1458433181338428
+              },
+              "ParT": {
+                "numerator": 122.07515604855476,
+                "denominator": 809.59825949034,
+                "share_pct": 15.078485485554745,
+                "event_sd_pp": 1.0991962209874295
+              }
+            }
+          }
+        },
+        "reco": {
+          "n_R5": 7933,
+          "all_tracks": {
+            "n_tracks": 1169,
+            "terms": {
+              "track": {
+                "numerator": 1147.7578207181982,
+                "denominator": 120462.37726596762,
+                "share_pct": 0.9527935997677315,
+                "event_sd_pp": 0.033757589100047655
+              },
+              "BDT": {
+                "numerator": 124.49232667654204,
+                "denominator": 13377.476314070096,
+                "share_pct": 0.9306114528164338,
+                "event_sd_pp": 0.08076605110926573
+              },
+              "ParT": {
+                "numerator": 117.33539506312944,
+                "denominator": 11651.113802140284,
+                "share_pct": 1.0070744913810317,
+                "event_sd_pp": 0.0817164666070204
+              }
+            }
+          },
+          "within_R5": {
+            "n_tracks": 1169,
+            "terms": {
+              "track": {
+                "numerator": 1147.7578207181982,
+                "denominator": 7753.019256532068,
+                "share_pct": 14.804010963228167,
+                "event_sd_pp": 0.45311781572184406
+              },
+              "BDT": {
+                "numerator": 124.49232667654204,
+                "denominator": 845.820095711113,
+                "share_pct": 14.718534982533917,
+                "event_sd_pp": 1.1537564179046849
+              },
+              "ParT": {
+                "numerator": 117.33539506312944,
+                "denominator": 811.7442992492404,
+                "share_pct": 14.45472363300237,
+                "event_sd_pp": 1.079538643779049
+              }
+            }
+          }
+        }
+      },
+      "pt_1_to_4": {
+        "truth": {
+          "R5": {
+            "n_tracks": 5573,
+            "terms": {
+              "track": {
+                "numerator": 5429.320905399787,
+                "denominator": 120462.37726596762,
+                "share_pct": 4.507067707465582,
+                "event_sd_pp": 0.09623206226049069
+              },
+              "BDT": {
+                "numerator": 542.8621345508282,
+                "denominator": 13377.476314070096,
+                "share_pct": 4.058030990343517,
+                "event_sd_pp": 0.18819357669046427
+              },
+              "ParT": {
+                "numerator": 476.8452793524126,
+                "denominator": 11651.113802140284,
+                "share_pct": 4.092701242561181,
+                "event_sd_pp": 0.17407288959133096
+              }
+            }
+          },
+          "R5_u_le_1": {
+            "n_tracks": 4123,
+            "terms": {
+              "track": {
+                "numerator": 4016.3214377372374,
+                "denominator": 120462.37726596762,
+                "share_pct": 3.3340878113916372,
+                "event_sd_pp": 0.07800256670208452
+              },
+              "BDT": {
+                "numerator": 386.40116579560186,
+                "denominator": 13377.476314070096,
+                "share_pct": 2.8884458975957576,
+                "event_sd_pp": 0.15583806694135555
+              },
+              "ParT": {
+                "numerator": 340.31922049311527,
+                "denominator": 11651.113802140284,
+                "share_pct": 2.9209157705643505,
+                "event_sd_pp": 0.13995649119936648
+              }
+            }
+          }
+        },
+        "reco": {
+          "R5": {
+            "n_tracks": 5541,
+            "terms": {
+              "track": {
+                "numerator": 5401.174864083881,
+                "denominator": 120462.37726596762,
+                "share_pct": 4.4837027017644555,
+                "event_sd_pp": 0.09568585110920153
+              },
+              "BDT": {
+                "numerator": 542.5458245920746,
+                "denominator": 13377.476314070096,
+                "share_pct": 4.055666493847113,
+                "event_sd_pp": 0.188064270576642
+              },
+              "ParT": {
+                "numerator": 475.35666957796496,
+                "denominator": 11651.113802140284,
+                "share_pct": 4.079924697762741,
+                "event_sd_pp": 0.17352451423987938
+              }
+            }
+          },
+          "R5_u_le_1": {
+            "n_tracks": 4101,
+            "terms": {
+              "track": {
+                "numerator": 3998.1205422007934,
+                "denominator": 120462.37726596762,
+                "share_pct": 3.3189786163470654,
+                "event_sd_pp": 0.07776958768816256
+              },
+              "BDT": {
+                "numerator": 386.83480966504374,
+                "denominator": 13377.476314070096,
+                "share_pct": 2.8916874945850624,
+                "event_sd_pp": 0.15582815082005522
+              },
+              "ParT": {
+                "numerator": 340.07640317975336,
+                "denominator": 11651.113802140284,
+                "share_pct": 2.918831701028292,
+                "event_sd_pp": 0.13997009544638792
+              }
+            }
+          }
+        }
+      },
+      "lifetime": {
+        "10": {
+          "R5": {
+            "n_tracks": 2261,
+            "terms": {
+              "track": {
+                "numerator": 2212.7127895790254,
+                "denominator": 66346.6166374186,
+                "share_pct": 3.3350800714848887,
+                "event_sd_pp": 0.13449643150916815
+              },
+              "BDT": {
+                "numerator": 208.4900060976024,
+                "denominator": 6743.494159479398,
+                "share_pct": 3.091720718769006,
+                "event_sd_pp": 0.28356519281578824
+              },
+              "ParT": {
+                "numerator": 175.87184063446108,
+                "denominator": 5229.714484383459,
+                "share_pct": 3.3629338878754287,
+                "event_sd_pp": 0.3183933379205768
+              }
+            }
+          },
+          "R5_u_le_1": {
+            "n_tracks": 1555,
+            "terms": {
+              "track": {
+                "numerator": 1518.9818681679517,
+                "denominator": 66346.6166374186,
+                "share_pct": 2.2894639473013707,
+                "event_sd_pp": 0.10062340245875762
+              },
+              "BDT": {
+                "numerator": 137.33280767802512,
+                "denominator": 6743.494159479398,
+                "share_pct": 2.036522972070421,
+                "event_sd_pp": 0.2073375575574451
+              },
+              "ParT": {
+                "numerator": 115.54775860241908,
+                "denominator": 5229.714484383459,
+                "share_pct": 2.209446786195656,
+                "event_sd_pp": 0.23505856944437634
+              }
+            }
+          }
+        },
+        "100": {
+          "R5": {
+            "n_tracks": 5645,
+            "terms": {
+              "track": {
+                "numerator": 5498.965941240613,
+                "denominator": 54115.760628549026,
+                "share_pct": 10.161486926120386,
+                "event_sd_pp": 0.21148677046905567
+              },
+              "BDT": {
+                "numerator": 626.6902375092975,
+                "denominator": 6633.982154590697,
+                "share_pct": 9.44666752043687,
+                "event_sd_pp": 0.4317510267355721
+              },
+              "ParT": {
+                "numerator": 633.7264188558789,
+                "denominator": 6421.399317756824,
+                "share_pct": 9.868976954967776,
+                "event_sd_pp": 0.3813372695271233
+              }
+            }
+          },
+          "R5_u_le_1": {
+            "n_tracks": 4122,
+            "terms": {
+              "track": {
+                "numerator": 4017.364966515511,
+                "denominator": 54115.760628549026,
+                "share_pct": 7.423650559197963,
+                "event_sd_pp": 0.1717779977117623
+              },
+              "BDT": {
+                "numerator": 432.6282003380692,
+                "denominator": 6633.982154590697,
+                "share_pct": 6.521395298579326,
+                "event_sd_pp": 0.35466890971500686
+              },
+              "ParT": {
+                "numerator": 433.16260412967273,
+                "denominator": 6421.399317756824,
+                "share_pct": 6.745610772590742,
+                "event_sd_pp": 0.29775476027626324
+              }
+            }
+          }
+        }
+      },
+      "refined_grid": {
+        "10": {
+          "n_tracks": 6219,
+          "terms": {
+            "track": {
+              "numerator": 6076.593338785129,
+              "denominator": 120462.37726596762,
+              "share_pct": 5.044391017926437,
+              "event_sd_pp": 0.10534086916682447
+            },
+            "BDT": {
+              "numerator": 629.522557276124,
+              "denominator": 13377.476314070096,
+              "share_pct": 4.705839446069569,
+              "event_sd_pp": 0.21725006825264773
+            },
+            "ParT": {
+              "numerator": 608.5513513735287,
+              "denominator": 11651.113802140284,
+              "share_pct": 5.223117392104943,
+              "event_sd_pp": 0.21026686194481678
+            }
+          }
+        },
+        "5": {
+          "n_tracks": 6599,
+          "terms": {
+            "track": {
+              "numerator": 6445.489599620876,
+              "denominator": 120462.37726596762,
+              "share_pct": 5.350624606544122,
+              "event_sd_pp": 0.11048044827380595
+            },
+            "BDT": {
+              "numerator": 668.9765096761575,
+              "denominator": 13377.476314070096,
+              "share_pct": 5.0007676632740115,
+              "event_sd_pp": 0.2283768595005241
+            },
+            "ParT": {
+              "numerator": 647.5247861451785,
+              "denominator": 11651.113802140284,
+              "share_pct": 5.5576213325307116,
+              "event_sd_pp": 0.22088418554794087
+            }
+          }
+        }
+      }
+    },
+    "15": {
+      "n_jets": 3220,
+      "n_tracks": 27586,
+      "cuts": {
+        "R5": {
+          "all_tracks": {
+            "n_tracks": 4433,
+            "terms": {
+              "track": {
+                "numerator": 4428.427117191078,
+                "denominator": 28062.263426472102,
+                "share_pct": 15.780719644351956,
+                "event_sd_pp": 0.3803077243813992
+              },
+              "BDT": {
+                "numerator": 514.7693086535267,
+                "denominator": 2890.004114270149,
+                "share_pct": 17.812061446961923,
+                "event_sd_pp": 0.8982631474614368
+              },
+              "ParT": {
+                "numerator": 426.5818752636119,
+                "denominator": 2788.9984475453402,
+                "share_pct": 15.295163596776332,
+                "event_sd_pp": 0.7021275820925763
+              }
+            }
+          },
+          "within_R5": {
+            "n_tracks": 4433,
+            "terms": {
+              "track": {
+                "numerator": 4428.427117191078,
+                "denominator": 4428.427117191078,
+                "share_pct": 100.0,
+                "event_sd_pp": 0.0
+              },
+              "BDT": {
+                "numerator": 514.7693086535267,
+                "denominator": 514.7693086535267,
+                "share_pct": 100.0,
+                "event_sd_pp": 0.0
+              },
+              "ParT": {
+                "numerator": 426.5818752636119,
+                "denominator": 426.5818752636119,
+                "share_pct": 100.0,
+                "event_sd_pp": 0.0
+              }
+            }
+          }
+        },
+        "R5_u_le_1": {
+          "all_tracks": {
+            "n_tracks": 3420,
+            "terms": {
+              "track": {
+                "numerator": 3419.136007108208,
+                "denominator": 28062.263426472102,
+                "share_pct": 12.184106303708985,
+                "event_sd_pp": 0.31616144114177797
+              },
+              "BDT": {
+                "numerator": 356.7031771579614,
+                "denominator": 2890.004114270149,
+                "share_pct": 12.342652918611655,
+                "event_sd_pp": 0.7184640304378903
+              },
+              "ParT": {
+                "numerator": 294.80450530133714,
+                "denominator": 2788.9984475453402,
+                "share_pct": 10.570264230903433,
+                "event_sd_pp": 0.5611725113982525
+              }
+            }
+          },
+          "within_R5": {
+            "n_tracks": 3420,
+            "terms": {
+              "track": {
+                "numerator": 3419.136007108208,
+                "denominator": 4428.427117191078,
+                "share_pct": 77.20881289510628,
+                "event_sd_pp": 0.6859004127269082
+              },
+              "BDT": {
+                "numerator": 356.7031771579614,
+                "denominator": 514.7693086535267,
+                "share_pct": 69.29379260993315,
+                "event_sd_pp": 1.8832282750631402
+              },
+              "ParT": {
+                "numerator": 294.80450530133714,
+                "denominator": 426.5818752636119,
+                "share_pct": 69.10853985982382,
+                "event_sd_pp": 1.734571721561236
+              }
+            }
+          }
+        },
+        "R5_u_gt_1": {
+          "all_tracks": {
+            "n_tracks": 1013,
+            "terms": {
+              "track": {
+                "numerator": 1009.2911100828692,
+                "denominator": 28062.263426472102,
+                "share_pct": 3.596613340642972,
+                "event_sd_pp": 0.13649759089201838
+              },
+              "BDT": {
+                "numerator": 158.0661314955651,
+                "denominator": 2890.004114270149,
+                "share_pct": 5.469408528350266,
+                "event_sd_pp": 0.42591562151557616
+              },
+              "ParT": {
+                "numerator": 131.7773699622747,
+                "denominator": 2788.9984475453402,
+                "share_pct": 4.724899365872895,
+                "event_sd_pp": 0.33670927630623776
+              }
+            }
+          },
+          "within_R5": {
+            "n_tracks": 1013,
+            "terms": {
+              "track": {
+                "numerator": 1009.2911100828692,
+                "denominator": 4428.427117191078,
+                "share_pct": 22.79118710489371,
+                "event_sd_pp": 0.6859004127269083
+              },
+              "BDT": {
+                "numerator": 158.0661314955651,
+                "denominator": 514.7693086535267,
+                "share_pct": 30.70620739006682,
+                "event_sd_pp": 1.8832282750631397
+              },
+              "ParT": {
+                "numerator": 131.7773699622747,
+                "denominator": 426.5818752636119,
+                "share_pct": 30.891460140176168,
+                "event_sd_pp": 1.7345717215612362
+              }
+            }
+          }
+        },
+        "R5_u_gt_1p10": {
+          "all_tracks": {
+            "n_tracks": 780,
+            "terms": {
+              "track": {
+                "numerator": 774.2403919970941,
+                "denominator": 28062.263426472102,
+                "share_pct": 2.759009065771674,
+                "event_sd_pp": 0.11549181764193536
+              },
+              "BDT": {
+                "numerator": 123.88299359053667,
+                "denominator": 2890.004114270149,
+                "share_pct": 4.286602672253374,
+                "event_sd_pp": 0.3399868065797446
+              },
+              "ParT": {
+                "numerator": 108.12941821857275,
+                "denominator": 2788.9984475453402,
+                "share_pct": 3.8769981501330655,
+                "event_sd_pp": 0.3062410190981646
+              }
+            }
+          },
+          "within_R5": {
+            "n_tracks": 780,
+            "terms": {
+              "track": {
+                "numerator": 774.2403919970941,
+                "denominator": 4428.427117191078,
+                "share_pct": 17.483417283565675,
+                "event_sd_pp": 0.6188923288788437
+              },
+              "BDT": {
+                "numerator": 123.88299359053667,
+                "denominator": 514.7693086535267,
+                "share_pct": 24.065730319970964,
+                "event_sd_pp": 1.6408852557785714
+              },
+              "ParT": {
+                "numerator": 108.12941821857275,
+                "denominator": 426.5818752636119,
+                "share_pct": 25.347869773358926,
+                "event_sd_pp": 1.6786278518473063
+              }
+            }
+          }
+        }
+      },
+      "only_3D_gate": {
+        "n_tracks": 4442,
+        "terms": {
+          "track": {
+            "numerator": 4436.843250421531,
+            "denominator": 28062.263426472102,
+            "share_pct": 15.810710572391331,
+            "event_sd_pp": 0.3809357542279804
+          },
+          "BDT": {
+            "numerator": 514.845340069797,
+            "denominator": 2890.004114270149,
+            "share_pct": 17.814692288070244,
+            "event_sd_pp": 0.8982992096244641
+          },
+          "ParT": {
+            "numerator": 428.55008796788184,
+            "denominator": 2788.9984475453402,
+            "share_pct": 15.36573418838072,
+            "event_sd_pp": 0.7071421085077388
+          }
+        }
+      },
+      "added_by_only_3D": {
+        "n_tracks": 9,
+        "terms": {
+          "track": {
+            "numerator": 8.416133230452896,
+            "denominator": 28062.263426472102,
+            "share_pct": 0.029990928039374285,
+            "event_sd_pp": 0.010682501561962512
+          },
+          "BDT": {
+            "numerator": 0.07603141627042076,
+            "denominator": 2890.004114270149,
+            "share_pct": 0.002630841108322158,
+            "event_sd_pp": 0.0026314906065931
+          },
+          "ParT": {
+            "numerator": 1.9682127042700026,
+            "denominator": 2788.9984475453402,
+            "share_pct": 0.07057059160439011,
+            "event_sd_pp": 0.03888585207156502
+          }
+        }
+      },
+      "R3_counts": {
+        "total": 463,
+        "outside_2D_grid": 330,
+        "cell_net_1_to_9": 38,
+        "cell_net_le_0": 95
+      },
+      "observed_maximum": {
+        "truth": {
+          "n_R5": 4433,
+          "all_tracks": {
+            "n_tracks": 437,
+            "terms": {
+              "track": {
+                "numerator": 430.83028673892903,
+                "denominator": 28062.263426472102,
+                "share_pct": 1.5352656348187224,
+                "event_sd_pp": 0.08554527888375335
+              },
+              "BDT": {
+                "numerator": 59.38604802743292,
+                "denominator": 2890.004114270149,
+                "share_pct": 2.0548776292116275,
+                "event_sd_pp": 0.2325237290999046
+              },
+              "ParT": {
+                "numerator": 59.75154706874403,
+                "denominator": 2788.9984475453402,
+                "share_pct": 2.1424015894068607,
+                "event_sd_pp": 0.23525813476521967
+              }
+            }
+          },
+          "within_R5": {
+            "n_tracks": 437,
+            "terms": {
+              "track": {
+                "numerator": 430.83028673892903,
+                "denominator": 4428.427117191078,
+                "share_pct": 9.728742854691077,
+                "event_sd_pp": 0.49707697776946486
+              },
+              "BDT": {
+                "numerator": 59.38604802743292,
+                "denominator": 514.7693086535267,
+                "share_pct": 11.536439144510771,
+                "event_sd_pp": 1.2402571836347083
+              },
+              "ParT": {
+                "numerator": 59.75154706874403,
+                "denominator": 426.5818752636119,
+                "share_pct": 14.007052463684674,
+                "event_sd_pp": 1.4104276365558532
+              }
+            }
+          }
+        },
+        "reco": {
+          "n_R5": 4471,
+          "all_tracks": {
+            "n_tracks": 450,
+            "terms": {
+              "track": {
+                "numerator": 443.56408634473786,
+                "denominator": 28062.263426472102,
+                "share_pct": 1.5806425861083913,
+                "event_sd_pp": 0.08548887737619568
+              },
+              "BDT": {
+                "numerator": 62.80227494317035,
+                "denominator": 2890.004114270149,
+                "share_pct": 2.173086004724621,
+                "event_sd_pp": 0.25290400230395343
+              },
+              "ParT": {
+                "numerator": 63.81481553745948,
+                "denominator": 2788.9984475453402,
+                "share_pct": 2.288090751489099,
+                "event_sd_pp": 0.24287312783681228
+              }
+            }
+          },
+          "within_R5": {
+            "n_tracks": 450,
+            "terms": {
+              "track": {
+                "numerator": 443.56408634473786,
+                "denominator": 4468.451157273017,
+                "share_pct": 9.926573453147777,
+                "event_sd_pp": 0.486589873257819
+              },
+              "BDT": {
+                "numerator": 62.80227494317035,
+                "denominator": 519.5092238006748,
+                "share_pct": 12.08876995170856,
+                "event_sd_pp": 1.299841248523716
+              },
+              "ParT": {
+                "numerator": 63.81481553745948,
+                "denominator": 427.78145655512446,
+                "share_pct": 14.917620799029708,
+                "event_sd_pp": 1.4151490293201843
+              }
+            }
+          }
+        }
+      },
+      "pt_1_to_4": {
+        "truth": {
+          "R5": {
+            "n_tracks": 2849,
+            "terms": {
+              "track": {
+                "numerator": 2860.0772743257353,
+                "denominator": 28062.263426472102,
+                "share_pct": 10.191898033526853,
+                "event_sd_pp": 0.28112476419770044
+              },
+              "BDT": {
+                "numerator": 308.33734133876135,
+                "denominator": 2890.004114270149,
+                "share_pct": 10.669096968279918,
+                "event_sd_pp": 0.6773834085727226
+              },
+              "ParT": {
+                "numerator": 237.55862394472138,
+                "denominator": 2788.9984475453402,
+                "share_pct": 8.51770369946968,
+                "event_sd_pp": 0.48562802213192247
+              }
+            }
+          },
+          "R5_u_le_1": {
+            "n_tracks": 2295,
+            "terms": {
+              "track": {
+                "numerator": 2314.8631357117943,
+                "denominator": 28062.263426472102,
+                "share_pct": 8.249025035978045,
+                "event_sd_pp": 0.2434361977157494
+              },
+              "BDT": {
+                "numerator": 228.53133168167665,
+                "denominator": 2890.004114270149,
+                "share_pct": 7.907647278190491,
+                "event_sd_pp": 0.5523310450016932
+              },
+              "ParT": {
+                "numerator": 177.8344347172337,
+                "denominator": 2788.9984475453402,
+                "share_pct": 6.376283029979804,
+                "event_sd_pp": 0.40414316020012436
+              }
+            }
+          }
+        },
+        "reco": {
+          "R5": {
+            "n_tracks": 2847,
+            "terms": {
+              "track": {
+                "numerator": 2860.08016024136,
+                "denominator": 28062.263426472102,
+                "share_pct": 10.191908317499962,
+                "event_sd_pp": 0.2812255520811229
+              },
+              "BDT": {
+                "numerator": 307.4498724516865,
+                "denominator": 2890.004114270149,
+                "share_pct": 10.638388746008095,
+                "event_sd_pp": 0.6780605625495181
+              },
+              "ParT": {
+                "numerator": 237.91710044866403,
+                "denominator": 2788.9984475453402,
+                "share_pct": 8.53055693372867,
+                "event_sd_pp": 0.48578379938752203
+              }
+            }
+          },
+          "R5_u_le_1": {
+            "n_tracks": 2294,
+            "terms": {
+              "track": {
+                "numerator": 2315.580058539359,
+                "denominator": 28062.263426472102,
+                "share_pct": 8.25157979364912,
+                "event_sd_pp": 0.24361423102144752
+              },
+              "BDT": {
+                "numerator": 228.19468745580042,
+                "denominator": 2890.004114270149,
+                "share_pct": 7.8959987056430005,
+                "event_sd_pp": 0.5526331042704036
+              },
+              "ParT": {
+                "numerator": 178.41452020205207,
+                "denominator": 2788.9984475453402,
+                "share_pct": 6.397082090851598,
+                "event_sd_pp": 0.40402653906892977
+              }
+            }
+          }
+        }
+      },
+      "lifetime": {
+        "10": {
+          "R5": {
+            "n_tracks": 2059,
+            "terms": {
+              "track": {
+                "numerator": 2067.0377889703373,
+                "denominator": 14231.257903408467,
+                "share_pct": 14.5246316453535,
+                "event_sd_pp": 0.5421835312001271
+              },
+              "BDT": {
+                "numerator": 217.9920871268386,
+                "denominator": 1395.8426431951373,
+                "share_pct": 15.61723939224599,
+                "event_sd_pp": 1.3206563582562982
+              },
+              "ParT": {
+                "numerator": 170.35556384752326,
+                "denominator": 1214.4763186067235,
+                "share_pct": 14.027079922230124,
+                "event_sd_pp": 1.0493637878050817
+              }
+            }
+          },
+          "R5_u_le_1": {
+            "n_tracks": 1587,
+            "terms": {
+              "track": {
+                "numerator": 1596.9040007969434,
+                "denominator": 14231.257903408467,
+                "share_pct": 11.221102249959758,
+                "event_sd_pp": 0.44605638733257613
+              },
+              "BDT": {
+                "numerator": 153.33227801341465,
+                "denominator": 1395.8426431951373,
+                "share_pct": 10.984925755128902,
+                "event_sd_pp": 1.0362317305989883
+              },
+              "ParT": {
+                "numerator": 115.73559196660169,
+                "denominator": 1214.4763186067235,
+                "share_pct": 9.52967054140474,
+                "event_sd_pp": 0.8082041235816249
+              }
+            }
+          }
+        },
+        "100": {
+          "R5": {
+            "n_tracks": 2374,
+            "terms": {
+              "track": {
+                "numerator": 2361.38932822074,
+                "denominator": 13831.005523063635,
+                "share_pct": 17.07315729346684,
+                "event_sd_pp": 0.5285019830635567
+              },
+              "BDT": {
+                "numerator": 296.777221526688,
+                "denominator": 1494.1614710750118,
+                "share_pct": 19.862459799151708,
+                "event_sd_pp": 1.2094459705282832
+              },
+              "ParT": {
+                "numerator": 256.2263114160886,
+                "denominator": 1574.5221289386172,
+                "share_pct": 16.27327471026465,
+                "event_sd_pp": 0.9383566689533838
+              }
+            }
+          },
+          "R5_u_le_1": {
+            "n_tracks": 1833,
+            "terms": {
+              "track": {
+                "numerator": 1822.2320063112652,
+                "denominator": 13831.005523063635,
+                "share_pct": 13.174978516729215,
+                "event_sd_pp": 0.4451688890361184
+              },
+              "BDT": {
+                "numerator": 203.37089914454683,
+                "denominator": 1494.1614710750118,
+                "share_pct": 13.611038905870497,
+                "event_sd_pp": 0.9899834823800335
+              },
+              "ParT": {
+                "numerator": 179.06891333473547,
+                "denominator": 1574.5221289386172,
+                "share_pct": 11.372905470401076,
+                "event_sd_pp": 0.7694959258327592
+              }
+            }
+          }
+        }
+      },
+      "refined_grid": {
+        "10": {
+          "n_tracks": 3600,
+          "terms": {
+            "track": {
+              "numerator": 3607.8358335393896,
+              "denominator": 28062.263426472102,
+              "share_pct": 12.856538970894249,
+              "event_sd_pp": 0.3293235022830028
+            },
+            "BDT": {
+              "numerator": 393.6394885117851,
+              "denominator": 2890.004114270149,
+              "share_pct": 13.62072415634592,
+              "event_sd_pp": 0.8018920768492332
+            },
+            "ParT": {
+              "numerator": 310.75953980619647,
+              "denominator": 2788.9984475453402,
+              "share_pct": 11.142334628393318,
+              "event_sd_pp": 0.5847975685022602
+            }
+          }
+        },
+        "5": {
+          "n_tracks": 3839,
+          "terms": {
+            "track": {
+              "numerator": 3846.5022701034654,
+              "denominator": 28062.263426472102,
+              "share_pct": 13.707027874575958,
+              "event_sd_pp": 0.3432543486504856
+            },
+            "BDT": {
+              "numerator": 427.76764903053515,
+              "denominator": 2890.004114270149,
+              "share_pct": 14.801627683445876,
+              "event_sd_pp": 0.8264951859324505
+            },
+            "ParT": {
+              "numerator": 338.33562744128136,
+              "denominator": 2788.9984475453402,
+              "share_pct": 12.13107980533507,
+              "event_sd_pp": 0.6120691865167702
+            }
+          }
+        }
+      }
+    }
+  },
+  "method": "Signed simulated jet weights and mean absolute single-track flips over the five frozen seeds. The event-cluster SD uses the ratio influence with a whole-event cluster."
+}

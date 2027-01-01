@@ -1,0 +1,37 @@
+{
+  "A": {
+    "shifts": {
+      "lgbm_joint_B": -0.04755882742574776,
+      "part_joint_B": -0.046536234214221824
+    },
+    "clipping": {
+      "n_tracks": 119520,
+      "n_upper_clipped": 734,
+      "n_lower_clipped": 0
+    },
+    "density_repairs": {
+      "1": {
+        "kind": "flat_neighbor",
+        "source_bin": 5,
+        "factor": 0.990972208189879,
+        "n_anchor": 8.273186242597648,
+        "gamma": 0.0
+      },
+      "2": {
+        "kind": "flat_neighbor",
+        "source_bin": 5,
+        "factor": 0.9883835366654922,
+        "n_anchor": 8.285125507596522,
+        "gamma": 0.0
+      },
+      "3": {
+        "kind": "flat_neighbor",
+        "source_bin": 5,
+        "factor": 0.9715780809265778,
+        "n_anchor": 8.318707832269265,
+        "gamma": 0.0
+      }
+    }
+  },
+  "fit_sha256": "a97d96d8cda192a14672e784eebd69665c15d6b7aff7bd2b27d9a3590c7a3d03"
+}
