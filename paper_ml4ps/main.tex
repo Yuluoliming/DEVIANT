@@ -57,7 +57,11 @@
 \usepackage[dvipsnames]{xcolor}
 \usepackage[font=small,labelfont=normalfont,skip=4pt]{caption}
 \usepackage[colorlinks=true,linkcolor=MidnightBlue,citecolor=MidnightBlue,urlcolor=MidnightBlue]{hyperref}
+\ifanonymous
 \hypersetup{pdftitle={How well do K0S decays constrain the efficiency of displaced-jet taggers? A study with public CMS data},pdfauthor={},pdfsubject={},pdfkeywords={}}
+\else
+\hypersetup{pdftitle={How well do K0S decays constrain the efficiency of displaced-jet taggers? A study with public CMS data},pdfauthor={Ziqing Li},pdfsubject={},pdfkeywords={}}
+\fi
 \input{../paper/numbers.tex}
 \input{../paper/numbers_rev1.tex}
 \input{../paper/numbers_rev2.tex}
@@ -100,7 +104,7 @@
 \ifanonymous
 \author{Anonymous Author(s)\thanks{\independent}}
 \else
-\author{[AUTHOR NAME PLACEHOLDER]\thanks{\independent\ It is a condensed version of a full-length methodological paper: [ARXIV\_FULL\_PAPER\_PLACEHOLDER].} \\ {[AFFILIATION PLACEHOLDER]} \\ {[EMAIL PLACEHOLDER]}}
+\author{Ziqing Li\thanks{\independent\ It is a condensed version of a full-length methodological paper (preprint in preparation).} \\ Independent Researcher \\ \texttt{ziqinl12@uci.edu}}
 \fi
 
 \begin{document}
@@ -130,7 +134,7 @@ The denominator includes the tracks produced at $r<\rin$ ($\V{cov.40.in1}\%$, $\
 \begin{figure}[t]
 \centering
 \includegraphics[width=\textwidth]{figs/fig1_coverage_rev2.pdf}
-\caption{Coverage of signal-jet tracks by \KS\ legs in data at $\mS=\cfg{40}\GeV$. (a) Share of all weighted stored tracks versus exact single-track decision-flip share $C_{\mathrm{flip}}(R)$ at zero track removal across regions R1u--R5 (whiskers: event SD). (b) Matched tracks versus $r$ and $\pT\ad$ relative to the kinematic limit; hatched cells mark R5.}
+\caption{Coverage of signal-jet tracks by \KS\ legs in data at $\mS=\cfg{40}\GeV$. (a) Share of all weighted stored tracks versus exact single-track decision-flip share $C_{\mathrm{flip}}(R)$ at zero track removal across regions R1u--R5 (whiskers: event SD). (b) Matched tracks versus $r$ and $\pT\ad$ relative to the kinematic limit; hatched cells mark $\geq\cfg{50\%}$ R5.}
 \label{fig:coverage}
 \end{figure}
 
@@ -231,11 +235,11 @@ Extending \KS\ selection below \rin\ (reaching up to $\V{rev2f.fl.m40.vw.all.rea
 
 \section*{Data and Code Availability}
 
-The data that support the findings of this article are openly available from the CERN Open Data portal~\cite{CMSOD:DoubleMuon2016G,CMSOD:DoubleMuon2016H,CMSOD:GoldenJSON2016,CMSOD:DYLO}; Appendix~\ref{app:records} lists all records with their DOIs. The analysis code and the derived data are not yet public. We plan to release the analysis code in a reduced form, together with the calibration factors and the numbers shown in the figures and tables\ifanonymous\ after the review\else, at [REPOSITORY\_URL\_PLACEHOLDER]\fi.
+The data that support the findings of this article are openly available from the CERN Open Data portal~\cite{CMSOD:DoubleMuon2016G,CMSOD:DoubleMuon2016H,CMSOD:GoldenJSON2016,CMSOD:DYLO}; Appendix~\ref{app:records} lists all records with their DOIs. The analysis code that reproduces the results, together with the calibration factors and the numbers shown in the figures and tables, is released\ifanonymous\ after the review\else\ at \url{https://github.com/Yuluoliming/DEVIANT}\fi.
 
 \section*{AI Use Disclosure}
 
-Large language model tools were used in all stages of this work: [AI TOOLS AND VERSIONS PLACEHOLDER, e.g., Claude / Gemini models]. Their use was not limited to language editing. Under the direction of the author, they wrote code for the analysis, for the validation, and for the figures, including code that produces the results of this paper. They carried out critical internal reviews between the analysis stages, which identified methodological issues and suggested diagnostic checks. They assisted in the literature search and in the verification of the references, and they drafted the English text. All figures show computed data and were drawn by scripts; no generative image model was used. The author defined the scientific questions, approved the rules and interfaces before they were frozen, decided on all choices of the analysis, and checked the results of each stage before the next stage was started. The content was verified with $\V{ut.n}$ unit tests, with checksums of $\V{fl.n}$ frozen records, with the automatic generation of all result numbers, with an automatic point-by-point comparison of the figures with the frozen results, and by manual review. No AI tool is an author. The author bears full responsibility for the accuracy of the paper and for all scientific conclusions.
+Large language model tools were used in all stages of this work: Anthropic Claude, Google Gemini, and OpenAI GPT/Codex large language models. Their use was not limited to language editing. Under the direction of the author, they wrote code for the analysis, for the validation, and for the figures, including code that produces the results of this paper. They carried out critical internal reviews between the analysis stages, which identified methodological issues and suggested diagnostic checks. They assisted in the literature search and in the verification of the references, and they drafted the English text. All figures show computed data and were drawn by scripts; no generative image model was used. The author defined the scientific questions, approved the rules and interfaces before they were frozen, decided on all choices of the analysis, and checked the results of each stage before the next stage was started. The content was verified with $\V{ut.n}$ unit tests, with checksums of $\V{fl.n}$ frozen records, with the automatic generation of all result numbers, with an automatic point-by-point comparison of the figures with the frozen results, and by manual review. No AI tool is an author. The author bears full responsibility for the accuracy of the paper and for all scientific conclusions.
 
 \appendix
 
@@ -333,7 +337,7 @@ Mean & $\V{rev4f.toy.b.cm.m68}$ & $\V{rev4f.toy.b.cm.m95}$ & $\V{rev4f.toy.p.cm.
 \textbf{Limitation (iii): no proof that a calibration is necessary.} Without a calibration, an interval of the same width covers fractions of $\V{rev4f.toy.b.same.c68}$ and $\V{rev4f.toy.b.same.c95}$ at the \cfg{68\%} and \cfg{95\%} levels. Switch~A increases the RMS prediction error relative to no calibration (BDT $\V{rev5f.pred.b.A.f0}\%$ vs.\ $\V{rev5f.pred.b.none.rms}\%$, spanning $\V{rev5f.pred.b.A.min}\text{--}\V{rev5f.pred.b.A.max}\%$ across the four closure shifts). Switch~B has a smaller RMS than no calibration for closure shifts 0 and 1 ($\V{rev5f.pred.b.B.f0}\%$ and $\V{rev5f.pred.b.B.f1}\%$), and a larger RMS for shifts 2 and 3 ($\V{rev5f.pred.b.B.f2}\%$ and $\V{rev5f.pred.b.B.f3}\%$); these shifts are applied to the same $\V{t5.n}$ residuals. We find no stable improvement in point prediction across these checks. With samples of this size, deviations of a few percent cannot be corrected one by one. The value of the procedure lies in the envelope.
 
 % D28
-\textbf{Paired response.} For $\V{pr.n}$ pseudo-experiments the calibration was repeated with the same random weights but without the injected deviation. Regressing against the injected track-loss shift (including the F5 extra-track term shifts BDT switch~A only from $\V{rev4f.toy.b.pr.A.loss.sl3}$ to $\V{rev4f.toy.b.pr.A.f5.sl3}$, leaving all envelope hit counts unchanged), when all six families have the same weight, the slope of the paired response is $\V{pr.b.A.q2}\pm\V{pr.b.A.qe2}$ for the BDT.
+\textbf{Paired response.} For $\V{pr.n}$ pseudo-experiments the calibration was repeated with the same random weights but without the injected deviation. Regressing against the injected track-loss shift (including the F5 extra-track term shifts BDT switch~A only from $\V{rev4f.toy.b.pr.A.loss.sl3}$ to $\V{rev4f.toy.b.pr.A.f5.sl3}$, leaving all calibrated envelope hit counts unchanged), when all six families have the same weight, the slope of the paired response is $\V{pr.b.A.q2}\pm\V{pr.b.A.qe2}$ for the BDT.
 % D23
 With switch~B the slope for all cases is $\V{pr.b.B.b2}\pm\V{pr.b.B.be2}$, compared with $\V{pr.b.A.b2}\pm\V{pr.b.A.be2}$ for switch~A. The difference is mainly caused by F6, in which the true deviation is zero at $r<\rin$. Switch~A applies the measured slope there, giving a central slope estimate above unity ($\V{rev5f.pr.b.F6.a}\pm\V{rev5f.pr.b.F6.ae}$ for BDT, $\V{rev5f.pr.p.F6.a}\pm\V{rev5f.pr.p.F6.ae}$ for ParT; switch~B: $\V{pr.b.B.F6.b2}\pm\V{pr.b.B.F6.e2}$). In F1 the slopes are $\V{pr.b.A.F1.b2}\pm\V{pr.b.A.F1.e2}$ (A) and $\V{pr.b.B.F1.b2}\pm\V{pr.b.B.F1.e2}$ (B), in F5 $\V{pr.b.A.F5.b2}\pm\V{pr.b.A.F5.e2}$ and $\V{pr.b.B.F5.b2}\pm\V{pr.b.B.F5.e2}$, and in F3, where the injected \pT\ dependence extends to $r<\rin$, $\V{pr.b.A.F3.b2}\pm\V{pr.b.A.F3.e2}$ and $\V{pr.b.B.F3.b2}\pm\V{pr.b.B.F3.e2}$. Removing F6 reduces the paired A--B slope difference from $\V{rev5f.pr.b.all.dabs}$ to $\V{rev5f.pr.b.no6.dabs}$ for the BDT (SE $\V{rev5f.pr.b.no6.se}$, HC\cfg{3} $\V{rev5f.pr.b.no6.hc3}$, bootstrap $[\V{rev5f.pr.b.no6.ci.lo},\V{rev5f.pr.b.no6.ci.hi}]$) and from $\V{rev5f.pr.p.all.dabs}$ to $\V{rev5f.pr.p.no6.dabs}$ for ParT (SE $\V{rev5f.pr.p.no6.se}$, HC\cfg{3} $\V{rev5f.pr.p.no6.hc3}$, $[\V{rev5f.pr.p.no6.ci.lo},\V{rev5f.pr.p.no6.ci.hi}]$). The uncertainty on the remaining difference depends on how the paired residuals are treated; these tests do not establish which extrapolation is more accurate in data. The amplification by the unbounded model, with slopes of $\V{pr.b.U.b2}\pm\V{pr.b.U.be2}$ (BDT) and $\V{pr.p.U.b2}\pm\V{pr.p.U.be2}$ (ParT), is also driven by F6; without F6 the slope for the BDT is $\V{pr.b.U.no6.2}\pm\V{pr.b.U.no6.e2}$.
 % D24

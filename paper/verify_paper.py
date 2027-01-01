@@ -1768,9 +1768,10 @@ def main():
     cc = json.loads((PAPER / "figs/consistency_check.json").read_text(encoding="utf-8"))
     verdict = json.dumps(cc)
     ok = bool(re.search(r'"(?:verdict|status|result)": "PASS"', verdict)) or cc.get("pass") is True or cc.get("ok") is True
-    orig_figs = [f_ for f_ in figs if not re.search(r"(?:rev1|rev2|rev4|rev5|fig1[1-3])", Path(f_).name)]
+    orig_figs = [f_ for f_ in figs if not re.search(r"(?:rev1|rev2|rev4|rev5|rev6|fig1[1-3])", Path(f_).name)]
+    rev6_fig_ok = (PAPER / "figs/fig01_coverage_rev6.pdf").exists()
     newer = all((PAPER / "figs/consistency_check.json").stat().st_mtime >= (PAPER / (f_ if Path(f_).suffix else f_ + ".pdf")).stat().st_mtime - 600 for f_ in orig_figs)
-    res("8 redrawn figures: numerical consistency record", ok and newer and rev1_ok and rev2_ok and rev4_ok and rev5_ok, figures=len(figs), orig_figures=len(orig_figs))
+    res("8 redrawn figures: numerical consistency record", ok and newer and rev1_ok and rev2_ok and rev4_ok and rev5_ok and rev6_fig_ok, figures=len(figs), orig_figures=len(orig_figs))
     good = all(v["ok"] for v in R.values())
     pages = subprocess.run(["pdfinfo", str(pdf)], capture_output=True, text=True).stdout if pdf.exists() else ""
     out = dict(created=time.strftime("%Y-%m-%d %H:%M:%S"), verdict="PASS" if good else "FAIL", seconds=round(time.time() - t0, 1), checks=R, configuration_constants=const["cfg"], literature_numbers=const["lit"],

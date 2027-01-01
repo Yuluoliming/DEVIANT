@@ -1,7 +1,7 @@
 {
- "created": "2026-12-31 23:09:51",
+ "created": "2026-12-31 23:43:40",
  "verdict": "PASS",
- "seconds": 55.5,
+ "seconds": 64.1,
  "pages": 8,
  "body_pages": 4,
  "checks": {
@@ -43,7 +43,7 @@
   },
   "2d configuration and literature numbers all occur in the long paper": {
    "ok": true,
-   "n_cfg": 79,
+   "n_cfg": 80,
    "new": null
   },
   "2e every decimal number in main.pdf has a source": {
@@ -91,9 +91,9 @@
   "4c superseded early headline not used": {
    "ok": true
   },
-  "4d independence of CMS and CERN, long version, placeholders": {
+  "4d independence of CMS and CERN, long version, camera-ready metadata": {
    "ok": true,
-   "placeholders": 6
+   "required_meta": 5
   },
   "5a citations in ../paper/references.bib; the list holds the cited entries only": {
    "ok": true,
@@ -151,7 +151,7 @@
   },
   "8b files of paper/ unchanged since the recorded state (prd_sha256.txt)": {
    "ok": true,
-   "files": 76,
+   "files": 79,
    "changed": []
   },
   "9 anonymous version: complete, at most four body pages, nothing that identifies the author": {
@@ -207,6 +207,7 @@
   "4.4",
   "40",
   "48LY.V067",
+  "50\\%",
   "52",
   "5\\%",
   "68\\%",

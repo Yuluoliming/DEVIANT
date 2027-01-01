@@ -46,7 +46,7 @@ NEED = OrderedDict([
     (18, r"not the vertex reconstruction of an experiment.{0,160}four to five times more background"), (21, r"compatible with (?:one|unity) within .{0,160}envelope"),
     (22, r"results from cancellations.{0,120}not compatible with one.{0,200}beta_1=0"), (25, r"share the same simulated events.{0,200}(?:cm\.b\.min2|rev4f\.toy\.b\.cm\.min68).{0,40}(?:cm\.b\.max2|rev4f\.toy\.b\.cm\.max68)"),
     (26, r"do not contain the yield-method and absolute-scale items"), (27, r"Without any calibration, an interval of the same width covers .{0,60}(?:t5\.b\.same\.68\.2|rev4f\.toy\.b\.same\.c68).{0,120}not that it is necessary")])
-PLACE = [r"[AUTHOR NAME PLACEHOLDER]", r"[AFFILIATION PLACEHOLDER]", r"[EMAIL PLACEHOLDER]", r"[ARXIV\_FULL\_PAPER\_PLACEHOLDER]", r"[REPOSITORY\_URL\_PLACEHOLDER]", "[AI TOOLS AND VERSIONS PLACEHOLDER"]
+REQUIRED_META = ["Ziqing Li", "Independent Researcher", "ziqinl12@uci.edu", "https://github.com/Yuluoliming/DEVIANT", "Anthropic Claude"]
 
 
 def run(*a):
@@ -192,7 +192,9 @@ def main():
     res("4a wording blacklist, main.tex", not hits, patterns=len(V.BLACK), hits=hits)
     res("4b wording blacklist, text of main.pdf (reference list excluded)", not ph, hits=ph)
     res("4c superseded early headline not used", not [k for k in used if k.startswith("old.")])
-    res("4d independence of CMS and CERN, long version, placeholders", all(x in text for x in PLACE) and "condensed version of a full-length" in fl, placeholders=len(PLACE))
+    res("4d independence of CMS and CERN, long version, camera-ready metadata",
+        "PLACEHOLDER" not in text and all(x in text for x in REQUIRED_META) and "condensed version of a full-length" in fl,
+        required_meta=len(REQUIRED_META))
 
     # 5 references
     cited = {k.strip() for g in re.findall(r"\\cite\w*\*?(?:\[[^\]]*\])*\{([^}]*)\}", doc) for k in g.split(",")}
@@ -245,7 +247,7 @@ def main():
     if ap.exists() and aa.exists():
         atx = flat(run("pdftotext", str(ap), "-"))
         epage = int(re.search(r"\\newlabel\{end:main\}\{\{[^}]*\}\{(\d+)\}", aa.read_text(encoding="utf-8", errors="replace")).group(1))
-        leak = [w for w in ("AUTHOR NAME", "AFFILIATION", "EMAIL", "ARXIV_FULL", "REPOSITORY", "long version", "long paper", "full-length", "condensed version", "http://github", "https://github")
+        leak = [w for w in ("AUTHOR NAME", "AFFILIATION", "EMAIL", "ARXIV_FULL", "REPOSITORY", "PLACEHOLDER", "Ziqing Li", "ziqinl12", "Independent Researcher", "Yuluoliming", "long version", "long paper", "full-length", "condensed version", "http://github", "https://github")
                 if w.lower() in atx.lower()]
         meta = re.search(r"^Author:[ \t]*(\S.*)$", run("pdfinfo", str(ap)), re.M)
         alog = (HERE / "main_anon.log").read_text(encoding="latin-1")

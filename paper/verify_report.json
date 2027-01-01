@@ -1,7 +1,7 @@
 {
- "created": "2026-12-31 23:02:20",
+ "created": "2026-12-31 23:42:35",
  "verdict": "PASS",
- "seconds": 61.3,
+ "seconds": 75.4,
  "checks": {
   "1a numbers.tex equals the regeneration from the frozen sources": {
    "ok": true,
@@ -17,7 +17,7 @@
   },
   "1b every number key used in main.tex is defined": {
    "ok": true,
-   "used": 1945,
+   "used": 1946,
    "undefined": []
   },
   "1c generated values agree with the frozen manifest text": {
@@ -104,7 +104,7 @@
   "8 redrawn figures: numerical consistency record": {
    "ok": true,
    "figures": 13,
-   "orig_figures": 7
+   "orig_figures": 6
   }
  },
  "configuration_constants": [
