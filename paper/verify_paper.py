@@ -43,6 +43,7 @@ NUMBERS_REV5_FMT = PAPER / "numbers_rev5_fmt.tex"
 NUMBERS_REV6_FMT = PAPER / "rev6_fmt.tex"
 NUMBERS_REV7_FMT = PAPER / "rev7_fmt.tex"
 NUMBERS_REV8_FMT = PAPER / "rev8_fmt.tex"
+NUMBERS_REV9_FMT = PAPER / "rev9_fmt.tex"
 USED: "OrderedDict[str, str]" = OrderedDict()   # source file -> sha256
 
 
@@ -1901,6 +1902,133 @@ def tex_rev8_fmt() -> str:
     return "\n".join(L)
 
 
+K9F: "OrderedDict[str, tuple[str, float | str]]" = OrderedDict()
+
+
+def build_rev9_fmt() -> "OrderedDict[str, tuple[str, float | str]]":
+    """Build publication-formatted rev9f.* macros deterministically from outputs/rev9/{rev9_a_frozen_gpu,rev9_a_retrain}.json."""
+    K9F.clear()
+    pf = OUT / "rev9/rev9_a_frozen_gpu.json"
+    pr = OUT / "rev9/rev9_a_retrain.json"
+    if not pf.exists() or not pr.exists():
+        return K9F
+    df = json.loads(pf.read_text(encoding="utf-8"))
+    dr = json.loads(pr.read_text(encoding="utf-8"))
+
+    def put9(key, text, val):
+        assert re.fullmatch(r"[A-Za-z0-9_.]+", key), key
+        assert key not in K9F, f"duplicate rev9f key {key}"
+        K9F[key] = (text, val)
+
+    def fnum(key, x, dec, sign=False):
+        v = float(x)
+        t = rounded(v, dec)
+        if sign and not t.startswith("-"):
+            t = "+" + t
+        put9(key, t, v)
+
+    # A2: correlated-loss groupings incl. R1u & cross-jet
+    a2 = df["a2_correlated_groupings"]
+    for m in ("40", "15"):
+        wps = ("nom", "es10", "vtx", "es60", "es70") if m == "40" else ("nom", "vtx", "es60", "es70")
+        for gm, gs in (("cell_matched", "cm"), ("reco_cell_jet", "rj"), ("reco_cell_event", "re"), ("whole_event", "we")):
+            for tk, ts in (("bdt", "b"), ("part", "p")):
+                for wp in wps:
+                    R_ = a2[m]["groupings"][gm][tk][wp]
+                    fnum(f"rev9f.a2.m{m}.{gs}.{ts}.{wp}.l0", R_["L0_pct"], 2)
+                    fnum(f"rev9f.a2.m{m}.{gs}.{ts}.{wp}.l1", R_["L1_pct"], 2)
+                    fnum(f"rev9f.a2.m{m}.{gs}.{ts}.{wp}.dl", R_["dL_pp"], 2, sign=True)
+                    fnum(f"rev9f.a2.m{m}.{gs}.{ts}.{wp}.sd", R_["total_sd_pp"], 2)
+
+    # A3a: cross-mass generalization (train-40 -> test-15)
+    a3 = df["a3a_cross_mass"]
+    for lk, ls in (("joint_15_40", "j"), ("s1b_train40", "s")):
+        for tk, ts in (("bdt", "b"), ("part", "p")):
+            R_ = a3[lk][tk]
+            fnum(f"rev9f.a3a.{ls}.{ts}.es", R_["eps_S_f5_pct"], 2)
+            fnum(f"rev9f.a3a.{ls}.{ts}.esz0", R_["eps_S_z0_pct"], 2)
+            fnum(f"rev9f.a3a.{ls}.{ts}.l0", R_["loss_rho0"]["loss_pct"], 2)
+            fnum(f"rev9f.a3a.{ls}.{ts}.l0e", R_["loss_rho0"]["total_sd_pp"], 2)
+            fnum(f"rev9f.a3a.{ls}.{ts}.r5", R_["cflip_f5"]["R5_pct"], 2)
+            fnum(f"rev9f.a3a.{ls}.{ts}.r5u1", R_["cflip_f5"]["R5_u_le1_pct"], 2)
+            fnum(f"rev9f.a3a.{ls}.{ts}.r1u", R_["cflip_f5"]["R1_plus_R1u_pct"], 2)
+
+    # A4a: flavor-domain breakdown on lo_eval & nlo + pure-b WP
+    a4 = df["a4a_flavor_domain"]
+    for dk, dn in (("lo", "lo_eval_rates"), ("nlo", "nlo_rates")):
+        for fl in ("all", "light", "c", "b"):
+            R_ = a4[dn][fl]
+            fnum(f"rev9f.a4a.{dk}.{fl}.w", R_["w_share_pct"], 2)
+            fnum(f"rev9f.a4a.{dk}.{fl}.b", R_["bdt_eps_B_pct"], 3)
+            fnum(f"rev9f.a4a.{dk}.{fl}.p", R_["part_eps_B_pct"], 3)
+            fnum(f"rev9f.a4a.{dk}.{fl}.v", R_["vtx_eps_B_pct"], 3)
+    for m in ("40", "15"):
+        for tk, ts in (("bdt", "b"), ("part", "p")):
+            R_ = a4["pure_b_1pct_signal"][m][tk]
+            fnum(f"rev9f.a4a.pb.m{m}.{ts}.es", R_["eps_S_pct"], 2)
+            fnum(f"rev9f.a4a.pb.m{m}.{ts}.l0", R_["loss_rho0"]["loss_pct"], 2)
+            fnum(f"rev9f.a4a.pb.m{m}.{ts}.l0e", R_["loss_rho0"]["total_sd_pp"], 2)
+            fnum(f"rev9f.a4a.pb.m{m}.{ts}.r5", R_["cflip"]["R5_pct"], 2)
+
+    # A1: nodrop (0% track-dropout training)
+    nd = dr["regimes"]["nodrop"]["eval"]["masses"]
+    for m in ("40", "15"):
+        for wk, wn in (("B", "B1e3"), ("S", "eqS_vtx")):
+            for tk, ts in (("bdt", "b"), ("part", "p")):
+                R_ = nd[m][wn][tk]["all"]
+                fnum(f"rev9f.nd.m{m}.{wk}.{ts}.es", R_["eps_S_pct"], 2)
+                fnum(f"rev9f.nd.m{m}.{wk}.{ts}.l0", R_["loss_rho0"]["loss_pct"], 2)
+                fnum(f"rev9f.nd.m{m}.{wk}.{ts}.l0e", R_["loss_rho0"]["total_sd_pp"], 2)
+                fnum(f"rev9f.nd.m{m}.{wk}.{ts}.l1", R_["loss_rho1"]["loss_pct"], 2)
+                fnum(f"rev9f.nd.m{m}.{wk}.{ts}.l1e", R_["loss_rho1"]["total_sd_pp"], 2)
+                fnum(f"rev9f.nd.m{m}.{wk}.{ts}.r5", R_["cflip"]["R5_pct"], 2)
+                fnum(f"rev9f.nd.m{m}.{wk}.{ts}.r5u1", R_["cflip"]["R5_u_le1_pct"], 2)
+                fnum(f"rev9f.nd.m{m}.{wk}.{ts}.vr0", R_["vtx_over_tag_rho0"]["ratio"], 2)
+                fnum(f"rev9f.nd.m{m}.{wk}.{ts}.vr0e", R_["vtx_over_tag_rho0"]["total_sd"], 2)
+                fnum(f"rev9f.nd.m{m}.{wk}.{ts}.vr1", R_["vtx_over_tag_rho1"]["ratio"], 2)
+                fnum(f"rev9f.nd.m{m}.{wk}.{ts}.vr1e", R_["vtx_over_tag_rho1"]["total_sd"], 2)
+
+    # A3b: no_ggh (VH -> held-out ggH)
+    ng = dr["regimes"]["no_ggh"]["eval"]["masses"]
+    for m in ("40", "15"):
+        for tk, ts in (("bdt", "b"), ("part", "p")):
+            for sk, sn in (("all", "all"), ("ggh", "ggH_heldout"), ("vh", "VH_indist")):
+                R_ = ng[m]["B1e3"][tk][sn]
+                fnum(f"rev9f.ng.m{m}.{ts}.{sk}.es", R_["eps_S_pct"], 2)
+                fnum(f"rev9f.ng.m{m}.{ts}.{sk}.l0", R_["loss_rho0"]["loss_pct"], 2)
+                fnum(f"rev9f.ng.m{m}.{ts}.{sk}.l0e", R_["loss_rho0"]["total_sd_pp"], 2)
+                fnum(f"rev9f.ng.m{m}.{ts}.{sk}.r5", R_["cflip"]["R5_pct"], 2)
+
+    # A4b: hf_bkg (10x b, 3x c heavy-flavor-enriched training)
+    hf = dr["regimes"]["hf_bkg"]
+    fnum("rev9f.hf.w.bef", hf["hf_stats"]["lo_train"]["hf_before_pct"], 1)
+    fnum("rev9f.hf.w.aft", hf["hf_stats"]["lo_train"]["hf_after_pct"], 1)
+    fnum("rev9f.hf.w.b", hf["hf_stats"]["lo_train"]["b_after_pct"], 1)
+    fnum("rev9f.hf.w.c", hf["hf_stats"]["lo_train"]["c_after_pct"], 1)
+    for dk, dn in (("lo", "lo_eval_flavor_eps_B"), ("nlo", "nlo_flavor_eps_B")):
+        for fl in ("all", "light", "c", "b"):
+            R_ = hf["eval"][dn][fl]
+            fnum(f"rev9f.hf.{dk}.{fl}.b", R_["bdt_eps_B_pct"], 3)
+            fnum(f"rev9f.hf.{dk}.{fl}.p", R_["part_eps_B_pct"], 3)
+    for m in ("40", "15"):
+        for wk, wn in (("B", "B1e3"), ("pb", "pure_b1")):
+            for tk, ts in (("bdt", "b"), ("part", "p")):
+                R_ = hf["eval"]["masses"][m][wn][tk]["all"]
+                fnum(f"rev9f.hf.m{m}.{wk}.{ts}.es", R_["eps_S_pct"], 2)
+                fnum(f"rev9f.hf.m{m}.{wk}.{ts}.l0", R_["loss_rho0"]["loss_pct"], 2)
+                fnum(f"rev9f.hf.m{m}.{wk}.{ts}.l0e", R_["loss_rho0"]["total_sd_pp"], 2)
+                fnum(f"rev9f.hf.m{m}.{wk}.{ts}.r5", R_["cflip"]["R5_pct"], 2)
+    return K9F
+
+
+def tex_rev9_fmt() -> str:
+    L = ["% rev9_fmt.tex -- generated by paper/verify_paper.py from outputs/rev9/{rev9_a_frozen_gpu,rev9_a_retrain}.json. Do not edit by hand."]
+    for k, (t, _) in K9F.items():
+        L.append(rf"\defV{{{k}}}{{{t}}}")
+    L.append("")
+    return "\n".join(L)
+
+
 # ------------------------------------------------------------------------------------------------- checks
 def cross_check() -> list:
     """Compare the generated values with the independent text of the freeze manifest and of the Stage 2C report."""
@@ -2037,6 +2165,7 @@ def main():
     build_rev6_fmt()
     build_rev7_fmt()
     build_rev8_fmt()
+    build_rev9_fmt()
     new = tex()
     new2f = tex_rev2_fmt()
     new3f = tex_rev3_fmt()
@@ -2045,6 +2174,7 @@ def main():
     new6f = tex_rev6_fmt()
     new7f = tex_rev7_fmt()
     new8f = tex_rev8_fmt()
+    new9f = tex_rev9_fmt()
     if a.write:
         if not NUMBERS.exists() or NUMBERS.read_text(encoding="utf-8") != new:  # keep the time stamp when nothing changed (check 6d)
             NUMBERS.write_text(new, encoding="utf-8", newline="\n")
@@ -2062,7 +2192,9 @@ def main():
             NUMBERS_REV7_FMT.write_text(new7f, encoding="utf-8", newline="\n")
         if K8F and (not NUMBERS_REV8_FMT.exists() or NUMBERS_REV8_FMT.read_text(encoding="utf-8") != new8f):
             NUMBERS_REV8_FMT.write_text(new8f, encoding="utf-8", newline="\n")
-        print(f"numbers.tex: {len(K)} keys; rev2f: {len(K2F)}; rev3f: {len(K3F)}; rev4f: {len(K4F)}; rev5f: {len(K5F)}; rev6f: {len(K6F)}; rev7f: {len(K7F)}; rev8f: {len(K8F)}")
+        if K9F and (not NUMBERS_REV9_FMT.exists() or NUMBERS_REV9_FMT.read_text(encoding="utf-8") != new9f):
+            NUMBERS_REV9_FMT.write_text(new9f, encoding="utf-8", newline="\n")
+        print(f"numbers.tex: {len(K)} keys; rev2f: {len(K2F)}; rev3f: {len(K3F)}; rev4f: {len(K4F)}; rev5f: {len(K5F)}; rev6f: {len(K6F)}; rev7f: {len(K7F)}; rev8f: {len(K8F)}; rev9f: {len(K9F)}")
     if a.numbers_only:
         n, bad = cross_check()
         print(f"cross-check with the frozen text: {n} values, mismatches {bad}")
@@ -2090,7 +2222,7 @@ def main():
                 if ln.startswith(r"\defV{"):
                     i = ln.index("}{")
                     store[ln[6:i]] = (ln[i + 2:-1], src_lbl)
-    all_K = {**K, **K_rev1, **K_rev2, **K_rev3, **K_rev4, **K_rev5, **K_rev6, **{k: (v[0], "rev2_compute_summary.json") for k, v in K2F.items()}, **{k: (v[0], "rev3_compute_summary.json") for k, v in K3F.items()}, **{k: (v[0], "rev4_compute_summary.json") for k, v in K4F.items()}, **{k: (v[0], "rev5_compute_summary.json") for k, v in K5F.items()}, **{k: (v[0], "rev6_compute_summary.json") for k, v in K6F.items()}, **{k: (v[0], "rev7_diagnostics.json") for k, v in K7F.items()}, **{k: (v[0], "rev8_bc_cpu.json") for k, v in K8F.items()}}
+    all_K = {**K, **K_rev1, **K_rev2, **K_rev3, **K_rev4, **K_rev5, **K_rev6, **{k: (v[0], "rev2_compute_summary.json") for k, v in K2F.items()}, **{k: (v[0], "rev3_compute_summary.json") for k, v in K3F.items()}, **{k: (v[0], "rev4_compute_summary.json") for k, v in K4F.items()}, **{k: (v[0], "rev5_compute_summary.json") for k, v in K5F.items()}, **{k: (v[0], "rev6_compute_summary.json") for k, v in K6F.items()}, **{k: (v[0], "rev7_diagnostics.json") for k, v in K7F.items()}, **{k: (v[0], "rev8_bc_cpu.json") for k, v in K8F.items()}, **{k: (v[0], "rev9_a_frozen_gpu.json") for k, v in K9F.items()}}
     used = set(re.findall(r"\\V\{([^}]*)\}", body))
     n, bad = cross_check()
     rev1_chk = subprocess.run([sys.executable, "-B", str(ROOT / "scripts/rev1/check_rev1_artifacts.py")], capture_output=True, text=True) if rev1_num.exists() else None
@@ -2112,7 +2244,8 @@ def main():
     rev6f_ok = (not K6F) or (NUMBERS_REV6_FMT.exists() and NUMBERS_REV6_FMT.read_text(encoding="utf-8") == new6f)
     rev7f_ok = (not K7F) or (NUMBERS_REV7_FMT.exists() and NUMBERS_REV7_FMT.read_text(encoding="utf-8") == new7f)
     rev8f_ok = (not K8F) or (NUMBERS_REV8_FMT.exists() and NUMBERS_REV8_FMT.read_text(encoding="utf-8") == new8f)
-    res("1a numbers.tex equals the regeneration from the frozen sources", disk == new and rev1_ok and rev2_ok and rev3_ok and rev4_ok and rev5_ok and rev6_ok and rev2f_ok and rev3f_ok and rev4f_ok and rev5f_ok and rev6f_ok and rev7f_ok and rev8f_ok, keys=len(all_K), rev1_keys=len(K_rev1), rev2_keys=len(K_rev2), rev3_keys=len(K_rev3), rev4_keys=len(K_rev4), rev5_keys=len(K_rev5), rev6_keys=len(K_rev6), rev6f_keys=len(K6F), rev7f_keys=len(K7F), rev8f_keys=len(K8F), sources=len(USED))
+    rev9f_ok = (not K9F) or (NUMBERS_REV9_FMT.exists() and NUMBERS_REV9_FMT.read_text(encoding="utf-8") == new9f)
+    res("1a numbers.tex equals the regeneration from the frozen sources", disk == new and rev1_ok and rev2_ok and rev3_ok and rev4_ok and rev5_ok and rev6_ok and rev2f_ok and rev3f_ok and rev4f_ok and rev5f_ok and rev6f_ok and rev7f_ok and rev8f_ok and rev9f_ok, keys=len(all_K), rev1_keys=len(K_rev1), rev2_keys=len(K_rev2), rev3_keys=len(K_rev3), rev4_keys=len(K_rev4), rev5_keys=len(K_rev5), rev6_keys=len(K_rev6), rev6f_keys=len(K6F), rev7f_keys=len(K7F), rev8f_keys=len(K8F), rev9f_keys=len(K9F), sources=len(USED))
     res("1b every number key used in main.tex is defined", not used - set(all_K), used=len(used), undefined=sorted(used - set(all_K)))
     res("1c generated values agree with the frozen manifest text", not bad, compared=n, mismatches=bad)
     # 2 lint
@@ -2179,7 +2312,7 @@ def main():
     res("6a no serious overfull or underfull box", bool(log) and (not over or max(over) <= 2.0) and under == 0, overfull=len(over), largest_pt=max(over, default=0.0), underfull_hbox_10000=under, underfull_vbox_10000=undv)
     res("6b bibtex without warnings or errors", blg != "missing" and not re.search(r"^Warning--|\bwarnings?\)|\berror message", blg, re.M), note=(re.findall(r"\(There (?:was|were) \d+ [^)]*\)", blg) or [""])[0])
     res("6c fonts embedded, no Type 3 font, no font warning (main.pdf and figures)", bool(fonts) and not noemb and not t3 and not warn, fonts=len(fonts), files=1 + len(figs), not_embedded=noemb, type3=t3, warnings=warn or None)
-    inputs_fresh = [MAIN, NUMBERS, BIB] + [p for p in (rev1_num, rev2_num, NUMBERS_REV2_FMT, rev3_num, NUMBERS_REV3_FMT, rev4_num, NUMBERS_REV4_FMT, rev5_num, NUMBERS_REV5_FMT, rev6_num, NUMBERS_REV6_FMT, NUMBERS_REV7_FMT, NUMBERS_REV8_FMT) if p.exists()] + [PAPER / f if (PAPER / f).suffix else PAPER / (f + ".pdf") for f in figs]
+    inputs_fresh = [MAIN, NUMBERS, BIB] + [p for p in (rev1_num, rev2_num, NUMBERS_REV2_FMT, rev3_num, NUMBERS_REV3_FMT, rev4_num, NUMBERS_REV4_FMT, rev5_num, NUMBERS_REV5_FMT, rev6_num, NUMBERS_REV6_FMT, NUMBERS_REV7_FMT, NUMBERS_REV8_FMT, NUMBERS_REV9_FMT) if p.exists()] + [PAPER / f if (PAPER / f).suffix else PAPER / (f + ".pdf") for f in figs]
     fresh = pdf.exists() and all(pdf.stat().st_mtime >= p.stat().st_mtime for p in inputs_fresh)
     res("6d main.pdf is newer than all its inputs", fresh)
     # 7 freeze

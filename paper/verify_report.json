@@ -1,11 +1,11 @@
 {
- "created": "2027-01-01 01:17:04",
+ "created": "2027-01-01 03:15:17",
  "verdict": "PASS",
- "seconds": 44.5,
+ "seconds": 59.8,
  "checks": {
   "1a numbers.tex equals the regeneration from the frozen sources": {
    "ok": true,
-   "keys": 20522,
+   "keys": 21074,
    "rev1_keys": 4354,
    "rev2_keys": 4517,
    "rev3_keys": 2420,
@@ -15,11 +15,12 @@
    "rev6f_keys": 395,
    "rev7f_keys": 602,
    "rev8f_keys": 418,
+   "rev9f_keys": 552,
    "sources": 28
   },
   "1b every number key used in main.tex is defined": {
    "ok": true,
-   "used": 2229,
+   "used": 2364,
    "undefined": []
   },
   "1c generated values agree with the frozen manifest text": {
@@ -63,13 +64,13 @@
    "ok": true,
    "undefined": [],
    "multiply": [],
-   "refs": 64,
+   "refs": 65,
    "dangling": []
   },
   "5d every figure and table is referred to in the text": {
    "ok": true,
    "figures": 13,
-   "floats": 35,
+   "floats": 36,
    "unreferenced": []
   },
   "6a no serious overfull or underfull box": {
@@ -294,7 +295,7 @@
   "30\\%",
   "4"
  ],
- "pages": 36,
+ "pages": 37,
  "sources": {
   "outputs/stage1/lumimask_stats.json": "b85f7a276003d12b00f2796bf0bca2b7c73fb21f903036c0a0839356f8341450",
   "outputs/stage1/stage1b_summary.json": "06946a7fb40a197496ae34abbbd12d7172b1401e0d2b8ce582cffa7328fb47ba",
