@@ -1,11 +1,11 @@
 {
- "created": "2027-01-01 00:41:23",
+ "created": "2027-01-01 01:17:04",
  "verdict": "PASS",
- "seconds": 42.9,
+ "seconds": 44.5,
  "checks": {
   "1a numbers.tex equals the regeneration from the frozen sources": {
    "ok": true,
-   "keys": 20104,
+   "keys": 20522,
    "rev1_keys": 4354,
    "rev2_keys": 4517,
    "rev3_keys": 2420,
@@ -14,11 +14,12 @@
    "rev6_keys": 1088,
    "rev6f_keys": 395,
    "rev7f_keys": 602,
+   "rev8f_keys": 418,
    "sources": 28
   },
   "1b every number key used in main.tex is defined": {
    "ok": true,
-   "used": 1987,
+   "used": 2229,
    "undefined": []
   },
   "1c generated values agree with the frozen manifest text": {
@@ -62,13 +63,13 @@
    "ok": true,
    "undefined": [],
    "multiply": [],
-   "refs": 62,
+   "refs": 64,
    "dangling": []
   },
   "5d every figure and table is referred to in the text": {
    "ok": true,
    "figures": 13,
-   "floats": 33,
+   "floats": 35,
    "unreferenced": []
   },
   "6a no serious overfull or underfull box": {
@@ -109,9 +110,14 @@
   }
  },
  "configuration_constants": [
+  "+0.05",
+  "+0.10",
   "+1",
+  "-0.05",
+  "-0.10",
   "-1",
   "0",
+  "0.00",
   "0.001",
   "0.0057",
   "0.01",
@@ -136,7 +142,9 @@
   "0.99980",
   "0.99983",
   "0.99989",
+  "0\\%",
   "1",
+  "1,6,1",
   "1.0",
   "1.00",
   "1.10",
@@ -198,9 +206,12 @@
   "20",
   "200",
   "2016",
+  "2026",
+  "2027",
   "21",
   "22",
   "24",
+  "240",
   "25",
   "25.5",
   "256",
@@ -210,6 +221,8 @@
   "284043",
   "2\\%",
   "3",
+  "3,0,1",
+  "3,2,0",
   "3.0",
   "3.5",
   "3.8",
@@ -281,7 +294,7 @@
   "30\\%",
   "4"
  ],
- "pages": 34,
+ "pages": 36,
  "sources": {
   "outputs/stage1/lumimask_stats.json": "b85f7a276003d12b00f2796bf0bca2b7c73fb21f903036c0a0839356f8341450",
   "outputs/stage1/stage1b_summary.json": "06946a7fb40a197496ae34abbbd12d7172b1401e0d2b8ce582cffa7328fb47ba",

@@ -1,7 +1,7 @@
 {
- "created": "2027-01-01 00:42:26",
+ "created": "2027-01-01 01:18:08",
  "verdict": "PASS",
- "seconds": 49.0,
+ "seconds": 56.9,
  "pages": 8,
  "body_pages": 4,
  "checks": {
@@ -22,7 +22,7 @@
   },
   "2a numbers.tex equals the regeneration from the frozen sources": {
    "ok": true,
-   "keys": 20104,
+   "keys": 20522,
    "rev1_keys": 4354,
    "rev2_keys": 4517,
    "rev3_keys": 2420,
@@ -30,11 +30,12 @@
    "rev5_keys": 555,
    "rev6_keys": 1088,
    "rev6f_keys": 395,
-   "rev7f_keys": 602
+   "rev7f_keys": 602,
+   "rev8f_keys": 418
   },
   "2b every number key exists and is used in the long paper": {
    "ok": true,
-   "used": 377,
+   "used": 386,
    "undefined": [],
    "not_in_long_paper": []
   },
@@ -44,12 +45,12 @@
   },
   "2d configuration and literature numbers all occur in the long paper": {
    "ok": true,
-   "n_cfg": 82,
+   "n_cfg": 84,
    "new": null
   },
   "2e every decimal number in main.pdf has a source": {
    "ok": true,
-   "decimals": 263,
+   "decimals": 270,
    "without_source": []
   },
   "3 mandatory disclosures in the body, marker and statement": {
@@ -123,7 +124,7 @@
   },
   "6b fonts embedded, no Type 3 font, no font warning": {
    "ok": true,
-   "fonts": 16,
+   "fonts": 17,
    "not_embedded": [],
    "type3": [],
    "warning": ""
@@ -152,7 +153,7 @@
   },
   "8b files of paper/ unchanged since the recorded state (prd_sha256.txt)": {
    "ok": true,
-   "files": 88,
+   "files": 89,
    "changed": []
   },
   "9 anonymous version: complete, at most four body pages, nothing that identifies the author": {
@@ -188,6 +189,8 @@
   "2",
   "20",
   "2016",
+  "2026",
+  "2027",
   "25.5",
   "2LP7.AKFI",
   "3",

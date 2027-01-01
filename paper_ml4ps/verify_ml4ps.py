@@ -108,6 +108,7 @@ def main():
     V.build_rev5_fmt()
     V.build_rev6_fmt()
     V.build_rev7_fmt()
+    V.build_rev8_fmt()
     rev1_num = PRD / "numbers_rev1.tex"
     rev2_num = PRD / "numbers_rev2.tex"
     rev2f_num = PRD / "numbers_rev2_fmt.tex"
@@ -120,6 +121,7 @@ def main():
     rev6_num = PRD / "numbers_rev6.tex"
     rev6f_num = PRD / "rev6_fmt.tex"
     rev7f_num = PRD / "rev7_fmt.tex"
+    rev8f_num = PRD / "rev8_fmt.tex"
     K_rev1, K_rev2, K_rev3, K_rev4, K_rev5, K_rev6 = {}, {}, {}, {}, {}, {}
     for num_path, store, src_lbl in ((rev1_num, K_rev1, "rev1_compute_summary.json"), (rev2_num, K_rev2, "rev2_compute_summary.json"), (rev3_num, K_rev3, "rev3_compute_summary.json"), (rev4_num, K_rev4, "rev4_compute_summary.json"), (rev5_num, K_rev5, "rev5_compute_summary.json"), (rev6_num, K_rev6, "rev6_compute_summary.json")):
         if num_path.exists():
@@ -127,7 +129,7 @@ def main():
                 if ln.startswith(r"\defV{"):
                     i = ln.index("}{")
                     store[ln[6:i]] = (ln[i + 2:-1], src_lbl)
-    all_K = {**V.K, **K_rev1, **K_rev2, **K_rev3, **K_rev4, **K_rev5, **K_rev6, **{k: (v[0], "rev2_compute_summary.json") for k, v in V.K2F.items()}, **{k: (v[0], "rev3_compute_summary.json") for k, v in V.K3F.items()}, **{k: (v[0], "rev4_compute_summary.json") for k, v in V.K4F.items()}, **{k: (v[0], "rev5_compute_summary.json") for k, v in V.K5F.items()}, **{k: (v[0], "rev6_compute_summary.json") for k, v in V.K6F.items()}, **{k: (v[0], "rev7_diagnostics.json") for k, v in V.K7F.items()}}
+    all_K = {**V.K, **K_rev1, **K_rev2, **K_rev3, **K_rev4, **K_rev5, **K_rev6, **{k: (v[0], "rev2_compute_summary.json") for k, v in V.K2F.items()}, **{k: (v[0], "rev3_compute_summary.json") for k, v in V.K3F.items()}, **{k: (v[0], "rev4_compute_summary.json") for k, v in V.K4F.items()}, **{k: (v[0], "rev5_compute_summary.json") for k, v in V.K5F.items()}, **{k: (v[0], "rev6_compute_summary.json") for k, v in V.K6F.items()}, **{k: (v[0], "rev7_diagnostics.json") for k, v in V.K7F.items()}, **{k: (v[0], "rev8_bc_cpu.json") for k, v in V.K8F.items()}}
     rev1_chk = subprocess.run([sys.executable, "-B", str(ROOT / "scripts/rev1/check_rev1_artifacts.py")], capture_output=True, text=True) if rev1_num.exists() else None
     rev2_chk = subprocess.run([sys.executable, "-B", str(ROOT / "scripts/rev2/check_rev2_artifacts.py")], capture_output=True, text=True) if rev2_num.exists() else None
     rev3_chk = subprocess.run([sys.executable, "-B", str(ROOT / "scripts/rev3/check_rev3_artifacts.py")], capture_output=True, text=True) if rev3_num.exists() else None
@@ -146,7 +148,8 @@ def main():
     rev5f_ok = (not V.K5F) or (rev5f_num.exists() and rev5f_num.read_text(encoding="utf-8") == V.tex_rev5_fmt())
     rev6f_ok = (not V.K6F) or (rev6f_num.exists() and rev6f_num.read_text(encoding="utf-8") == V.tex_rev6_fmt())
     rev7f_ok = (not V.K7F) or (rev7f_num.exists() and rev7f_num.read_text(encoding="utf-8") == V.tex_rev7_fmt())
-    res("2a numbers.tex equals the regeneration from the frozen sources", (PRD / "numbers.tex").read_text(encoding="utf-8") == V.tex() and r"\input{../paper/numbers.tex}" in text and rev1_ok and rev2_ok and rev3_ok and rev4_ok and rev5_ok and rev6_ok and rev2f_ok and rev3f_ok and rev4f_ok and rev5f_ok and rev6f_ok and rev7f_ok, keys=len(all_K), rev1_keys=len(K_rev1), rev2_keys=len(K_rev2), rev3_keys=len(K_rev3), rev4_keys=len(K_rev4), rev5_keys=len(K_rev5), rev6_keys=len(K_rev6), rev6f_keys=len(V.K6F), rev7f_keys=len(V.K7F))
+    rev8f_ok = (not V.K8F) or (rev8f_num.exists() and rev8f_num.read_text(encoding="utf-8") == V.tex_rev8_fmt())
+    res("2a numbers.tex equals the regeneration from the frozen sources", (PRD / "numbers.tex").read_text(encoding="utf-8") == V.tex() and r"\input{../paper/numbers.tex}" in text and rev1_ok and rev2_ok and rev3_ok and rev4_ok and rev5_ok and rev6_ok and rev2f_ok and rev3f_ok and rev4f_ok and rev5f_ok and rev6f_ok and rev7f_ok and rev8f_ok, keys=len(all_K), rev1_keys=len(K_rev1), rev2_keys=len(K_rev2), rev3_keys=len(K_rev3), rev4_keys=len(K_rev4), rev5_keys=len(K_rev5), rev6_keys=len(K_rev6), rev6f_keys=len(V.K6F), rev7f_keys=len(V.K7F), rev8f_keys=len(V.K8F))
     used, long_used = set(re.findall(r"\\V\{([^}]*)\}", doc)), set(re.findall(r"\\V\{([^}]*)\}", long_))
     res("2b every number key exists and is used in the long paper", not used - set(all_K) and not used - long_used, used=len(used), undefined=sorted(used - set(all_K)), not_in_long_paper=sorted(used - long_used))
     h = V.lint(src)
@@ -222,7 +225,7 @@ def main():
     warn = "\n".join(ln for ln in raw_warn.splitlines() if ln.strip() and not re.match(r"^pdftotext:\s*(?:security risk:|major issue:)", ln)).strip()
     res("6b fonts embedded, no Type 3 font, no font warning", bool(fonts) and not noemb and not t3 and not warn, fonts=len(fonts), not_embedded=noemb, type3=t3, warning=warn[:120])
     figs = re.findall(r"\\includegraphics(?:\[[^\]]*\])?\{([^}]*)\}", doc)
-    inputs = [MAIN, PRD / "numbers.tex", PRD / "references.bib"] + [p for p in (rev1_num, rev2_num, rev2f_num, rev3_num, rev3f_num, rev4_num, rev4f_num, rev5_num, rev5f_num, rev6_num, rev6f_num, rev7f_num) if p.exists()] + [HERE / f for f in figs]
+    inputs = [MAIN, PRD / "numbers.tex", PRD / "references.bib"] + [p for p in (rev1_num, rev2_num, rev2f_num, rev3_num, rev3f_num, rev4_num, rev4f_num, rev5_num, rev5f_num, rev6_num, rev6f_num, rev7f_num, rev8f_num) if p.exists()] + [HERE / f for f in figs]
     res("6c main.pdf is newer than all its inputs", all(PDF.stat().st_mtime >= p.stat().st_mtime for p in inputs))
     wid = {f: float(re.search(r"Page size:\s+([\d.]+)", run("pdfinfo", str(HERE / f))).group(1)) / 72 for f in figs}
     res("6d figures are included at their natural width of 5.5 in", all(abs(w - 5.5) < 0.01 for w in wid.values()))
